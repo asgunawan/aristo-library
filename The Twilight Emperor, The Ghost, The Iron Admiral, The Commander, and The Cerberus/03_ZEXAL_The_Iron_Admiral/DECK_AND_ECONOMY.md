@@ -34,6 +34,11 @@ Source logic supports:
 - not top-end clean-city tech
 - something repaired, inherited, scavenged, or patched together
 
+Concrete progression from the source:
+- it is a "brick phone" model salvaged from the dump / recycling bin, discarded because of a dead-pixel lens and trash battery life
+- its age is an advantage: unregistered on the official Heartland network, it lets him duel and hunt anonymously while Kite tracks only modern Gazers
+- later repaired with workshop spare parts so the AR overlay stops flickering
+
 This matters because Zexal's world is AR-dependent. If the protagonist cannot maintain his own gear, he falls out of the game socially and competitively.
 
 ## The Number as first capital
@@ -144,6 +149,15 @@ Late expansion cards in the source include things like:
 - higher-end fleet upgrades
 - stronger Extra Deck ships
 - city-level prestige pieces
+
+### 7. The flagship decision: Dracossack over Number 101
+
+He recovers Number 101: Silent Honor ARK from the sunken ruins but deliberately does not keep it: Nash needs 101 for his own awakening and story, and holding a piece of that puzzle would put a god's attention on him.
+
+The settled replacement:
+- Mecha Phantom Beast Dracossack becomes the machine flagship: Rank 7, overlaid from two Machina Fortress; an indestructible carrier that launches tokens and shoots cards every turn
+- it is not a Number, so Astral will never collect it, and it survives the finale as the deck's boss
+- Castel, the Skyblaster covers the Rank 4 removal role that 101 would have played
 
 ## The workshop -> deck mirror
 

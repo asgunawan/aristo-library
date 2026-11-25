@@ -37,6 +37,20 @@ Implication:
 
 This is why the protagonist's early rise is possible: he is one of the only poor students willing to treat ugly commons as live ammunition.
 
+## Duel stakes and card transfer rules
+
+- winning an expulsion-stakes duel awards DP (roughly 500 to 1000 for a standard duel) and revokes the expulsion order, protecting the student's place at the academy
+- officially, the opponent's cards do NOT transfer: Duel Academy is a school, not Battle City, and ante rules are forbidden outside supervised special matches
+- the informal workarounds: scavenging cards the humiliated loser drops or rips on the ground, or a token gift card tossed by the defeated student (the Tag Force-style respect bribe)
+- reputation does not improve with these wins; stall/burn play is read as "cheap" and "cowardly," so the winner gains fear and contempt, not respect
+
+## Dorm promotion and graduation mechanics
+
+- dorm promotion requires written and practical exams plus a promotion duel once grades are high enough; hallway wins alone move nothing
+- Jaden is the canonical contrast: he wins 100% of his duels but scores near zero on written tests, so he stays in Slifer Red
+- beating a teacher can satisfy an exam and grants a measure of immunity from later expulsion attempts, but it confers no diploma and no pro status; teachers are petty, so it also paints a target
+- graduation follows the school timeline (three years), capped by senior-year graduation duels where sponsors such as Industrial Illusions and KaibaCorp scout new talent
+
 ## Deck ladder
 
 ### 1. Dumpster Burn - Red Thief

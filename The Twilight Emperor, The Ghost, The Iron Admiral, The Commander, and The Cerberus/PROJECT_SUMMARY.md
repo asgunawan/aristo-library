@@ -4,7 +4,7 @@ This is a temporary working summary based on the current markdown, with the assu
 
 ## Status note
 
-Needs more double checking to capture key points completely. For now, consolidation is not complete, and some `ERA_SOURCE.md` files still need closer, possibly line-by-line review before the cleaned canon layers can be treated as final.
+A full line-by-line audit against the master markdown is complete: every `ERA_SOURCE.md` was re-checked against its cleaned canon layers, the key details that had been dropped were promoted back into the era docs, and two direct contradictions were fixed (the Zexal Blackship ending and the Arc-V deck-stage naming). Anything the original chat left unsettled is marked "(proposed)" or "(undecided)" inside the era folders. The era folders can now be treated as the primary working layer, with the master file kept as the archival source of truth.
 
 ## Source status
 
@@ -73,6 +73,8 @@ Why it works:
 - each deck upgrade mirrors a psychological and class shift
 - the protagonist's rise feels earned because it is tied to hustling, food, DP, dorm rank, and reputation
 
+The middle-act machinery is now concrete in the era docs: the Bandit collapse through counter-losses (Royal Decree, Mobius, Chiron, Jinzo) and medal exhaustion, Tim's 30,000 DP stake that funds the Monarch build, Crowler's public "fluke" challenge and credit-claiming transfer scene, the Society gauntlet (Chazz, Bastion, Alexis, Sartorius) ending in the protagonist's loss to the 4000-ATK Light Ruler while Jaden finishes Sartorius, and Tim's pro-era role as deck-builder and manager.
+
 ### 2. 5D's - The Ghost
 
 This era turns the protagonist into a slum survivor, fugitive, and bounty-hunter type figure.
@@ -80,10 +82,17 @@ This era turns the protagonist into a slum survivor, fugitive, and bounty-hunter
 General identity:
 - starts as the Scrap Phantom in Satellite
 - becomes The Ghost as an illegal but feared presence in the city / highway ecosystem
+- later works under a pseudonym as a Duel Chaser / bounty hunter, with the criminal Mark as a consequence of arrest
 - functions less like a school rival and more like a practical anti-meta mercenary
 
+Concrete arc machinery (now captured in the era docs):
+- the detention-center route: beat Bolt Tanner for Blister's contact, beat Warden Armstrong for release, then Blister supplies the bike, fake signal, and safehouse
+- the settled Fortune Cup outcome: a deliberate semi-final loss to a scouting Yusei, with the payout (~45,000 DP) funding the Gladiator Beast pivot
+- the explicit "no main-character deck" rule: Blackwings rejected because Crow uses them
+- a proposed WRGP endgame: a Team Tradition trio ending in a no-Synchro dueling dojo (roster deliberately left unsettled; the brainstorm's crossover-flavored member ideas are treated as throwaways)
+
 Deck logic:
-- trash chain burn -> bike/speed-burn variants -> upgraded disaster burn -> macro monarch pivot -> late luxury anti-meta builds like trap-heavy Gladiator Beasts / Team Tradition logic
+- trash chain burn -> bike/speed-burn variants -> upgraded disaster burn -> macro monarch pivot -> late luxury anti-meta builds like trap-heavy Gladiator Beasts
 
 Core fantasy:
 - survival under class apartheid
@@ -100,12 +109,15 @@ General identity:
 - treats his cards as a fleet, not as magical companions
 - rises through practical competence, discipline, and machine-control dueling
 - is bound much more personally to Number 50: Blackship of Corn than a normal "ace monster" relationship, making Blackship feel like part economic lifeline, part curse, part identity-marker
+- that bond has a settled arc: the curselike pain subsides into a quiet partnership by the end of Season 1, and at the finale Astral collects Blackship with the other Numbers, which the protagonist relinquishes willingly, continuing with a non-Number fleet and the family business
 
 Deck logic:
 - Cockroach Corn / cheap Rank 4 shell
 - Machina Gadget / Iron Ship
 - Geargia Machina / Iron Fleet
-- eventual higher-end fleet expansion around stronger Rank 4 and Rank 7 options
+- eventual higher-end fleet expansion around stronger Rank 4 and Rank 7 options, settling on Dracossack as the machine flagship (Number 101 deliberately left for Nash's story)
+
+The Season 2-3 layer (Barian threat to the workshop, the Alito friendship and rematch, defending the Industrial District, the Don Thousand crisis) is captured in the era's plot beats.
 
 Core fantasy:
 - protecting family livelihood
@@ -131,6 +143,13 @@ Deck logic:
 - rough Metalfoes transition
 - full Metalfoes command identity
 - Dracoslayer-enhanced control and later war-spec scaling
+- settled stage names: Iron Will (pike stun), Metal Will (pike and shot), Metal Force (line-infantry Metalfoes)
+
+Concrete arc machinery (now captured in the era docs):
+- the colonization sequence: student lieutenants Gonta, Kenji, and Yumi; Diesel defeated and incorporated, supplying a warehouse and D-Wheels
+- the Roget crackdown feedback loop: loose-association arrests radicalize civilians into recruits
+- the Yuya agreement: Crow loses, Yuya wins, so the Commander halts recruitment and stops hunting cops out of pragmatic overextension, not idealism
+- a proposed ending: buying time against Z-ARC for Ray/Reira's En Cards, then becoming a reconstruction leader with a legitimate Metal Force academy
 
 Core fantasy:
 - transforming losers and children into a disciplined machine
@@ -154,6 +173,8 @@ General identity:
 Deck identity:
 - each sibling holds a different top-end style or strategic niche
 - shared prep, scouting, and specialization become part of the team's advantage
+- the settled Skill operating rule: a pre-duel packet scan while the deck loads (inspect three cards, choose the pilot/deck, then shuffle) grants matchup intelligence only, with no mid-duel switching
+- a recurring survival ethic: avoid unwinnable fights, exploit distractions (looting Hanoi outposts during the Tower crisis, hunting bounty hunters instead of Playmaker or the Ignis), prioritize survival and profit
 
 Core fantasy:
 - moving from street survival to information advantage
@@ -268,8 +289,8 @@ What seems safest to preserve:
 - deck evolution as character arc
 - economic and strategic realism layered onto anime settings
 
-## Good follow-up questions for the next pass
+## Resolution of earlier follow-up questions
 
-- Do you want the README to explicitly list all five identity stages, or keep the extra specificity only in the project summary?
-- Is GX still the intended emotional core, or do you now think of the project more as an even five-era ladder?
-- Do you want a later cleanup pass that splits this giant file by series / era so the structure is easier to preserve?
+- The five identity stages are now listed explicitly in each era folder, so the README can stay high-level while the era docs carry the specificity.
+- GX remains the emotional and structural anchor, but the project works as an even five-era ladder; the era docs treat each rung as self-contained.
+- The split-by-era cleanup is done: the master file is preserved untouched as archival source, the era folders are the working layer, and all five `ERA_SOURCE.md` files are verified as a lossless, gap-free tiling of the master.

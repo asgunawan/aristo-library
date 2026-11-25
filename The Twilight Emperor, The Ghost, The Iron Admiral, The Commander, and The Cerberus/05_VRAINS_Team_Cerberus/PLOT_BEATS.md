@@ -39,6 +39,23 @@
 - The triplets remain mercenary and meta-aware rather than heroic in the clean shonen sense.
 - Pivotal moment: they discover that surviving the network is no longer enough; they must choose where to stand inside its wars.
 
+### Season 1 - The Tower of Hanoi choice (settled)
+- Defining choice: the trio deliberately skips the Playmaker-Revolver confrontation at the top of the Tower.
+- They exploit the Tower crisis chaos to raid Knight of Hanoi outposts for data and upgrades (Resort, Longirsu, Dragondark and Dragonhawk).
+- Escape under pressure: the Griefer pushes to crack an unguarded SOL treasury node; the Architect's veto breaks the tie as the network destabilizes; they log out just before the network wipe, keeping their loot but missing the big payout.
+
+### Season 2 - The vulture policy (settled)
+- They deliberately do not hunt Playmaker or the Ignis; by their own math those fights are unwinnable (Firewall Dragon bounces Colossus).
+- Instead they target bounty hunters and vulnerable players, taking cards, data, and money.
+- Recurring survival ethic: avoid unwinnable fights, exploit distractions, prioritize survival and profit.
+- The failed Soulburner ambush - greed in a best-of-3, escaped battered - cements the rule: stick to their weight class.
+
+### Late Season 2 state (proposed)
+- (proposed) The SOL Data Vault 7 heist lifts the Knightmare toolbox (Phoenix, Cerberus, Unicorn, Mermaid) while SOL's security chases the Ignis war; the Architect wins the vault duel solo - one pilot per duel, no mid-duel switch.
+- (proposed) SOL posts a major bounty on "the Cerberus Glitch" and Blood Shepherd (Battle Drones, zone lock) takes it; the Hoarder answers with Colossus and Titan.
+- (proposed) That pressure pushes them from the cafe refuge to a real apartment in the Daimon district.
+- Settled: Borrel cards and the other final upgrades (Apollousa included) are deliberately deferred until a Season 3 phase.
+
 ### End State
 - Team Cerberus rises from basement poverty to durable network power
 - they become data brokers / high-level survivors rather than moral champions

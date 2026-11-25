@@ -73,6 +73,11 @@ Broken-knee starting point:
 Economic meaning:
 - the Architect turns scattered code into infrastructure
 
+### Deck timeline (settled)
+- SPYRAL replaced the original Prank-Kids plan because Meow-Meow-Mu is a 2020 release (Phantom Rage), outside the era's pre-2020 card pool; SPYRAL is era-legal (2016-2017) and fits the gambler-cheater vibe
+- order of coming online: SPYRAL first (the Super Agent pull), Orcust second (the Galatea core), Thunder Dragon last (Colossus)
+- Orcust and Thunder Dragon are the later, higher-end upgrades from the 2018 sets; each broken knee is fixed one purchase at a time
+
 ## Cerberus Shift economy
 The team's special advantage is not simply "we own three decks."
 It is that they can choose which deck actually enters the match.
@@ -83,6 +88,24 @@ That creates a new economic layer:
 - forcing the opponent to prepare for the wrong sibling is capital
 
 In this era, identity itself becomes a resource.
+
+### The Skill: "Cerberus Shift" (settled operating rule)
+The settled mechanic is a pre-duel packet scan that runs while the opponent's deck is still loading:
+- Scan: three cards are intercepted in the loading stream and read for archetype intel
+- Shift: the triplets choose the pilot and deck based on the matchup
+- Shuffle: the deck finishes loading, is shuffled, and only then does the duel begin
+The scan grants matchup intelligence only, never top-deck knowledge. This explicitly supersedes the earlier brainstorm framing in which the Skill fed SPYRAL's guesses ("you never miss"); after the shuffle the Griefer's Super Agent calls are genuine blind guesses. One pilot per duel - no switching mid-duel.
+
+## The cafe period: the lived-economic baseline
+After the Tower of Hanoi, the team rents a booth at Net-Space Cafe 24h, posing as pro grinders, and runs a three-shift schedule on one rig:
+- 08:00-16:00 - Architect (day shift): grinds low-level bots, manages inventory, codes bounty-alert scripts
+- 16:00-00:00 - Griefer (prime time): farms casuals in the lower plazas, builds the "jerk" reputation
+- 00:00-08:00 - Hoarder (graveyard): defends the account rank, stalls pros with Colossus
+The Ramen Line:
+- income: ~1,000 credits/day (low-level bounties plus junk data chip sales)
+- expenses: ~900/day - booth rent 500, food 300, hygiene 100 (shared shower token)
+- savings: ~100/day toward the missing boss monsters
+Eviction is one bad losing streak away; that pressure is the lived-economic baseline of the early city period.
 
 ## Progression logic
 

@@ -52,8 +52,9 @@ The important logic:
 
 The Arc-V era has a clearer named evolution than I captured before. The story works best if this deck ladder is treated as a military armory.
 
-### Phase 1 - Iron Pike
-Formerly the early Iron Will / Iron Statue phase.
+Stage names are the author's settled decision, not a proposal: Iron Will (pike stun), Metal Will (pike-and-shot), Metal Force (line-infantry Metalfoes).
+
+### Phase 1 - Iron Will
 
 Role:
 - pre-Pendulum anti-fun survival deck
@@ -83,7 +84,7 @@ Why it matters:
 - this is the ideology phase
 - the Commander proves you can beat richer kids with discipline, refusal, and field compression
 
-### Phase 2 - Iron Pike & Shot
+### Phase 2 - Metal Will
 Early hybrid phase after access to incomplete Metalfoes material.
 
 Role:
@@ -112,12 +113,12 @@ Why it matters:
 - this is the debt-and-experiment phase
 - the school is literally field-testing black-market doctrine on children
 
-### Phase 3 - Metal Line Infantry
+### Phase 3 - Metal Force
 The first truly coherent Metalfoes army deck.
 
 Role:
 - full-power school doctrine
-- this is where the dojo becomes Metal Will / Metal Force in practical terms
+- this is where the dojo becomes Metal Force in practical terms
 
 Economy:
 - paid for through entry fees, recruitment fees, and whatever ugly bargain made the fusion package possible
@@ -147,7 +148,7 @@ How it plays:
 Why it matters:
 - this is where the deck stops being a deck and becomes a drill manual
 - any student who follows orders correctly can execute the line
-- this is the foundation of the Metal Will phalanx
+- this is the foundation of the Metal Force phalanx
 
 ### Phase 4 - Metal Force / Dracoslayer Division
 Later campaign-grade build, especially once the Arc-V material widens into Synchro Dimension conflict.
@@ -191,16 +192,16 @@ One of the most important things I missed before is that the deck is not distrib
 The source strongly suggests a hierarchy like this:
 
 ### Rank 1 - Infantry
-- pure Metalfoes / line-infantry style lists
+- pure Metalfoes line-infantry lists: scale, pop, set, fuse
 - enough to hold checkpoints, defend warehouses, and outplay untrained duelists
 
 ### Rank 2 - Officers
-- upgraded hybrids with better Pendulum control, extra engines, or privileged cards
+- Metalfoes hybrids upgraded with Luster Pendulum, the Dracoslayer for Pendulum control and Synchro access
 - trusted with raids, local command, and zone control
 
 ### Rank 3 - Warlords / sector leaders
-- Dracoslayer-enhanced or otherwise premium variants
-- trusted with the real ace-level weapons
+- full-power Metalfoes Dracoslayer variants with Ignister Prominence as the ace
+- ride custom D-Wheels tuned by Kenji
 - can function independently without the Commander standing behind them
 
 This matters because the Commander's real power is not only in playing the deck. It is in deciding who gets which version of the deck.
@@ -219,12 +220,19 @@ That means:
 
 This is why the phrase "children of the metal" works. The students are not just duelists anymore. They are a supply chain with uniforms.
 
+### Synchro-dimension supply strategy
+- Metalfoes cards are the controlled "gun" supply for infantry: the Commander and Nezumi are the only sources, so every recruit depends on the network for ammunition.
+- Luster Pendulum, the Dracoslayer is an imported officer upgrade, shipped in through Nezumi/LDS as prototype Tuners; too valuable for grunts.
+- Blackwing - Gofu the Vague Shadow is locally scavenged Commons trash, handed out like candy.
+- Ignister Prominence is reserved for gang leaders (Diesel holds one; the Commander keeps two), so a defecting leader's ace becomes dead paper without the Pendulum supply.
+- Tuner Famine (proposed): buy up every local Tuner (Junk Synchron, Debris Dragon, Nitro Synchron) to manufacture scarcity and funnel Common recruits toward Metal Force.
+
 ## Key truth of Arc-V
 
 Arc-V is strongest when the deck ladder reads like military modernization:
-- Iron Pike = hold the line with cheap bodies
-- Pike & Shot = mix old doctrine with dangerous new tools
-- Line Infantry = repeatable formation warfare
+- Iron Will = hold the line with cheap bodies
+- Metal Will = mix old doctrine with dangerous new tools
+- Metal Force = repeatable formation warfare
 - Dracoslayer Division = officer-grade mechanized escalation
 
 The Commander is scary because he understands that once you control supply, doctrine, and promotion, every child with a deck becomes part of your army.

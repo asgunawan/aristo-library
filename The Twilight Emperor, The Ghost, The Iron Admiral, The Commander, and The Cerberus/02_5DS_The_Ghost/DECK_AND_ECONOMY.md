@@ -18,6 +18,7 @@ That means:
 ### 1. Satellite scarcity
 - no real card shop economy
 - scavenging and repair culture
+- barter is king: working cards, pristine parts, and labor are the real currency
 - damaged cards are normal
 - most resources are about food, shelter, parts, and chips
 
@@ -28,10 +29,12 @@ That means:
 
 ### 3. Urban illegality
 - once topside, the protagonist needs not just cards but a fake signal, a hidden garage, sleeves, clothes, and a presentable body
+- income shifts from barter to underground betting duels and cash rent (no ID scan); the fake ID signal (~10,000 DP) and camouflage are the major costs
 - economic rise is tied to camouflage
 
 ### 4. Reputation income
 - bounty work and tournament invitations become the real sources of upward movement
+- the real earning mechanism: a pseudonymous Duel Chaser / bounty hunter career registered under the fake signal, with bounties collected anonymously via terminal
 - the deck must stay dangerous enough to win, but cheap enough to remain plausible for an outlaw
 
 ## Deck ladder
@@ -39,6 +42,7 @@ That means:
 ### 1. Chain Burn / Trash Punishment
 Function:
 - early Satellite survival
+- the distinct ground-duel / gang-survival deck: a 40-card, 100% common Trash Chain Burn build, safe to flash at gangs because it looks worthless
 - punishes the speed and swarm of Synchro-era decks
 
 Meaning:
@@ -48,6 +52,7 @@ Meaning:
 
 ### 2. Bike Burn / Speed World abuse
 Function:
+- a separate Riding Duel build, not a reskin of the ground deck: Speed World 2 bans normal spells, so the burn runs on common traps plus the field mechanic's own 800-damage shots (remove 4 Speed Counters)
 - turns Riding Duel infrastructure itself into part of the burn plan
 
 Meaning:
@@ -65,15 +70,19 @@ Meaning:
 ### 4. Macro Monarch pivot
 Function:
 - anti-grave, anti-Synchro, anti-flow budget power deck
+- the Fortune Cup deck: three off-the-shelf "The Dark Emperor" structure decks (~3,000 DP), a cheap Tier 1 answer to graveyard-reliant Synchro play
 
 Meaning:
 - carries the old Emperor logic into the faster era
 - an ideological bridge from GX into 5D's
 
-### 5. Luxury anti-meta / prestige phase
+### 5. Gladiator Beast pivot / prestige phase
 Function:
-- later refinements, possible Gladiator Beast or prestige anti-meta options
+- settled post-tournament refinement: Gladiator Beasts, bought with the Fortune Cup payout (~45,000 DP) as a used pro core through Blister's connection
 - used when the Ghost is no longer just poor, but established
+
+Creative rule:
+- explicit "no main-character deck" rule: Blackwings were rejected because Crow Hogan uses them; Gladiator Beasts were chosen as a non-main-character archetype
 
 Meaning:
 - outlaw taste becoming elite taste without losing the underlying cruelty

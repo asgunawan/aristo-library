@@ -15,6 +15,9 @@
 - Meets or solidifies partnership with Turtle Tim.
 - Wins money and status through a tag-tournament / heist-like phase.
 - Reinvests badly by beautifying the burn deck instead of evolving it.
+- Splurges the roughly 20,000 DP heist winnings on holo upgrades for his walls, shinier stall cards, and lobster sandwiches while ignoring the Thestalos in the display case.
+- Loses consecutive Obelisk tournament rounds to prepared counters: Royal Decree flipping his walls offline, a Mobius clearing his Cannon and Bind in one move, Chiron the Mage popping every set card, and even his own Lava Golem tributed away for Jinzo.
+- Runs out of medals and is turned away from the next tournament's registration desk - the concrete trigger of the Bandit-to-Monarch pivot.
 - Gets punished by meta adaptation and hard counters.
 - Learns that flashy poverty is still poverty.
 - Pivotal moment: the first big Tim-backed tournament score tricks him into believing temporary success is permanent mastery.
@@ -29,6 +32,9 @@
 - Pivotal moment: "Passive play loses" becomes the principle that kills the Bandit and creates the Monarch.
 
 ### Act 4 - Blue Legitimacy
+- Crowler publicly brands him a fluke in a school-wide assembly and issues a mandatory invitation back to the Obelisk tournament, planning a public execution of the "one-trick pony."
+- Wins the tournament as the Monarch instead, dismantling Obelisk elites who side-decked against a Bandit who no longer exists.
+- Asks for the Obelisk Blue transfer form on the winner's podium; Crowler erupts in his office, then realizes the reformed Bandit is living proof his teaching works, claims credit for the reform, and signs the transfer.
 - Validates Crowler's worldview enough to earn promotion to Obelisk Blue.
 - Moves into luxury and institutionally sanctioned success.
 - Plays stable, efficient Frog Monarch variants.
@@ -39,6 +45,8 @@
 
 ### Act 5 - Chaos Necessity
 - Society of Light exposes the limits of pure monarch stability.
+- The gauntlet runs in order: Chazz, then Bastion, then Alexis, then Sartorius himself in the White Dorm Solarium.
+- Against Sartorius, he disrupts the turn-skip strategy - destroying Light Barrier and banishing The World - but loses when he draws no answer to the 4000-ATK Arcana Force EX - The Light Ruler; Jaden remains the one who finishes Sartorius.
 - Banishment pressure and ideological takeover force deck evolution.
 - Enters a war-room mentality with Tim.
 - Integrates Chaos Sorcerer and D.D. Survivor into the shell.
@@ -49,6 +57,7 @@
 ### End State - The Gatekeeper
 - Survives the larger GX supernatural chaos without becoming its emotional center.
 - Graduates at the top end of the academy hierarchy.
+- Two pro-entry routes were sketched (proposed): a graduation-duel sponsor/draft route where sponsors like Industrial Illusions and KaibaCorp scout the senior-year graduation duels, or an unglamorous underground/mercenary route where a stall player is hired specifically to take out difficult opponents.
 - Enters the pro scene as a feared, efficient, emotionally distant legend.
 - Final role: the Gatekeeper, the duelist others must beat to prove they belong.
 

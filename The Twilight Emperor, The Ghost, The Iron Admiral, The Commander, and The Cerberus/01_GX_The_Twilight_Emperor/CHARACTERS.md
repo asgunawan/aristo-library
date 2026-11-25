@@ -40,6 +40,9 @@ Narrative function:
 - gives the protagonist a real economic and emotional partnership
 - helps ground the "heist" and tag phases
 - acts as a stabilizer whenever the protagonist becomes too arrogant or abstract
+- quietly saves every Yellow-tournament win for months (his Wall deck costs almost nothing to maintain), culminating in the 30,000 DP stake that funds the unfinished Monarch build when no one else will lend to a Bandit
+- evolves from pure Wall player into a defensive Rock/Granmarg "Moving Fortress" monarch build (Legendary Jujitsu Master, Golem Sentry, Giant Rat fodder) after being repaid
+- becomes the protagonist's deck-builder and manager in the pro era, the financial engine behind the Gatekeeper career
 
 ### Dr. Vellian Crowler
 Role:

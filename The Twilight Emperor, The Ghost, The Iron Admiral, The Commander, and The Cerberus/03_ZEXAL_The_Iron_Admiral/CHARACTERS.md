@@ -37,6 +37,11 @@ Narrative function:
 - makes the dueling identity feel embodied rather than just strategic
 - ties economy, deck choice, and psychology together
 
+Status arc:
+- early Season 1: active curse; the pain and hoarding pressure are real and material (documented above)
+- end of Season 1: the pain subsides; the relationship settles into a quiet partnership, a heavy silent anchor rather than an active possession
+- finale: Astral collects it along with the other Numbers; the protagonist accepts the loss and relinquishes it willingly
+
 ### Father / Workshop Figure
 Role:
 - livelihood anchor / practical support / class identity source
@@ -60,6 +65,27 @@ Role:
 Narrative function:
 - represents the brighter, destiny-driven version of Zexal
 - the Iron Admiral gains meaning by being the opposite kind of important person in the same world
+
+### School-Era Supporting Cast (Season 1)
+- Mr. Kay: computer teacher possessed by Number 34 (Terror-Byte); the virus arc starts in the school lab, and the protagonist, as the tech-support kid, is first to trace it
+- Flip Turner: the cheater who scams students out of Xyz monsters; his Ultra C trap fails against Forbidden Lance, and he becomes a lackey/informant on the underground card market
+- Cathy: the shy cat-controlling girl behind the locker "ghost"; beaten by Machina Fortress, her cat faction later warns the shop when Kite or gangs approach
+- School festival: his class runs a "Beat the Iron Admiral" Speed Duel booth, farming wins against casual students
+
+### Alito
+Role:
+- Barian Emperor who wants a real fight; rival, then frenemy
+
+Narrative arc:
+- Season 2: wanders into the shop looking for a brawl; the Battlin' Boxers duel against the Iron Fleet ends in laughter and respect, and he declares the shop a "Barian-Free Zone"
+- Season 3 rematch: Don Thousand's curse erases his memory of the friendship; the rematch is won with traps and tactics (Wiretap into Dimensional Prison) rather than Numbers
+
+### Anna Kaboom
+Role:
+- WDC Duel Coaster rival
+
+Narrative function:
+- her Rank 10 Train duel (Gustav Max) ends with Dimensional Prison banishing her flagship; she is knocked out of the coaster and he advances
 
 ### Kite / Arclight / Vetrix / Quattro / other Number-space elites
 Role:

@@ -33,8 +33,13 @@
 ### Act 5 - WDC Legitimacy
 - Enters the World Duel Carnival.
 - Uses machine control and non-destruction pressure to beat flashier duelists.
+- Duel Coaster tactics: he brakes and hangs back on the Technical Course, letting aggressive duelists knock each other out.
+- Anna Kaboom's Train duel: her Rank 10 Gustav Max is banished by Dimensional Prison and she is knocked out of the coaster.
 - Gains public reputation and economic upgrade path.
 - Beats Quattro or equivalent high-profile rivals.
+- The Quattro win becomes a televised workshop moment: on the broadcast his father proudly identifies the salvaged Machina Fortress (pulled from a crushed sedan in Sector 4), and the shop's customers cheer.
+- Concrete follow-through: prize money funds shop upgrades (hydraulic lift, waiting-room TV, a hired helper), and his status climbs to school legend and Pro League shortlist (Mr. Heartland's sponsorship list, Kite's "Do Not Engage" mark).
+- Title decision: he explicitly keeps the "Iron Admiral" title at the WDC point; the "Iron Sovereign" label is only considered later (undecided at this stage).
 - Pivotal moment: Heartland is forced to acknowledge that the mechanic's son belongs on the big stage.
 
 ### Act 6 - Ceiling Contact and Expansion
@@ -43,10 +48,20 @@
 - Deck upgrades become city-defense or broader-control tools rather than only personal ladder-climbing.
 - Pivotal moment: he stops being a local grinder with a cursed ace and becomes a city-level force.
 
+### Act 7 - The Barian War (Season 2-3)
+- The Barian threat reaches the workshop: the shop hardens into a bunker (reinforced shutters, back-up generators) and shelters Sector 4's neighbors.
+- Alito friendship: he walks in looking for a real fight; the Battlin' Boxers duel ends in mutual respect and the shop becomes a "Barian-Free Zone."
+- The Number 101 decision: he finds Number 101: Silent Honor ARK in the sunken ruins but deliberately does not take it, because Nash needs it for his own story; Mecha Phantom Beast Dracossack becomes the machine flagship instead.
+- The Sargasso assault: he holds the Industrial District line beside his father and strips defeated Barian Duel Disks for parts (hybrid Human-Barian tech, proposed).
+- Alito rematch: Don Thousand's curse erases the friendship's memory; the rematch is won with traps and tactics (Wiretap into Dimensional Prison), not Numbers.
+- The Don Thousand crisis: Fake Numbers infect the city grid and machines go berserk; he purges the virus like a bad firmware update, interfacing Gear Gigant X with the shop mainframe to create a local safe zone.
+- Pivotal moment: the fleet becomes a defensive institution, not just a ladder.
+
 ### End State
 - local poverty has been transformed into industrial power
 - the family/workshop life survives and expands
-- Blackship remains central, meaning the era ends not with purity, but with managed obsession
+- at the finale, Astral collects all the Numbers, including Blackship of Corn; the protagonist accepts the loss and relinquishes it willingly ("the contract is fulfilled")
+- he continues with a non-Number machine fleet (new ace undecided between Castel, Number F0: Utopic Future, or the Dracossack/Exciton core) and expands the family business ("Ironworks & Dueling Solutions")
 
 ## Identity Ladder
 - poor collector
