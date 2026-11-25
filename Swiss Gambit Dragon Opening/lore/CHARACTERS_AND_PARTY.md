@@ -19,50 +19,87 @@ This file consolidates the working notes listed below while preserving their sou
 - The cleanest party shape is a 4-person combat core plus a fifth-member ranger for roaming operations.
 - The summoning should read as a desperate kingdom gambit that found a highly compatible but not cosmically unique hero candidate.
 
-## Newly locked: party character sheet
+## Newly locked: cast, names, and relationship sheet
 
-The full party, as currently vibed. Four distinct registers plus Colin as the glue.
+All six core Arc 1 characters are now named and grounded in distinct social registers (Midwestern Earth + HRE/Central European medieval).
 
 ### Party structure
 
-- CORE BOSS UNIT = paladin + healer + mage + Colin (the four-person clean fight)
-- WAR-ROAMING UNIT = + ranger (scouting and patrol; the fifth, not in the boss-fight core)
+- CORE BOSS UNIT = Marquard (paladin/tank) + Adelheid (healer) + Rieke (mage) + Colin (the four-person clean fight)
+- WAR-ROAMING UNIT = + Kaspar (ranger; scouting and patrol — the fifth, not in the boss-fight core)
 
-Note: "tank" in older notes = the PALADIN. They are the same person — the paladin is the mace-and-shield tank. "Tank" is his role, not a separate member.
+Note: "tank" in older notes = the PALADIN (Marquard). They are the same person — mace-and-shield front line.
 
-### Paladin (the tank) — male
+---
 
-- the kingdom's UNOFFICIAL SPEAKER: blunt, common-sense, the one who can say the thing the kingdom won't ("you have the key to the vault, borrow a hundred kilos")
-- high-ranking Church emissary; knows the kingdom's real political shape better than most
-- gave Colin the souvenir box (the gold + jewelry) at the Callback 1 goodbye
-- mace and shield; the anchor of the front line
-- PAYLOAD: Callback 3 — the Church loyalty crisis (choosing between his vows and the kingdom)
+### Colin Whitmore (the glue) — male, ~20, Earth (Ohio)
 
-### Healer — female
-
-- doctor + "respected princess" from the Church: her status is both medical and noble/ecclesiastical
-- RESERVED by default, but genuinely OPEN and EXCITED around Colin specifically — he is the one person she drops the formal register with
-- PAYLOAD: Callback 2 — the medicine (learning Earth medicine vs. potions, the cholera camps)
-
-### Ranger — male
-
-- the veteran; knows the kingdom better than anyone — geography, terrain, the information network
-- "ol' reliable": not flashy, but he already knows the answer before you finish asking
-- runs a network of scouts and contacts
-- PAYLOAD: the frontier (refugee/bandit scouting — he reports the encirclement) and the closing (walking the Swiss through the geography on the map)
-
-### Mage — female
-
-- the gremlin / chaos agent: wants to know everything about everything, and does not wait for permission
-- the teleporter (the "singularity", treated like a premiere scientist); she does the heavy/cargo transits, not Colin
-- reckless enough to dismantle the tablet (the iPad) and to secretly teleport to Earth
-- PAYLOAD: the double-life logistics (all crossings run through her) + the two-worlds curiosity (already in motion)
-
-### Colin (the glue)
-
+- summoned at ~18, spent ~2 years in the kingdom, returned to Year 2 Information Systems
 - systems-logic brain; sees spells as scripts, coordinates the party into a flow (debug/optimize/combine)
-- organizer, not caster: he makes the four of them interlock, which is the whole reason the party needs him
-- payload: the entire arc — burnout, the double life, the gambit
+- organizer, not pure caster: he makes the four of them interlock, which is why the party needs him
+- PAYLOAD: the entire arc — burnout, the double life, the Swiss gambit
+
+### Maren Whitmore (the sister) — female, ~18, Earth (Ohio)
+
+- two years younger than Colin; the gap closed while he was missing, so she is now in the same college and Information Systems degree
+- practical, sharp, slightly over-responsible from two years of watching the family deal with Colin's disappearance
+- shows care through logistics, not speeches (*"let's study together," "let me help you pick a car on Marketplace," "you haven't slept"*)
+- PAYLOAD: the Earth emotional anchor; her growing worry turns into confrontation in Phase 3, and Colin deliberately keeps her in the dark so her ignorance is her legal armor
+
+### Marquard von Dorn (Paladin / Tank) — male, early 30s
+
+- **name/background:** *Marquard* ("march-warden / border guard") + *von Dorn* (minor borderland *Ministeriale* knightly house, not pampered court nobility); second son given to the Church's militant order who rose by competence
+- the kingdom's UNOFFICIAL SPEAKER: blunt, dry humor, zero patience for royal ceremony — the one who says what the crown won't (*"you have the key to the vault, borrow a hundred kilos"*)
+- high-ranking Church emissary; mace and shield; anchor of the front line
+- gave Colin the souvenir box (gold + jewelry) at the Callback 1 goodbye
+- **core flaw:** genuinely believes in oaths and order; when the Church hesitates in Callback 3, he cannot laugh it off — it cracks his identity in half
+- PAYLOAD: Callback 1 (the gold temptation), Callback 2 (*"50 or 100 kg?"* comedy), Callback 3 (the Church loyalty crisis)
+
+### Adelheid von Breitenbach (Healer) — female, mid-20s
+
+- **name/background:** *Adelheid* ("noble nature") + *von Breitenbach* (old, wealthy noble house with deep ecclesiastical ties — imperial-abbey canoness/princess-abbess track, educated in Latin, theology, and anatomy)
+- doctor + "respected princess" from the Church: status is both medical and noble/ecclesiastical
+- RESERVED and marble-composed in public (used to being treated like a living relic or political prize), but genuinely OPEN and EXCITED around Colin — drops the formal mask and becomes a stubborn doctor obsessed with *why* fevers kill after wounds heal
+- **core flaw:** quietly overworks herself and carries personal guilt for every patient magic could not scale to save
+- PAYLOAD: Callback 2 (Earth medicine vs. potions, the cholera camps) + shares the Church bind in Callback 3
+
+### Rieke Bodeker (Mage) — female, early 20s
+
+- **name/background:** *Rieke* (snappy diminutive of Friederike/Ulrike) + *Bodeker* ("cooper / barrel-maker" — burgher artisan guild family, **not** noble; fits the lore rule that the spark appears randomly in commoners)
+- the gremlin / chaos agent: zero reverence for authority or property, clawed her way into the royal academy on raw terrifying talent
+- the teleporter ("singularity", treated like a premiere scientist); handles heavy/cargo transits, not Colin
+- speaks affection in technical shorthand (*"did the transit damage you?"* = *"I'm glad you're alive"*)
+- **core flaw:** treats danger and political boundaries as experimental variables — dismantles Colin's iPad without asking and sneaks into his Ohio storage unit uninvited
+- PAYLOAD: double-life logistics (all crossings/cargo run through her), the Earth-tech curiosity/detour, and the Bern teleport demo
+
+### Kaspar Holzer (Ranger) — male, late 30s–early 40s
+
+- **name/background:** *Kaspar* + *Holzer* ("woodsman / forester" — plain frontier occupational surname, neither noble nor Church)
+- career frontier scout who survived twenty years of border skirmishes and monster sweeps before Colin was ever summoned
+- "ol' reliable": quiet, dry, already knows the answer before you finish asking; runs a network of frontier scouts and contacts
+- **core flaw:** too seasoned to ever relax — spots both the rival coalition encirclement and Colin's burnout months before anyone else wants to admit it
+- PAYLOAD: frontier intelligence (buffer-kingdom collapse foreshadow, Callback 3 encirclement map) and the Bern closing (walking the Swiss delegation through kingdom geography)
+
+---
+
+### Peer-to-Peer Relationship Matrix (How They Bounce Off Each Other)
+
+- **Marquard ↔ Adelheid (Two Sides of the Church):** Same institution, opposite class origins — blunt minor-knight soldier vs. sheltered high-noble canoness. He is mildly protective in a grumpy older-brother way; she is the only one who can shut him up with one polite sentence. In Callback 3, their shared Church vows put them in the exact same vise, and they react oppositely (he gets angry; she gets cold and methodical).
+- **Marquard ↔ Rieke (Order vs. Chaos):** Constant low-grade bickering. He thinks she is going to blow up a tower or start a diplomatic incident; she thinks he is a walking suit of armor who does not understand how anything works. Secretly, he trusts her teleportation with his life, and she hides behind his shield without hesitation.
+- **Adelheid ↔ Rieke (Noble Scholar vs. Artisan Tinker):** Quietly close friends who argue over *method*. Adelheid is careful, clean, and ethical; Rieke wants to crack everything open to see how it ticks. During the medicine beats, Adelheid focuses on saving patients while Rieke tries to reverse-engineer the offline tablet.
+- **Kaspar ↔ Everyone (The Adult in the Room):** Treats Marquard as an equal, treats Rieke like an unexploded bomb he is fond of, and respects Adelheid's grit. With Colin, Kaspar is the **only** one not dazzled by Earth gadgets — he looks at Colin's tired eyes and asks the uncomfortable practical question (*"How long can you keep doing this before your side notices?"*).
+
+---
+
+### Arc 1 Spotlight Map (Balancing Screen Time)
+
+| Character | Phase 1 (Opening / CB1) | Phase 2 (Summer / CB2) | Phase 3 (Walls Close / CB3) | Phase 4 (Bern Closing) |
+|---|---|---|---|---|
+| **Maren** | Emotional anchor, college reunion | Study partner, MacBook gift, helps pick $3k car, growing worry | Confrontation (*"what are you in?"*), Colin keeps her clean | Absent (protected by ignorance) |
+| **Rieke (Mage)** | Mirror stone message, CB1 banter | **Big spotlight:** iPad, cargo dock, sneaks to Ohio | Preps Bern relay lock | Runs the Bern teleport demo |
+| **Marquard (Paladin)** | **Big spotlight:** CB1 banter, gives souvenir gold box | *"50 or 100 kg?"* comedy beat | **Big spotlight:** Church loyalty bind | Encampment presence (Church bomb) |
+| **Adelheid (Healer)** | Warm CB1 reunion | **Big spotlight:** Earth medicine vs. potions, cholera camps | Shares the Church bind with Marquard | Encampment presence (Church bomb) |
+| **Kaspar (Ranger)** | Dry CB1 check-in; notices Colin isn't resting | Drops buffer-kingdom collapse rumor + quietly warns Colin he looks ragged | **Big spotlight:** Lays out the coalition encirclement map | Walks Swiss delegation through the kingdom map |
 
 ## Retained source material
 

@@ -68,9 +68,8 @@ Quick reminder of what is established, what still needs a name, and what is deli
 - [kingdom name] � placeholder
 - [king's name/title] � placeholder
 - [name], [title] of the envoy / diplomat � placeholder
-- [name] of the mage, healer, paladin, ranger, tank � placeholders
+- **Locked cast (see `lore/CHARACTERS_AND_PARTY.md`):** Colin Whitmore, Maren Whitmore (sister), Marquard von Dorn (paladin/tank), Adelheid von Breitenbach (healer), Rieke Bodeker (mage), Kaspar Holzer (ranger)
 - [name] of the Church / [name] the mage must "call" � placeholder
-- Colin's surname — locked: Colin Whitmore
 - The older humanizing Fedpol officer, the senior FSS officer, the DV officer, the commander, the cameraman � unnamed, fine as archetypes for now
 
 ## Deliberately Unresolved (future beats)

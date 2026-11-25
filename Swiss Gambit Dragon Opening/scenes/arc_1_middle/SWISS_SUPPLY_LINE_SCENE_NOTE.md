@@ -92,6 +92,8 @@ Colin does not put the two facts together yet. But the reader can start to:
 
 Then the catalyst lands, reported the same way — **a small buffer kingdom on the frontier collapses into a succession crisis / brief civil war, quietly fomented by the rival coalition.** The wave of refugees begins.
 
+**Kaspar's beat (so the Ranger is felt before Callback 3):** Kaspar Holzer is the one laying this out — dry, matter-of-fact, zero panic. And right after the briefing, while everyone else is still excited about tablets and tools, Kaspar is the **only** one who looks at Colin's tired eyes and drops the uncomfortable practical question: *"How long can you keep running this before your side notices?"* Colin brushes it off. Kaspar doesn't argue — he just remembers.
+
 It is not bad luck. It is the first visible move of the encirclement. But Colin just sees the refugee numbers climbing and the frontier lords starting to panic.
 
 ## 6. The internship decision

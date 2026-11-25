@@ -20,15 +20,14 @@ Quick reminder of what is established, what still needs a name, and what is deli
 
 ## The Sister
 
-- two years younger than Colin; the gap closed while he was gone, so she is now at the same college
+- **Maren Whitmore** — two years younger than Colin; the gap closed while he was gone, so she is now at the same college (same IS degree)
 - the emotional anchor of the opening — the face the false-normalcy is built around
-- unnamed for now (per "no naming other characters yet")
 
 ## The Party (via the mirror + the kingdom visit)
 
-- the mage is the teleporter (Colin is NOT); worried-in-technical register, sends the "did the transit damage you" message
+- **Rieke Bodeker (Mage)** is the teleporter (Colin is NOT); worried-in-technical register, sends the "did the transit damage you" message
 - the party chimes in together over casual messages; they envied and pitied Colin in one breath during the callback
-- tank, healer, paladin, ranger — still archetypes, unnamed
+- **Marquard von Dorn (Paladin/Tank)**, **Adelheid von Breitenbach (Healer)**, **Kaspar Holzer (Ranger)** — full bios and peer dynamics locked in `lore/CHARACTERS_AND_PARTY.md`
 
 ## The Stash / Continuity (locked)
 

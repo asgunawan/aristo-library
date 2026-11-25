@@ -42,6 +42,21 @@ This is the foundation. Everything else follows from it.
 
 ---
 
+## 1B. The Three-Bucket Macro Filter (Why the Walls Close In From *Both* Sides)
+
+Whenever a reader asks *"Why can't they just use magic / why can't Colin just keep smuggling?"*, every kingdom problem sorts into one of three buckets:
+
+| Bucket | Rule | Examples | Who solves it |
+|---|---|---|---|
+| **1. Magic-solvable, just un-optimized** | Native mages cast by rote, not process. Colin's "systems debugger" brain reorganizes *how* they use existing magic. | Healers triaging severe cases instead of burning mana on mild dehydration; mages chaining heat/evaporation spells into kilns, saltworks, or sterilizing tools instead of one-off casts. | **Colin + Kingdom mages** (no Earth imports needed) |
+| **2. Magic-impossible, low-mass / high-leverage Earth fix** | Magic cannot kill germs, scale to thousands, or store encyclopedias — but a single suitcase or pallet from Earth changes the curve. | ORS packets ($0.15/life), chlorine tablets, berberine, walkie-talkies, offline Wikipedia tablets, precision fasteners/files as reverse-engineering templates. | **Colin's Phase 2 solo supply line** (10×10 storage unit + beater car + Rieke's cargo pulls) |
+| **3. Magic-impossible AND teleport-mass-impossible** | Solvable by modern Earth industry, **not** solvable by one 20-year-old smuggling cargo on one mage's mana budget. | Bulk grain to feed 50,000+ refugees, industrial fertilizer, steel tonnage, rail/road logistics, sustained multi-front war supply against a continental coalition. | **Requires state-level Earth backing** — this is the kingdom-side ceiling that forces the **Swiss Gambit** |
+
+**Why this matters for Phase 3 ("The Walls Closing In"):**
+Colin doesn't flee to Switzerland *only* because the FBI/IRS-CI caught his pawn-shop structuring. Even if America never noticed him, **his solo supply chain just hit Bucket 3**. One kid with a storage unit can save a camp from cholera; he cannot hold up a Germany-sized kingdom against a rival coalition. Both walls — federal compliance on Earth, and raw mass/throughput physics in the kingdom — close in at the exact same moment.
+
+---
+
 ## 2. What the Kingdom Needs (By Function)
 
 The kingdom's problems are mundane problems. They're solvable with cheap, boring, modern stuff.
