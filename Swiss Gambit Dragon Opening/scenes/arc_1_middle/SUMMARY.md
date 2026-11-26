@@ -22,7 +22,7 @@ Reading order:
 
 - Rieke runs all transits (cargo pulls weekly; the mage's one unauthorized Earth visit is the depot incident in Supply Line)
 - the mirror stone is receive-only for Colin, plus the pre-agreed one-way crystal-pulse knock
-- gold strategy: plain, deliberately-inconsistent rings; the smith alloys new batches down to ~18k — too late, because the early 24k sales, the foreign trace-element signature, and the mid-summer karat shift are all already permanent records
+- gold strategy: plain, deliberately-inconsistent rings; the smith alloys new batches down to ~18k — too late, because the early 24k sales and the mid-summer karat shift are already permanent counter records, and the metal's foreign signature rides in every piece regardless of karat, waiting for the lab that later confirms what no counter can see
 - bulk antibiotics are illegal without prescription; berberine is the legal alternative (Callback 1's gift was one personal blister pack — the limit is itself a plot point)
 - the internship dies mid-crisis at fall midterms, not at semester start
 

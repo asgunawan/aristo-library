@@ -117,7 +117,7 @@ The AHA arrives in the conversation. The blacksmith, initially confused (why wou
 
 The smith also pays off the promise the Fumble left open: he alloys the new batches down from the kingdom's coin-grade purity to roughly 18 karat, so the rings stop reading as impossibly-clean metal and start reading as ordinary heirlooms. Colin leaves the conversation genuinely believing he has closed the problem.
 
-He has not. Two things alloying cannot fix: the XRF log of the refused Fumble bar and the early-summer sales are already permanent records — you cannot un-log data — and every piece, no matter the karat, still carries the kingdom's foreign trace-element signature, because that is where the metal was mined. And a purity shift of its own is a pattern: 24k in June, 18k in August, same face, is exactly what a supplier changing source looks like. The smart fix merely changes which evidence convicts him.
+He has not. Two things alloying cannot fix: the XRF log of the refused Fumble bar and the early-summer sales are already permanent records — you cannot un-log data — and every piece, no matter the karat, still carries the kingdom's foreign trace-element signature, because that is where the metal was mined — a signature no pawn-counter instrument can read; only a lab assay ever could. And a purity shift of its own is a pattern: 24k in June, 18k in August, same face, is exactly what a supplier changing source looks like. The smart fix merely changes which evidence convicts him.
 
 This is the deliberate birth of the system that the Fumble only accidentally stumbled toward. The "never the weird stuff" lesson gets a plan attached to it.
 

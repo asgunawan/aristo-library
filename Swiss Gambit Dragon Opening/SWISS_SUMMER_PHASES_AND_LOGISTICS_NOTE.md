@@ -122,6 +122,8 @@ Note: the Callback 2 emergency bulk order is also the predicate that starts the 
 
 Already happened before the summer schedule starts: the town pawn shop, the refused too-pure gold bar, the $500 ring, the ID quietly logged. The summer gold-selling stages below begin AFTER the Trial-and-Error kingdom visit teaches him the persona strategy.
 
+The circuit is a choice, not a constraint. The Columbus metro has dozens of gold buyers — 30+ pawnshop storefronts in the city limits alone, plus coin shops, cash-for-gold buyers, and chains (one local chain runs ~11 Columbus storefronts). He deliberately restricts himself to the small-town anchor plus about five independent metro shops, monthly cadence, identical persona: drip-liquidation is a known estate pattern in the trade, price-shopping is normal, consistency is camouflage, and he avoids chains because chain storefronts share one company-wide log system. Independents can't talk to each other. It works at every counter — and it never had a chance against the aggregate, because nearly all Columbus city pawnshops report daily to LeadsOnline, and the shops' databases talk even when the dealers don't.
+
 | Detail | Value |
 |---|---|
 | Where | Town pawn shop |

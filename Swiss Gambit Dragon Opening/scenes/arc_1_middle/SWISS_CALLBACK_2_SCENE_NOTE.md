@@ -17,7 +17,7 @@ The strongest version is:
 - the fix is modern and cheap but must be bought in BULK: ORS, berberine, water purification, IV supplies — roughly $20,000, fast
 - the real killer is the logistics: buy in bulk, take delivery at his apartment, lie to his sister, teleport cargo through the kingdom mages, teach them to use it, verify it is used right
 - the overdrive breaks his cadence: shop after shop, city after city, days in a row, spreading it out because he thinks geography is caution
-- the trip wires fire: the LeadsOnline cluster (same face, unhallmarked foreign-signature gold, many shops, one week) and the structuring flag (cash deposited in chunks, SAR to FinCEN)
+- the trip wires fire: the LeadsOnline cluster (same face, unhallmarked gold, many shops, one week) and the deposit pattern (cash banked in chunks under the reporting threshold — the banks' systems quietly file SARs that wait for a reader)
 - the correlation elevates "noise" into an open case
 - the internship dies quietly in the middle of it
 
@@ -80,9 +80,9 @@ He tells himself he is still careful because he is spreading it across many shop
 
 ## 6. The trip wires (fire near-simultaneously)
 
-**The LeadsOnline cluster:** every transaction logged his real ID, photo, thumbprint. Same person, same face, unhallmarked gold — too clean and 24k early in the summer, then a visible karat shift mid-summer when his blacksmith alloyed new batches down, but the metal's foreign trace-element signature never changed — $20k+, seven shops across four days, multiple jurisdictions. That signature — no hallmarks, a purity shift mid-stream, inconsistent cover stories, deliberate geographic spread — matches organized fencing, not "broke college kid."
+**The LeadsOnline cluster:** every transaction logged his real ID, photo, thumbprint. Same person, same face, unhallmarked gold — too clean and 24k early in the summer, then a visible karat shift mid-summer when his blacksmith alloyed new batches down — $20k+, seven shops across four days, multiple jurisdictions. No counter can read the metal's foreign trace-element signature; it rides in every piece regardless of karat, waiting for a lab. But the cluster burns him without it: no hallmarks, a purity shift mid-stream, inconsistent cover stories, deliberate geographic spread — matches organized fencing, not "broke college kid."
 
-**The structuring flag:** he cannot move $20k by hand, so it goes through the bank in chunks over a few days. He tells himself he is being careful. He does not know that *intent to stay under reporting thresholds is itself a federal crime*, independent of the money's origin. The bank's automated systems flag the pattern and file a **SAR to FinCEN**.
+**The deposit pattern:** he cannot move $20k by hand, so it goes through the bank in chunks over a few days. He tells himself he is being careful. He does not know that *intent to stay under reporting thresholds is itself a federal crime*, independent of the money's origin. The bank's automated systems flag the pattern and file a **SAR to FinCEN** — where it sits, unread, far below the dollar levels that summon task forces, until the medical-supply tip gives someone a reason to pull it. The SAR is a retrievable record, not a self-firing tripwire; the difference is only who eventually reads it.
 
 **The no-clean-path truth (say it once):** there was no clean way. Cash is traceable, deposits are traceable, suppliers flag large cash too. His real error was not a single slip — it was believing "a little more care" would find a clean path that never existed.
 
@@ -90,7 +90,7 @@ He tells himself he is still careful because he is spreading it across many shop
 
 ## 7. The correlation
 
-Independently unremarkable — one flagged SAR among thousands, pawn-database noise — the two data trails get cross-referenced: same name, same week, same anomalous dollar figure.
+Neither trail summons anyone by itself — one flagged SAR among thousands, pawn-database noise, both sitting below the thresholds that open cases. The distributor's fraud-desk call about the bulk medical order is what gives a detective a reason to run the name; the name surfaces the LeadsOnline cluster, and the cluster gives the task force its predicate to pull the SAR. Same name, same week, same anomalous dollar figure — cross-referenced because someone finally had a reason to look.
 
 That is what elevates "huh, weird" into an **open case**, and pulls in attention that ends with the FBI.
 
@@ -142,7 +142,7 @@ Write Callback 2 as the moment the double life stops being clever and starts bei
 
 ## Short Version
 
-Cholera hits the frontier camps, and magic cannot scale to it, so Colin needs $20,000 of ORS, berberine, and water purification — fast. The buying, delivery, lying, teleporting, teaching, and verifying is a visible operation, not a secret, and the overdrive to fund it breaks his rhythm. The trip wires fire around him — a LeadsOnline cluster and a structuring flag — and the case opens while he still believes he got away with it. The internship dies quietly in the middle, the first real thing the double life took from him.
+Cholera hits the frontier camps, and magic cannot scale to it, so Colin needs $20,000 of ORS, berberine, and water purification — fast. The buying, delivery, lying, teleporting, teaching, and verifying is a visible operation, not a secret, and the overdrive to fund it breaks his rhythm. The trip wires fire around him — a LeadsOnline cluster and the deposit pattern's SARs — and the case opens while he still believes he got away with it. The internship dies quietly in the middle, the first real thing the double life took from him.
 
 ## Continues In
 
