@@ -209,3 +209,11 @@ The era works best when every deck change corresponds to a different relationshi
 - Yellow Monarch = invest like a conqueror
 - Blue Emperor = stabilize like a landlord
 - Chaos Blue = spend only because extinction demands it
+
+## Era-accuracy notes (verified against card release dates)
+- The deck ladder is era-clean: every card above existed within GX's 2004-2008 window, and the Monarchs debut exactly on schedule (Mobius October 2004, Thestalos and Zaborg late 2004 - the real GX-era meta arriving in real time). The source itself tracked this: it labels Caius the Shadow Monarch a "Year 3 card".
+- Treeborn Frog first exists November 2005 (OCG) / March 2006 (TCG), which fits late in the second school year - consistent with the gauntlet duel, where Bastion has already scouted the Frog Monarch build. A stray "Frog Upgrade in Year 3" line in the source is superseded by the better-developed Year 2 material.
+- Macro Cosmos (May 2006) fits the Society-era aftermath timing.
+- Chaos Sorcerer has existed since March 2004 (Invasion of Chaos), which supports the "contempt for a common" framing. Note: the real September 2006 TCG banlist forbade it - irrelevant unless the fic adopts real banlists, which the anime does not.
+- Canon support for the graduation mechanics: Season 4's graduation duels require 100 duel points, and sponsor scouting is shown on-screen (Crowler arranges Chazz's pro apprenticeship with Aster).
+- The DP-and-sandwich economy is directly modeled on Tag Force 1, where sandwiches cost exactly 50 DP.

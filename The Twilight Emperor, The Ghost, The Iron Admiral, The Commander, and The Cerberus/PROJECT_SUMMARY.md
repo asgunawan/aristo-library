@@ -117,7 +117,7 @@ Deck logic:
 - Geargia Machina / Iron Fleet
 - eventual higher-end fleet expansion around stronger Rank 4 and Rank 7 options, settling on Dracossack as the machine flagship (Number 101 deliberately left for Nash's story)
 
-The Season 2-3 layer (Barian threat to the workshop, the Alito friendship and rematch, defending the Industrial District, the Don Thousand crisis) is captured in the era's plot beats.
+The Season 2-3 layer (Barian threat to the workshop, the Alito friendship and rematch, defending the Industrial District, the Don Thousand crisis) is sketched only thinly in the source and lives as a sparse, partly proposed outline in the era's plot beats.
 
 Core fantasy:
 - protecting family livelihood
@@ -179,7 +179,7 @@ Deck identity:
 Core fantasy:
 - moving from street survival to information advantage
 - counter-picking, deck knowledge, and division of labor
-- ending as wealthy data-broker style winners rather than clean heroes
+- aiming toward a wealthy data-broker end state rather than clean-hero resolution; the ending itself remains open, with final upgrades deferred to a hypothetical Season 3
 
 This five-part structure is much more precise than the earlier broad summary and should be treated as the project's best current map.
 

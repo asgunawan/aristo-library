@@ -150,6 +150,8 @@ Late expansion cards in the source include things like:
 - stronger Extra Deck ships
 - city-level prestige pieces
 
+Design constraint on this phase: most strong Xyz and Numbers are already claimed by canon protagonists, so late fleet-building is a scarcity hunt for unclaimed machine-support pieces rather than free power picks (the same constraint that produced the Dracossack-over-101 choice below).
+
 ### 7. The flagship decision: Dracossack over Number 101
 
 He recovers Number 101: Silent Honor ARK from the sunken ruins but deliberately does not keep it: Nash needs 101 for his own awakening and story, and holding a piece of that puzzle would put a god's attention on him.

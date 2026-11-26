@@ -49,6 +49,9 @@
 - Pivotal moment: he stops being a local grinder with a cursed ace and becomes a city-level force.
 
 ### Act 7 - The Barian War (Season 2-3)
+
+Note: this stretch is much thinner in the source than Acts 1-6 (roughly a hundred lines, partly improvised while the author hunted for Xyz monsters not already claimed by canon characters). Treat the beats below as a settled outline, not developed scenes.
+
 - The Barian threat reaches the workshop: the shop hardens into a bunker (reinforced shutters, back-up generators) and shelters Sector 4's neighbors.
 - Alito friendship: he walks in looking for a real fight; the Battlin' Boxers duel ends in mutual respect and the shop becomes a "Barian-Free Zone."
 - The Number 101 decision: he finds Number 101: Silent Honor ARK in the sunken ruins but deliberately does not take it, because Nash needs it for his own story; Mecha Phantom Beast Dracossack becomes the machine flagship instead.

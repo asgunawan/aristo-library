@@ -26,7 +26,7 @@ Narrative function:
 - convert abstract strategy into social organization
 - make the era about training, loyalty, and replacement rather than only one-on-one glory
 
-Important split from source:
+Individual roles (from source):
 - Gonta: the first major proof that slow, mocked kids can win if the field is shrunk and the doctrine fits them; as a lieutenant he heads Security
 - Kenji: over-thinker who becomes useful through repetition and correct loops; as a lieutenant he heads Strategy and Logistics
 - Yumi: fear redirected into controlled obedience and trap discipline; as a lieutenant she heads Intelligence and Scouting

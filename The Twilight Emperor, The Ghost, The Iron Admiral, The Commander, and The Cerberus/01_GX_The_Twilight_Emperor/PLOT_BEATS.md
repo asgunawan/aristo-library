@@ -46,6 +46,7 @@
 ### Act 5 - Chaos Necessity
 - Society of Light exposes the limits of pure monarch stability.
 - The gauntlet runs in order: Chazz, then Bastion, then Alexis, then Sartorius himself in the White Dorm Solarium.
+- Canon note: the Bastion boss and this ordering are a deliberate AU. In the anime, Chazz converts in episode 61, Alexis falls in episode 70, and Bastion's Season 2 arc is a deliberate loss to Chazz (episode 82) - he is never truly brainwashed. The fic's "White Bastion the Analyst" is its own construction and worth keeping; just know it diverges.
 - Against Sartorius, he disrupts the turn-skip strategy - destroying Light Barrier and banishing The World - but loses when he draws no answer to the 4000-ATK Arcana Force EX - The Light Ruler; Jaden remains the one who finishes Sartorius.
 - Banishment pressure and ideological takeover force deck evolution.
 - Enters a war-room mentality with Tim.
