@@ -1,0 +1,245 @@
+﻿# Psychic Revolution Strategic Deep-Dive — Qwen4 Max
+Agent: 2d5ecede-d6b7-4ebe-a56c-5ec509e90038 · Model: opencodego/qwen4-max · Completed ~18:35 +08:00, elapsed 640s
+
+# Strategic Deep-Dive: *Psychic Revolution and its Consequences*
+
+**Scope read:** all three root files in full (`PROJECT_SUMMARY.md`, `Plot_Beats_Draft.md`, `RAW_BRAINSTORM.md`), all nine `lore/` files in full, and the archive skimmed (`v1_original_timeline` synopsis, HANDOVER, PLOT_BEATS, ALT_HISTORY_DIFFERENCES, the DeepSeek draft, Gemini timeline, glass-retcon notes, and all three brainstorming txt dumps). `timeline/` and `chapters/` are empty — nothing has been split or drafted yet. Current canon wins every conflict below; archive is used only to trace dependencies.
+
+---
+
+## 1. State of the Board
+
+The single most important structural fact in the current canon: **every power's psychic program is a different answer to the same four-column tube ladder (envelope / seal / insulator / filament), and no power ever holds all four crowns.** That means every program has exactly one load-bearing scarcity, and the war is the question of which scarcity binds first. Here is each board, then the ranking.
+
+### Germany — Aero-Jaeger Legion
+- **Doctrine:** The Knight. Pure-T1 force (consistent precision factories yield Aces or Hollows, nothing between). Spain-proven anti-friction scalpel at the Schwerpunkt; two-speed tempo (Ace breaks in minutes, army exploits in hours). No defensive doctrine at all — Turn 0 of `DOCTRINE_EVOLUTION.md` is explicit that this is ideology, not stupidity.
+- **Assets:** Schott glass + captured Philips seals + Czech Skoda logic; ~55 primed Aces Surged in grid-eating batches from Feb 1939; the Great Refit cohort (1941); Fanny Blankers-Koen as leashed T1; the Hollow economy from 1941; the empty Eindhoven Throne. Luz Long lost — the only asset that ever mattered, spent before the war.
+- **Bottlenecks:** V-1 mica (four owners, three Allied; only low-grade Soviet rock reachable, at extortion). Thorium stockpile (processor, not producer — runs down like oil). **Eindhoven as single-facility refit choke** (`LOGISTICS_AND_ECONOMY.md` says it outright). Grid capacity — each Surge is a city-scale blackout that doubles as an Allied intelligence signal.
+- **Fragility:** Two clocks plus a third nobody in Berlin says aloud: the *stockpile clock*, the *radiation clock* (6–12 months per Ace without V-1 mica), and the *irreplaceability clock* (T0s are born, not made; the Throne proved it). Germany is the only power whose program has a **designed expiry date**. Its doctrine ("win fast") is not a choice but the only strategy a decaying asset permits.
+
+### France — Project Sainte-Geneviève
+- **Doctrine:** Denial as national metabolism. The Static Maginot is a *graded, switchable* field — deep sectors, noisy haze, herding traps — not a uniform wall. Three layers: conventional infantry inside the dead zone, T2 dead-zone fighters (Taris, Lapébie) where crude TK survives the noise, T1 motion-aces (Allais, Charpentier) at the edge. The inverted resource war: coal and copper instead of mica and glass.
+- **Assets:** The wall itself; the only switchable-grid doctrine on Earth; the jammer insight ("noise is cheaper than signal") that every other power later borrows.
+- **Bottlenecks:** The entire national grid. Blackouts, starvation-level rationing, the civilian economy cannibalized. France "can defend forever; it can never attack" — which means it can never *relieve* the wall's cost by winning.
+- **Fragility:** The wall is stationary and its towers are physically fragile; it falls the moment an enemy finds a way to spend something cheaper than Aces against it. Canon already knows what that is: **Hollows as batteries** — the failure state, cheaper than denial itself. France is the only power whose collapse mechanism has already been demonstrated in the beats (Aug 1942).
+
+### Great Britain — Project Arthur
+- **Doctrine:** Denial plus one signal. Jammer boxes as the cheap mass layer; Wooderson as the watchman on top — the only instrument that can hear a Snap coming, cancel it, and detect a T0 whisper. Slow-Cook Aces (Brown, Finlay, Odam) as the mobile Ghost layer; Echo-Chamber deception in development.
+- **Assets:** ~75% of world high-grade sheet mica (India); Mullard EF50 line; Bletchley's math (the war's best intelligence); the Slow-Cook — safest method, low volume.
+- **Bottlenecks:** Glass manufacturing *scale* (the EF50 irony: Mullard can't mass-produce its own all-glass bases). The Mediterranean sea lane — India's mica is worthless at the bottom of the Med. And one 120-lb man: Wooderson burns at 104°F by choice, with **no relief and no successor**.
+- **Fragility:** Structurally a two-point system: the convoy lane and the sentinel. Either failure opens the island. Britain is the power most likely to suffer a *sudden* collapse from a single event (a lost convoy battle, one man's death) rather than Germany's slow rot.
+
+### USSR — Red Resonators
+- **Doctrine:** Industrialize the failure state. Dirty Power, the Wall of Meat, "survivor" redefined as *not Hollowed, not dead*. 100,000 conscripts → 20 broken T2s. Kinetic Scream overdrive (Nina, 150→180kg by burning nerves). The patient predator: bilateral monopoly on Germany's mica, machine tools in return, sweep west only when both sides are spent.
+- **Assets:** Mama-Chuya (world's best raw rock); limitless conscripts; millions of Hollows; the only psychic army with no thorium clock; from Sept 1942, captured German glass tech.
+- **Bottlenecks:** Purged hands — 100% raw, 20% usable; the stolen blueprint unread by dead men. And the one the canon states but never dramatizes: **the 72-hour Integration Train tether**. Every Soviet psychic is railroad-bound. T2 recalibration every 7–10 days; Burners insane or dead 72 hours off the train.
+- **Fragility:** `OPENING_STATE.md` says "none, in a sense" — true *during the waiting phase*. But the Soviet system is a logistics pyramid that cannot dismount: its army's sanity is a railway schedule, its industry's labor force is a degrading consumable (Hollows burn out without feeding/maintenance), and its captured inheritance requires the exact skilled class it murdered. The USSR doesn't collapse during the war; it **metastasizes afterward**. That distinction matters for the ranking.
+
+### Japan — Kotoamatsukami
+- **Doctrine:** Two tracks. Domestic elite: Mushin stillness + ceramic tubes → Aero-Shinobi, silent, stable, hard-capped. Occupied China: the cheap half at continental scale — genetic harvesting, Hollow labor and fodder that *pays for* the elite track. Stealth as the doctrine of poverty.
+- **Assets:** World-class ceramics (the only parallel tech tree); Nambu and a handful of salt-tank T1s; the largest Factor pool on Earth (500M people); hibernation-pod naval integration; Tajima dormant.
+- **Bottlenecks:** Mica — ceramic replaces the envelope, never the lattice. The 1941 materials embargo cuts even the rationed imports. Smallest candidate pool of any power for the elite track (genetics × years of discipline). Every tube spent on the next resource grab is a tube not spent on Tajima.
+- **Fragility:** The cap. Japan can hold, never break — Khalkhin Gol proved it, and the pivot south is the attempt to buy what clay cannot substitute. Japan's collapse mode is unique: not seizure but **starvation**, psychics burning out one by one under blockade, "awaken him after this" deferred until the bomb lands.
+
+### USA — Project Circuit-Breaker
+- **Doctrine:** Standardization, safety, scale. IBM selection-as-data, Westinghouse Soft-Fuse, Squire squads, Graph-Paper Snapping. The most replaceable psychics on Earth — and the deepest bench of dormant gods (Owens awake-but-hidden, Warmerdam, Joe Louis).
+- **Assets:** Capital, Corning + Kovar, the refugee brain trust, Brazilian mica locked up via the Mica Fortress deal, Crystal-Logic (Babe) as a stability outlier, and the EPP program.
+- **Bottlenecks:** Imported sheet mica (Spruce Pine is scrap and flake — the US is a mica *owner* on paper, a mica *importer* in fact); "foggy" Corning glass capping everyone including Owens (~50%); and the political bottleneck that is the actual theme: racism keeps the best asset in a basement.
+- **Fragility:** Not material — **volitional**. America's system fails only if both mica lanes close simultaneously, or if the politics of using Owens break the home front. It is the only power whose fatal flaw is a decision it keeps refusing to make.
+
+### Minor powers (one line each)
+- **Italy:** the gentlest method (resonance/"the machine sings"), zero inputs, mothballed untested; Valla dormant; MI6 mica leaks as an Axis-fracture gamble that never fires. The road not taken.
+- **Finland:** Heino dormant, a hostage situation with a psychic bomb in the basement; no machine to wake him.
+- **Sweden:** the trading floor — too useful to invade; Hägg as armed-neutrality deterrent.
+- **Brazil:** the Allied lifeline; Padilha primed; Giftpilz makes its mines the war's most targeted ground.
+- **Switzerland:** holds the war's biggest loaded gun (Luz Long) in a box with a human face.
+- **Australia:** Bradman, the statistical impossibility, retrieval ordered but never staged.
+
+### Stability ranking — first to collapse → last
+
+| Rank | Power | The specific bottleneck that breaks it | Collapse mode |
+|---|---|---|---|
+| 1 | **Germany** | V-1 mica cutoff + thorium clocks + single-facility refit at Eindhoven | Designed expiry; slow rot, then seizure (canon: mid-1943) |
+| 2 | **France** | Grid-as-metabolism vs. an enemy willing to spend Hollows | Siege starvation, then one cheap pulse (canon: Aug 1942) |
+| 3 | **Japan** | Mica embargo + the ceramic cap; no path to T0 | Slow starvation under blockade (canon: 1941→1944) |
+| 4 | **UK** | Wooderson (one man, no relief) + the Med convoy lane | Sudden single-point failure — *could* jump the queue |
+| 5 | **USSR** | 72-hour rail tether + purged hands + Hollow upkeep | Never collapses in-war; inheritance crisis post-1943 |
+| 6 | **USA** | Imported mica + foggy glass + political will | Only breaks if it chooses wrong; materially last standing |
+
+**Important nuance:** France *falls* before Germany, but France's fall is a military defeat of a stable-if-suicidal posture; Germany's is the first true **systemic** collapse — the program dies and takes the state with it. And Britain is the ranking's wildcard: its fragility is event-driven, so a single bad month in the Med (which the canon implies but never stages — see §5) could make Britain collapse *second*, ahead of Japan, with consequences that bend the entire war.
+
+---
+
+## 2. The Collapse Clock
+
+### Which system is nearest failure on current-canon evidence?
+
+**Germany, from the moment Stalin cuts the mica (early 1942) — but the clock is actually running from February 1939.** The canon's own arithmetic:
+
+- Feb 1939: the Bolt lights 55 fuses. Each Surge is a city-scale blackout; the Aces arrive in batches through 1939, "each already doomed."
+- Every thorium Ace without V-1 mica is on a 6–12 month timer. The Great Refit (captured Indian mica, 1941) is the only thing that pauses the timer — and it is a **single-facility, single-stockpile pause**. `LOGISTICS_AND_ECONOMY.md`: "the captured stockpiles are gone by mid-1942."
+- Sept 1942: Hollow Storm spends the failure state to crack France — a victory that consumes the reserves needed to survive the victory.
+- Mid-1943: no functional psychics, Hollow labor breaking down, the Wehrmacht a conventional army facing psychic-equipped enemies. Seizure.
+
+**Visible symptoms, in the order the canon implies they'd appear:**
+1. **Westphal's ledger goes negative.** The Gazala-bunker line ("if we don't take the Suez in thirty days, Meyer won't be an Ace, he'll be a Hollow") is the symptom template: attrition math done in weeks, openly, in front of the Ace.
+2. **Jitter returns.** Post-Refit steadiness degrades as V-1 spacers are rationed and replaced with stretched Soviet rock — gloved hands twitching, the eye tremor, tubes popping mid-flight. The Refit becomes a *memory* the Aces talk about.
+3. **Surge blackouts stop.** The Allies' best war signal — German city-scale blackouts meaning "they're lighting the army" — goes quiet in 1942. Not because Germany is strong, but because it can no longer afford to make replacements. Silence as the loudest symptom.
+4. **The Hollow economy visibly swallows the Ace economy.** Camp processing scales up exactly as the Ace roster shrinks; the "Heroes of Science" fiction becomes statistically absurd.
+5. **Sickness wards.** Thorium cohorts dying on schedule, hidden as "medical convalescence" — the same cover story used for Luz Long, now industrialized.
+6. **The demand to Switzerland inverts.** The moment the SS asks Luz Long to *fight* instead of *stay silent*, every intelligence service that can read the mail knows Germany is out of cards.
+
+### How the war's trajectory bends around it
+
+The genius of the current structure is that **Germany's collapse clock sets everyone else's schedule**: Britain's strategy is "outlast," the USSR's is "wait," America's is "outlast comfortably." The war has no Eastern Front because Germany's clock forbids Barbarossa; no D-Day because the clock expires before an invasion is needed; a Soviet westward sweep timed to the *decay curve*, not to any battle. The bend to make explicit in prose: **every Allied decision in 1942–43 is a bet on the German decay curve, and the one thing that could break the Allies is the curve flattening** — one more mica source, one successful sabotage of the sabotage, one Refit that lasts. That suspense is currently implicit; it should be a scene (see §6).
+
+### The three collapse cascades the canon implies but never states
+
+**Cascade A — Germany: the Refit bottleneck cascade (fully implied, never chained).**
+> Stalin's cutoff → V-1 spacers rationed → tubes arc under combat load → Ace attrition spikes *and* the survivors need more Deep-Syncs, not fewer → all refit demand concentrates on Eindhoven (single facility) → Eindhoven becomes the most valuable bombing target on Earth → Dutch resistance sabotage (microscopic seal flaws — already canon in `COUNTRIES.md`, never fired) turns the bottleneck into a failure point → doctrine shifts to expendable mass Hollowing to compensate → Hollow upkeep (feeding, handling, degradation) eats the labor economy that was supposed to *save* the war effort → Hollow Storm spends the reserve → post-victory seizure.
+
+The canon has every node: the four-owner rule, the single-facility refit, the Dutch saboteurs, the Hollow-as-confession rule, the "factories never stop" labor claim colliding with "Hollows degrade and die without maintenance." What it never does is connect them into the causal chain where **the Hollow economy is not Germany's strength but the visible symptom of its death** — the cheap half scaling up is the fever chart of the expensive half dying.
+
+**Cascade B — Britain: the sentinel cascade (implied across three files, never stated).**
+> Suez stockpiles lost → Indian mica flow contested → Neural Blackouts (canon: streetlights off, radio two hours, ten-minute flights) → the jammer mass-layer thins → *more* of the denial load shifts onto Wooderson personally → the watch extends past safe limits → 104°F becomes 105° → the one instrument that can hear a T0 whisper goes dark → the island opens → Echo-Chamber (a bluff) becomes Britain's only defense → Churchill's begging turns into a demand: release Owens → the American political cascade (a Black God saving the white empire) fires.
+
+This is the cascade that ties the two locked symmetries together — Britain *over-uses* its T0 until America is forced to stop *under-using* its own. `CHARACTERS.md` already gives Owens "witnessing Wooderson's death in the UK" as an arc beat, and `LOGISTICS_AND_ECONOMY.md` has the "Cost of Losing Suez" section — but the plot beats never stage the Suez loss, the burnout, or the death. The cascade exists in the lore's bones and is missing from the timeline's body. **This is the single largest hole in the current canon** (see §5, warning #1).
+
+**Cascade C — USSR: the railhead cascade (implied by the 72-hour rule, never noticed).**
+> The Sept 1942 "corpse harvest" sweeps west faster than rail repair → Integration Trains are rail-bound, and European gauge/rolling stock/bombed bridges don't match Soviet logistics → Burners and T2s beyond 72 hours from a train go insane or die *behind their own advance* → the sweeping army generates its own Hollow Belt in its wake → captured German glass factories are useless without German hands, and the USSR's own skilled class is in mass graves → Stalin must either slow the harvest (letting the Allies reach Schott/Philips first) or accelerate the processing of occupied populations to replace losses → the "liberator" mask falls off in Poland, on camera, in 1942 — not just in Germany in 1943.
+
+The canon states the 72-hour tether, the purged hands, and the predator sweep separately, and even flags the USSR's postwar fragility as "it needs the West to bleed first." It never asks the obvious logistics question: *what happens to a railway-tethered army during a rapid offensive?* This cascade is free drama — it costs nothing to add, contradicts nothing, and gives Nina's "patience" arc a real test: the moment her moment arrives, her own doctrine's leash yanks back.
+
+**(Bonus, half-written) Cascade D — Japan:** embargo → ceramic rationing → hibernation pods preserve filaments but produce no sorties → the elite track starves while the China Hollow track keeps consuming the population that was supposed to supply candidates → Tajima's awakening recedes forever → EPP. This one is mostly already on the page; it just needs its middle rendered.
+
+---
+
+## 3. The Escalation Ladder Not Yet Written
+
+### Exactly where the written material stops
+
+- **Outline level:** the beats run all the way to 1944 + postwar sketch. But resolution collapses after Part Three. 1936–1941 is beat-dense (the Bolt, the Guarantee, Munich, the border wars, the standoff table). **1942–1944 is summary, not story**: France falls in one paragraph; Germany's internal collapse in three; the Allies-vs-Soviets race for German tech is *named and never resolved*; the EPP appears fully formed with no development beats; Wooderson's death, the Suez outcome, the US formal entry into the war, Bradman's retrieval, Heino's trigger, and the Italian double-game are all dangling.
+- **Scene level:** nothing. `chapters/` and `timeline/` are empty. The only scene concepts that exist (`RAW_BRAINSTORM.md`) are overwhelmingly **v1-era** — Halfaya, El Kantara, the Barbarossa Silent Blitz, Pearl Harbor, the September 1941 Owens reveal — and contradict current canon (see §5).
+- **Doctrine level:** `DOCTRINE_EVOLUTION.md` jumps from Turn 6 (Hollow Storm, 1942) straight to Turn 7 (EPP, 1944). **Two years of dialectic are missing between "the failure state is a weapon" and "unmake the power."** That gap is where the next rungs live.
+
+### Five rungs, grounded in 1940s industry
+
+**Rung 1 — The Grid War (1942–43): strategic bombing finds its true target.**
+The jammer's four hard limits include "bomb the plant and the zone collapses." Both sides already know this; nobody has yet built a *doctrine* of it. The Allied bomber campaign shifts from cities to **dams, switching stations, and Eindhoven** (the Ruhr-dams raid analogue writes itself); Germany's answer to France is Hollow Storm, but its answer to Britain is precision strikes on the jammer grid's power feed. Countermeasures: dispersal of generation, coal-fired mobile generators, flak concentrated on *transformer yards* rather than cities. Cost: the civilian grid — already cannibalized in France and Britain — becomes a legitimate target everywhere, and "Neural Blackout" stops being rationing and becomes rubble. This rung is pure 1940s: no new physics, just target selection. It also makes Cascade A's Eindhoven node *actionable* — the Allies can try to kill Germany's program with Lancasters instead of waiting for the clock.
+
+**Rung 2 — Denial goes mobile (1943): the jammer battalion.**
+France proved denial works but can't move. The obvious engineering iteration: **truck-mounted short-radius jammers** — a mile of noise instead of twenty, escorting convoys and spearheads. This partially restores offensive psychic war (an Ace can advance *behind* a jammer truck the way infantry advances behind a tank), and it's the counter to Rung 1 (you can't bomb a dispersed fleet of noise trucks the way you bomb a dam). Counter-counter: stand-off Flick from outside the radius, and conventional AT ambush on the trucks themselves — the God-Killer kit's natural prey. Doctrine mutation: Germany, the power with *no defensive doctrine*, is forced to build one at last — jammer trucks guarding its dying Aces, the Knight hiding behind the wall it spent three years mocking. That irony is the rung's dramatic payload. (The archive's V-2 "Störsender" jammer-rocket can be re-canonicalized here in grounded form: a ten-minute noise burst over a district, expensive and inaccurate — a terror weapon, not a war-winner.)
+
+**Rung 3 — Recalibration interdiction (1942–43): the railway war.**
+Once everyone internalizes that psychics are *tethered*, the decisive target stops being the psychic and becomes the **Vault, the Van, the Train**. Soviet Integration Trains become the most hunted objects in Europe (Cascade C's engine); the Alexandria Vault's single-point-of-failure status (already canon) generalizes into a doctrine: *every front has one recalibration chamber; find it, kill it, and the enemy's psychics die on a schedule you set.* Counters: hardened/buried vaults, redundant trains, decoy Hum-emitters (tube arrays broadcasting fake psychic signatures — Echo-Chamber's logic applied to logistics). This rung makes the supply chain the *literal* front line and gives conventional forces a war-winning role that doesn't require them to out-fight an Ace.
+
+**Rung 4 — The census war (1943–44): industrialized screening.**
+The Berger-Meter + IBM punch-card filter (canon) turns the 0.0001% from a lottery into a **searchable database**. Occupying regimes register populations; the Factor becomes a census category; resistance networks become an underground railroad for candidate children. This is the darkest grounded rung — it's literally 1940s technology (Hollerith machines and occupation registries are real history's horror) — and it globalizes the Poland/China "ghost pool" logic already in `COUNTRIES.md`. It also sets up the postwar genetics bottleneck: once tubes stop being the constraint, **the registry is the strategic asset**, and the Cold War's "who gets woken next" tension has a paper trail.
+
+**Rung 5 — The pulse ladder (1943–44): from Neural Pulsing to the EPP.**
+The canon already contains the EPP's seed twice: Britain's Ghost gimmick includes "Neural Pulsing" (shattering enemy tubes with a targeted frequency), and the jammer is denial-by-noise. The missing middle: **industrialize the pulse**. First a tube-killer radar — a directional emitter that arcs enemy harnesses at a few hundred yards, mounted on ships and AA positions (the natural evolution of the Acoustic Wings microphone edge: hear the Hum, then kill the tube). Then the realization that a sufficiently large pulse doesn't deny the Governor — it *forces it open*, which is awakening without the algorithm, which is Hollowing at range. The EPP stops being a deus ex machina and becomes the last step of a ladder the reader has climbed: jammer → pulse cannon → forced-awakening bomb. **And the countermeasure is already in canon, waiting:** Babe's Crystal-Logic has no glass to shatter and no tubes to arc. Post-EPP, crystal-logic harnesses are the only survivable psychic architecture — America's "slight power cost" stability outlier becomes the postwar strategic crown, and the Soviet crash program to copy it (with purged hands, again) is the Cold War's opening move. No power ceilings move; elites stay fragile; the escalation is entirely in infrastructure and targeting.
+
+---
+
+## 4. Three Candidate Directions for the Next Arc
+
+### Direction A (rank 1) — **"The Refit Winter"** (Germany, late 1941 → mid-1943)
+*The collapse-clock arc. The question "whose system breaks first" told from inside the system that breaks.*
+
+**Pitch:** After the Great Refit peaks, the war becomes a countdown told in ledgers, tubes, and bodies. Westphal's attrition charts, Meyer's fraying hands, the Dutch saboteur's hairline flaw, Stalin's cutoff, the Hollow Storm's industrial horror, and the empty Throne — all converging on Eindhoven, the single facility where Germany's god-machine lives, as Allied bombers and Soviet advance teams race each other to it. The arc's spine is the inversion already locked in canon: Germany's Hollow economy scaling up is not strength but the fever chart of its Ace economy dying, and the reader watches a brilliant army realize, one supply requisition at a time, that brilliance cannot outrun a clock.
+
+**Pays off:** the two clocks; the Great Refit's single-facility bottleneck; the Dutch microscopic-sabotage Chekhov's gun (never fired); Westphal's "twenty-nine days" math; Meyer's sprint-not-marathon arc; Fanny's leash and the failed Throne; Hitler's self-Hollowing; the Luz Long leverage inversion (the Switzerland demand lands *inside* this arc); the "no Barbarossa" logic made visceral rather than asserted.
+
+**Costs/forecloses:** the Pacific and Brazil fronts become background (Japan's starvation and Padilha's training run off-screen); Owens stays hidden longer, delaying the Phantom's public arc; Britain's Wooderson cascade happens as news reaching Germany rather than as POV. Forecloses any early German recovery twist — this arc commits to the decay curve being real.
+
+**Beat sketches:**
+1. **The audit.** Westphal and Rommel, winter 1941–42: the Refit cohort's tube-failure logs show a curve, not a line. The captured mica is being consumed faster than the victories justify. Rommel asks for one more offensive; Westphal shows him the date the last Ace dies.
+2. **The flaw.** A Refit Ace's harness arcs at altitude over the Channel — not combat damage. Philips inspection finds a seal flaw too small to see, too consistent to be chance. The Dutch resistance thread ignites; Germany begins hunting saboteurs inside its own crown jewel, poisoning the factory's workforce with paranoia.
+3. **The cutoff.** Moscow, early 1942: Stalin ends the mica flow mid-negotiation, politely. The German delegation's instructions assume there is a price; there is no price. Bilateral monopoly becomes unilateral.
+4. **The rationing.** Eindhoven under triage: which Aces get V-1 spacers and which get stretched Soviet rock? Meyer, the brightest burner, is *denied* — the sprint doctrine means spending him, not saving him. Fanny, the leashed slave, gets priority because she's the only asset with a 48-hour drift that can't be deferred. The hierarchy of the Reich's values, written in mica allocations.
+5. **The Storm's ledger.** Hollow Storm preparation as industrial process: the camps' processing quotas, the mobile Vaults, the handlers' training, the feeding math for hundreds of thousands of batteries that will burn out in one pulse. The horror is the paperwork. Someone computes that the Hollows spent on the French wall cost more calories than the entire African campaign.
+6. **The race.** Spring 1943: an Allied bombing raid on Eindhoven (Rung 1) and a Soviet advance team both converge on the Philips complex as the Reich seizes. Who gets the glassblowers? Stage it as a three-way scramble inside a dying factory — and let the answer be messy: the Soviets get the machines, the West gets some of the men, nobody gets the *hands* that made the seals, because the Dutch sabotaged the jigs on the way out.
+7. **The last machine.** Hitler strapped into the Throne by an SS that no longer believes in anything but doctrine. The arc closes on the machine arcing — the same sound as the Dutch Crisis broadcast of 1938, the war's first public Hollowing, now its last private one. Bookend: the Reich ends the way the world's fear began, with a scream from a machine.
+
+### Direction B (rank 2) — **"The Watchman's Shift"** (Britain, 1941 → Wooderson's death)
+*The darker scientific-horror direction: duty as consumption, told from inside the body being consumed.*
+
+**Pitch:** Britain's defense is one man listening. The arc lives in the Bletchley vault and the dark rooms where Slow-Cook candidates spend two months filtering the math of the world, and it watches Sydney Wooderson — 120 pounds, hyperesthetic, hearing every Snap in Europe — hold the watch at 104°F because there is no one to spell him. The horror is not the enemy; it is the *arithmetic of care*: Lovelock's Sooted academy knows exactly what the watch is doing to him, Churchill knows exactly what losing him means, and everyone signs the duty roster anyway. When the Suez loss thins the jammer layer, the watch gets longer, and the island's survival becomes a medical chart. The arc ends with the sentinel's death witnessed by the one man America hid — and the question the whole setting asks, *what do you do when the world needs you to be a god*, answered a third way: you let it eat you, politely, with a solicitor's clerk's manners.
+
+**Pays off:** the locked duty-as-consumption theme and both symmetries (Owens/Wooderson, Luz/Wooderson); the Hyperesthesia cost of the Slow-Cook (canon, never dramatized); Lovelock's sacrifice-as-protocol; the Neural Blackouts; Churchill's mica begging; Echo-Chamber as the bluff that must replace a dead man; Owens's arc beat "witnessing Wooderson's death" (currently orphaned); the Cascade B chain.
+
+**Costs/forecloses:** requires *defining the Suez outcome* first (see §5 #1) — this arc can't dodge the question the beats currently skip. Germany's collapse becomes distant thunder; the USSR stays off-screen. Forecloses a triumphant Owens reveal — his unveiling, if it comes, is grief-shaped, not flag-shaped. Also forecloses keeping Wooderson alive as a postwar asset (the Cold War loses its UK god — which is arguably the point).
+
+**Beat sketches:**
+1. **The dark room.** A new Slow-Cook candidate's two months of silence — the sensory horror of the method from inside. Lovelock, Sooted, walks the corridors of the academy he paid for, and recognizes the early signs of overshoot in one candidate. The safest method on Earth is still a machine that reaches into a person and rearranges what "loud" means, forever.
+2. **The relief that doesn't exist.** Turing runs the numbers on spelling Wooderson: a second T0 requires a candidate Britain doesn't have and a Slow-Cook overshoot it can't aim. The watch has no shift change because T0s are born, not made — the same law that doomed the Eindhoven Throne dooms the man in the Bletchley vault. The two nations' failures rhyme.
+3. **The thinning.** Suez news lands; the jammer rationing begins; Wooderson's coverage map — the literal chart of which approaches the boxes hold and which only *he* holds — redraws overnight, and the red zone grows. He asks for nothing. That's the horror: he's *grateful* to be needed.
+4. **The hundred false Londons.** Echo-Chamber goes live — thousands of tube arrays feeding German Aces a hundred phantom targets. It works, and it doesn't: the bluff still needs the watchman to arbitrate which of the hundred echoes is real. Deception multiplies his workload. The cleverest defense Britain ever built makes its dying man work harder.
+5. **The fever.** 104°→105°. The medical log as chapter structure: intake, output, the lucid hours shrinking. Wooderson, between watches, writes letters he doesn't send — a solicitor's clerk's precise, small handwriting deteriorating across pages. He can hear a German Ace's Hum from Calais and he can no longer reliably hear his own name.
+6. **The witness.** Owens, brought secretly to Britain (the Atlantic Duel's aftermath, the Slow-Cook sharing as cover), sits beside the vault. Two gods: one hidden by shame, one consumed by duty. Owens *feels* the watch stop — the Null-Frequency recognizing itself going out. Whatever America decides next is decided in this room.
+7. **The open island.** The first Snap-rush after the death: jammers and AA and Echo-Chamber hold — barely, expensively — and Britain learns it can survive without its god, but only by becoming something colder. Churchill's cable to FDR changes tone from begging to invoicing. The empire that spent its god now demands America spend its own.
+
+### Direction C (rank 3) — **"The Harvest"** (USSR, Sept 1942 → 1944)
+*The geopolitical horror arc: the patient predator's moment arrives, and its own doctrine yanks the leash.*
+
+**Pitch:** Stalin's westward sweep is the war's cynicism made flesh — an army that never bled marching over the graves of armies that did, to steal the glass they died for. But the harvest outruns its railways: Burners beyond 72 hours from an Integration Train go mad in the wake of their own advance, the captured factories are useless without captured hands, and Nina Dumbadze — whose whole arc is patience — must command an offensive whose logistics punish exactly the volume doctrine that made it possible. The arc tracks the sweep from the Kremlin's clean maps down to the mud where the Wall of Meat discovers it is meat, and ends at the Hollow Belt's edge, where the USSR's "liberation" and Germany's atrocity become indistinguishable on camera — the moral trauma of the century arriving from *both* directions.
+
+**Pays off:** Nina's patience arc (the only major roster arc with no staged events); the 72-hour tether; the purged-hands irony at full scale (the USSR conquers the science it murdered); the corpse-harvest framing; the Allies-vs-Soviets race (Direction A's beat 6 from the other side); the postwar tripolar order and the Hollow Question; Cascade C.
+
+**Costs/forecloses:** the USSR becomes a POV power, which softens its value as the war's unreadable third player — some mystery is spent. Requires inventing Soviet subordinate characters (the roster is Stalin + Nina only). Risks monotone grimness unless Nina's arc carries warmth (her Night Witches, her squires, the Burners she knows by name). Forecloses a clean "patient cynic inherits the world" reading — the inheritance is shown to be poisoned, which is richer but changes the postwar pitch.
+
+**Beat sketches:**
+1. **The order.** Kremlin, Sept 1942: Stalin's sweep directive drawn on a map with no front lines, only factory symbols. Nina reads the rail-repair annex and says nothing — the Georgian discus thrower who has waited four years recognizes that the moment she waited for has been scheduled by men who have never fed a Burner.
+2. **Seventy-two hours.** A Burner regiment outruns its train at a blown bridge in Poland. The chapter is the countdown: the handlers' protocols, the Smes-7 double rations, the first jitter, the first scream. The regiment's own officers do what the doctrine requires and what no one has written down: they shoot their own men before the Scream levels the column.
+3. **The hands.** A captured Schott facility. The Soviet commission arrives with the stolen blueprints of 1937 — and discovers the blueprints are unreadable without the men who wrote them, who are either dead in Soviet graves or standing right here, German, terrified, and suddenly the most valuable people in the USSR. The harvest's first irony: the recipe was never the secret.
+4. **The race for Eindhoven.** The counterpart to Direction A beat 6: a Soviet advance team and a Western intelligence party converging on Philips through a collapsing Reich, negotiating in a dead factory over glassblowers who know exactly what both sides are. The Dutch get a vote nobody planned for.
+5. **Nina at the front.** The Red Queen finally spends herself: 180kg, her own nerves, holding a river crossing while the trains catch up — the RAW_BRAINSTORM Berezina concept (48 hours, thirty pounds, white hair) re-staged in a canon-compatible location. Patience's price, paid in one night.
+6. **The Belt from the east.** Soviet troops enter Germany and find the standing dead — and the film crews find the Soviet troops finding them. The images that define the century are shot from both sides of the Belt, and the world notices that the "liberators" march columns of the same empty men behind their own lines. The Hollow Question is born as a *comparative* horror.
+7. **The inheritance.** 1944: Stalin's ledger of the harvest — factories, mica, scientists, and eleven million Hollows nobody knows how to feed. The patient cynic has inherited the world and discovered it is a hospital ward with no doctors. The postwar arc's opening balance sheet, written as a victory speech that reads, line by line, like a diagnosis.
+
+**Ranking rationale:** A first — it *is* the stated arc question, it fires the most loaded guns, and it forces the canon's biggest unresolved node (Eindhoven's fate) to resolve. B second — the strongest character material in the project and the required horror register, but it needs the Suez decision made first. C third — excellent, but it spends the USSR's mystery and is best written *after* A fixes what the harvest actually harvests.
+
+---
+
+## 5. Continuity Warnings
+
+### Archive dependencies — current canon silently leaning on superseded material
+
+1. **[CRITICAL] The Great Refit depends on a battle the new timeline deleted.** `Plot_Beats_Draft.md` Part Four and `LOGISTICS_AND_ECONOMY.md` both treat "captured Indian mica from Suez" as an accomplished fact — but the Suez *fall* (El Kantara, April 1941, Derek Harding's death, Reitsch's 400 tons) exists only in the archived v1 beats and `RAW_BRAINSTORM.md`. HANDOVER explicitly archived "Suez falls" and ordered Harding removed. The new beats have a "Suez Campaign" but never say who wins it. Meanwhile "The Cost of Losing Suez" (LOGISTICS), Churchill begging for Brazilian mica, and Britain's ten-minute flights all *presuppose* the loss. **The load-bearing event of 1941 — the one that pauses Germany's clock and starts Britain's cascade — is currently canon by reference only.** It must be re-staged in current-canon terms (no Harding, Gable's failure relocated to Brazil per CHARACTERS, Meyer's role adjusted) or explicitly replaced with another mica-capture mechanism.
+2. **[HIGH] `RAW_BRAINSTORM.md` is a live file full of dead timeline.** It's the designated hold bin, but ~80% of its scene concepts are v1-era: Halfaya Pass, the Gazala bunker, El Kantara/Harding, the Barbarossa "Silent Blitz" (June 1941 — never happens), Pearl Harbor "Blackout Snap" (never happens), Fanny's October 1941 capture and "Coronation" (contradicts CHARACTERS' March 1939 capture and T1-not-T0 outcome), the September 1941 public Owens reveal (contradicts "hidden until after Wooderson's death"), and the Bletchley "plug Owens into comatose Wooderson" neural-link (no current-canon basis; Wooderson is fading-by-duty, not comatose). Anyone drafting scenes from the hold bin will re-import the archived war wholesale. The bin needs a header warning or a triage pass marking each concept LIVE / DEAD / NEEDS-REWORK.
+3. **[MEDIUM] Wooderson's death trigger is orphaned.** CHARACTERS gives Owens "witnessing Wooderson's death in the UK" — but v1's trigger (Dunkirk coma, June 1940) is archived, HANDOVER flagged "give his coma a new trigger," and no current file stages the death. The current duty-burnout framing implies a *date* nobody has set. Cascade B (§2) is the natural replacement, but it's unwritten.
+4. **[MEDIUM] The Cold War notes lean on a Finnish T0.** `RAW_BRAINSTORM.md` postwar section lists "the dormant Finnish T0" among the old gods; current CHARACTERS makes Heino a dormant **T1**. The archived census (10 T0s, USA 4, Germany 1 captive) also lurks behind the postwar "dozens of factory T0s" math. Current census: 8 T0s, USA 3, Germany 0. The transistor-era pitch should be re-based on the current census.
+5. **[LOW] The Atlantic Duel's date and context float.** CHARACTERS keeps the Duel (Owens vs. Reitsch) but its v1 scaffolding — October 1941, USS Hornet, *after* the public reveal — contradicts the current "hidden, one secret fight" ordering. The Duel needs a new date and a secrecy-compatible framing (Reitsch decommissioned, Germany unable to explain *what* beat her — which is actually better horror).
+
+### Internal contradictions in current canon
+
+6. **[HIGH] The thorium clock arithmetic doesn't close.** Aces Surged in batches through 1939 die in 6–12 months *without V-1 mica* — yet Meyer and the 1939 cohort are alive and fighting in 1941, *before* the Refit. The canon never states what low-grade Soviet mica does to the clock (slows it? halves it?). Without an explicit intermediate rule — e.g., "stretched Soviet mica buys 18–24 months of decay instead of 6–12 months of death; the Refit resets accumulated damage; the cutoff restarts the fast clock" — Germany's 1939–41 survival is unexplained and Turn 5's "none can be replaced" contradicts the visible roster. One sentence of rule fixes it; right now it's the setting's biggest quantitative hole.
+7. **[MEDIUM] `PROJECT_SUMMARY.md` lists "German disposable lines / shields" as Tier 2 examples.** Current COUNTRIES/PSYCHICS are emphatic: Germany fields **no T2s at all** (consistent factories yield T1 or Hollow). The summary also describes Germany as suffering "neural jitter" as a standing trait (post-Refit it's cured until 1942) and its source-status list omits four of the nine lore files. The summary is stale relative to the bible it summarizes.
+8. **[MEDIUM] The Holy Grail envelope contradicts its own ladder.** `NEW_TECHNOLOGY.md` defines the Grail envelope as *Type-1720 aluminosilicate (Corning)* — then the four-column ladder puts *Schott low-expansion* rightmost, above Corning. Either the Grail spec should name Schott-grade glass, or the ladder should explain that 1720 is the Grail *minimum* and Schott is the stretch. As written, America's "foggy" glass is simultaneously the benchmark and the inferior product.
+9. **[MEDIUM] Fanny's capture date vs. the Throne's construction.** CHARACTERS: captured when the Netherlands fell (March 1939). The surviving RAW scenes and the Throne's narrative logic place her capture in late 1941 (post-Refit Meyer, the "Coronation"). Current canon wins — but then the Throne was built 1939–41 and Fanny spent two years as a leashed T1 before the T0 attempt, which no file states. Also her 48-hour Deep-Sync leash vs. Germany's mica starvation (§4, A-beat 4) is a resource conflict the canon hasn't noticed: **the leashed slave is the most mica-expensive asset in the Reich.**
+10. **[MEDIUM] EPP scope vs. T0s and Crystal-Logic is unaddressed.** The bomb "Hollows every psychic within fifty miles." Does that include a T0? (If yes, the EPP is the answer to Luz Long and to every Cold War god; if no, the standoff has a hole.) Does it shatter Crystal-Logic harnesses, which have no tubes? (Canon's own tech tree says no glass to shatter — implying Babe's architecture is EPP-immune, a massive unclaimed strategic fact.) Also the 50-mile tube-shattering pulse is the setting's one ungrounded physics leap — Rung 5 (§3) exists to earn it.
+11. **[LOW] Silent Snaps below T0.** The thunderclap is canon's T0 telltale ("the only instrument that could detect a T0 whisper" — Wooderson), yet British T1 Ghosts "specialize in Silent Snapping" and Japan's Void-Shroud silences T1 Snaps as doctrine. Japan's version has a mechanism (vibrating the barrier); Britain's doesn't. Either give the Ghost a technique (partial air-displacement shaping, imperfect, costly) or downgrade British silence to "muffled" — otherwise the intelligence signal that makes T0s detectable is noise.
+12. **[LOW] "Hollow laborers break down without recalibration" (Part Five).** Hollows aren't psychics and don't recalibrate — they degrade without *feeding and maintenance* (PSYCHICS is explicit). The collapse beat should say upkeep, not recalibration, or it quietly re-mystifies the Hollow.
+13. **[LOW] France's siege arithmetic.** War starts March/April 1939; Paris falls August 1942 — that's ~3.4 years, but every file says "2.5 years." Either the siege clock starts when German forces actually reach the border (state it: mid-1940?) or the number is wrong everywhere.
+14. **[LOW] The four-owner mica rule counts the USA as an owner** while every other passage says America has no usable domestic sheet mica (Spruce Pine = scrap/flake). Reconcilable (geological owner vs. V-1 supplier) but the rule's phrasing "three are Allied" is doing strategic work with a footnote-grade deposit. Also the mica-map table lists Canada/Madagascar but not the USA — two different "four owners" lists.
+15. **[LOW] Selection-rate drift.** PSYCHICS Germany selects "Olympic-level athletes (the 0.01%)" — a different number than the 0.0001% Factor, presumably the athlete-population fraction, but it reads as a contradiction. The archived Stalin scene's "0.00001% Factor" is a third number; keep it out of the rework.
+16. **[LOW] Jammer absolutism vs. the graded field.** NEW_TECH says a psychic "can't focus enough to Ramp-Up or Snap" inside the radius; France's T2s fight inside it with degraded TK and T1s contest the haze. OPENING_STATE's graded-field model is clearly the intended canon — NEW_TECH's absolute phrasing should be softened to match.
+17. **[LOW] Heino's "Metabolic Infinite-Loop"** (zero friction, 48h at 100% without food) violates the thermodynamic grounding harder than anything else in the roster — it's a T0-grade gimmick on a dormant T1, and it's the asset the archived census called a T0 (see #4). Consider capping it (e.g., "half friction, 12 hours") to keep the muscle-model honest.
+18. **[LOW] Name collision:** Gisela Uhlen (German Ace) vs. Gisela (Luz Long's wife). Legal on the page, confusing in draft. Also two Suez-era British commanders (Wavell *and* Auchinleck) with no division of labor stated.
+19. **[LOW] The May 1939 Channel duel has no named British participant** — the roster's active cohort (Brown, Finlay, Odam) is "emerging one 30-day Slow-Cook at a time" and Lovelock is already Sooted. Either name a disposable first-casualty T1 or move the duel later.
+20. **[GAP, not contradiction] The US never formally enters the war on the page.** No Pearl Harbor, no declaration beat; US Marines fight Germans in Brazil in 1941 while America is "still neutral." What flips the US from shadow-war to open belligerence — Giftpilz casualties? The Owens reveal? A Snap on American soil? — is the largest unwritten political beat in the timeline, and the Owens arc depends on it.
+
+---
+
+## 6. Recommended Single Next Writing Step
+
+**Write the Suez decision: one scene-plus-note that re-stages the 1941 mica capture in current-canon terms — call it "The Great Refit note" — establishing *how* Germany gets its Indian mica, *what Britain loses*, and *what the Refit does to the thorium clock*.**
+
+Why this is the highest-leverage move:
+
+- It is the **single load-bearing event the current canon references but doesn't contain** (warning #1). The Great Refit, the thorium-clock pause, Britain's Neural Blackouts, Churchill's begging, Cascade B, Wooderson's death trigger, and the entire 1942 decay curve all hang off it. Every candidate arc direction needs it resolved: A needs the Refit's expiry date, B needs the loss, C needs the harvest timed to the decay.
+- It forces the **one-sentence clock rule** (warning #6) to be written — what stretched Soviet mica does to an Ace's lifespan — which retroactively fixes Germany's 1939–41 survival and makes the whole two-clock structure auditable.
+- It is a *note with a scene attached*, not a chapter commitment: ~1–2 pages of mechanism (the capture, the tonnage, the Refit's effects and limits, Eindhoven's single-point status, the expiry date) plus one dramatic scene — the strongest available is **Westphal's ledger**: the logistician showing Rommel the date the last Ace dies, with the Refit's captured mica counted in weeks. That scene is canon-ready (both characters exist for exactly this), needs no new roster, and lands the setting's thesis — *brilliance cannot outrun a clock* — in the one register (arithmetic as dread) that makes this project distinct.
+- It converts the archive's best surviving material (the Gazala-bunker "twenty-nine days" concept) into current canon *without* re-importing the archived battle — the exact triage discipline the hold bin needs.
+
+Second priority, immediately after: the `RAW_BRAINSTORM.md` triage header (LIVE/DEAD/NEEDS-REWORK per concept), so no future drafting session accidentally resurrects Barbarossa, Pearl Harbor, or the T0-Fanny. But the Suez/Refit note comes first — it's the keystone the whole 1942–44 arch is currently missing.
