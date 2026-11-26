@@ -1,6 +1,6 @@
 # Swiss Callback 2 Scene Note
 
-This is a rough scene-direction note for the third movement of Arc 1's middle (the break of Phase 2: "maybe I can juggle this" collapses).
+This is a rough scene-direction note for the fourth movement of Arc 1's middle (the break of Phase 2: "maybe I can juggle this" collapses).
 
 ### the cholera crisis -> the $20k logistics chain -> the overdrive -> the trip wires -> the correlation -> the internship dies
 
@@ -17,7 +17,7 @@ The strongest version is:
 - the fix is modern and cheap but must be bought in BULK: ORS, berberine, water purification, IV supplies — roughly $20,000, fast
 - the real killer is the logistics: buy in bulk, take delivery at his apartment, lie to his sister, teleport cargo through the kingdom mages, teach them to use it, verify it is used right
 - the overdrive breaks his cadence: shop after shop, city after city, days in a row, spreading it out because he thinks geography is caution
-- the trip wires fire: the LeadsOnline cluster (same face, high-purity gold, many shops, one week) and the structuring flag (cash deposited in chunks, SAR to FinCEN)
+- the trip wires fire: the LeadsOnline cluster (same face, unhallmarked foreign-signature gold, many shops, one week) and the structuring flag (cash deposited in chunks, SAR to FinCEN)
 - the correlation elevates "noise" into an open case
 - the internship dies quietly in the middle of it
 
@@ -66,7 +66,7 @@ The cholera is solvable. The logistics are not — and every step leaves a trace
 - **buy in bulk** — large purchases, a card, a supplier, a paper trail
 - **take delivery at his apartment** — boxes arriving at a student's door, a signature, a receipt
 - **lie to his sister** — she already worries; now there are pallets of medical supplies and no explanation that survives a second question
-- **teleport the cargo** — by now the kingdom has recovered enough mage infrastructure to semi-consistently run cargo teleports, but heavy mass is expensive and it still requires the mages' cooperation
+- **teleport the cargo** — the routine cargo channel (built and optimized all summer) is now being pushed past its limits; heavy mass is expensive and it still requires the mages' cooperation
 - **teach them to use it** — ORS ratio, berberine dosage, how to chlorinate water; he has to be there, not just drop it
 - **verify it is used right** — follow-up, because ORS that is mixed wrong kills as surely as no ORS at all
 
@@ -80,7 +80,7 @@ He tells himself he is still careful because he is spreading it across many shop
 
 ## 6. The trip wires (fire near-simultaneously)
 
-**The LeadsOnline cluster:** every transaction logged his real ID, photo, thumbprint. Same person, same face, high-purity unhallmarked gold (his blacksmith fixed the shape, not the metal), $20k+, seven shops across four days, multiple jurisdictions. That signature — no hallmarks, inconsistent cover stories, deliberate geographic spread — matches organized fencing, not "broke college kid."
+**The LeadsOnline cluster:** every transaction logged his real ID, photo, thumbprint. Same person, same face, unhallmarked gold — too clean and 24k early in the summer, then a visible karat shift mid-summer when his blacksmith alloyed new batches down, but the metal's foreign trace-element signature never changed — $20k+, seven shops across four days, multiple jurisdictions. That signature — no hallmarks, a purity shift mid-stream, inconsistent cover stories, deliberate geographic spread — matches organized fencing, not "broke college kid."
 
 **The structuring flag:** he cannot move $20k by hand, so it goes through the bank in chunks over a few days. He tells himself he is being careful. He does not know that *intent to stay under reporting thresholds is itself a federal crime*, independent of the money's origin. The bank's automated systems flag the pattern and file a **SAR to FinCEN**.
 

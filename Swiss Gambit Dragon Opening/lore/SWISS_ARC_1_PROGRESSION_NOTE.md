@@ -20,8 +20,8 @@ Locked specifics (drilled down):
 - internship: tedious IT-support / helpdesk at a mid Ohio company (password resets, ticket queue) — abandoned at Callback 2
 - return mechanic: good-terms release; lands near the original summon site in Ohio, late night, alone, mended-but-tattered clothes, no phone/money/passport; he acts confused to police, who assign the "cult-drugged-and-escaped" story by confirmation bias (never claimed by Colin)
 - callback mechanism: relational, voluntary — the kingdom asks, Colin goes; no forcible re-summoning
-- callback 1: casual "whats up" banditry flare-up; gold-selling probe that he aborts (first trace)
-- callback 2: boss-tier problem (refugee/border/disease); pawn-shop gold shortcut; "50 or 100 kg / double production?" comedy; abandons internship
+- callback 1: casual "whats up" banditry flare-up; the gold temptation is SPOKEN, not attempted (the paladin's "borrow a hundred kilos, sell it there" line — filed, never used); the first real trace is the post-finals Fumble's ID log
+- callback 2: boss-tier problem (refugee/border/disease); the pawn-shop gold system stressed to its $20k overdrive; internship dies mid-crisis (the "50 or 100 kg / double production?" comedy belongs to Callback 1, where the paladin actually says it)
 - callback 3: rival-kingdom alliance pressure, planted earlier; the convergence
 - the 3 cycles map to: get away with it / traceable mistake / pressure converges
 - Arc 1 conflict frame: legal/institutional vs supernatural (NOT legal vs criminal); Colin never becomes a real criminal
@@ -87,8 +87,9 @@ That gives the Swiss pivot real weight.
 Colin is back on Earth.
 
 The opening sequence, in order:
-1. the demon-lord war is won, roughly shown (not a full chapter — enough to ground the party and the victory)
-2. the party + send-off on good terms
+
+1. the demon-lord war is DROPPED ENTIRELY — never shown, stays off-screen; it exists only as texture in Colin's body-memory (per the [START HERE] return-to-Earth note and Chapter 1)
+2. the party + send-off on good terms exist only as referenced backstory (the souvenir box, "come back anytime") — never an on-screen scene
 3. the return (late night, woods, tattered but mended clothes, no phone/money/passport)
 4. the police interaction (he acts confused; police assign the cult-drugged-and-escaped story by confirmation bias)
 5. brief media shenanigans / interviews / family + friend reunion
@@ -308,7 +309,7 @@ That is what pushes him toward the Swiss option.
 
 The third pullback is the convergence, planted earlier as background rumors Colin half-ignored:
 
-- the rival human kingdom and others have been forming alliances against the Frankoish kingdom
+- the rival human kingdom and others have been forming alliances against the kingdom
 - the kingdom has stopped clearing monsters / demon-lord remnants
 - aid has been cut; espionage shenanigans are ongoing
 

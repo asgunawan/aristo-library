@@ -12,7 +12,7 @@ He leaves it a classified problem that has been handed one rung up the state.
 
 The engine of the scene is not more magic.
 
-It is the moment the Fedpol officer corrects Colin's procedure and realizes this is a young man with real capability and no real protocol � and that the combination is scarier than either alone.
+It is the moment the Fedpol officer corrects Colin's procedure and realizes this is a young man with real capability and no real protocol — and that the combination is scarier than either alone.
 
 ## Scene Logic
 
@@ -24,7 +24,7 @@ It is surrendered and inspected at the entrance, because that is bomb procedure.
 
 The dump is the first confusion beat:
 
-- out comes a rough gold bar, a single medieval coin, a padded case of crystals, three scuffed sports bottles, a phone, papers
+- out comes a rough gold bar, a single medieval coin, a padded case of crystals, three scuffed sports bottles, a phone, papers — and a pat-down finds the second phone in his jacket: no SIM, no brand, no explanation
 - no obvious weapon, nothing that scans as a threat, and nothing they can file under any heading
 
 The officer doing the check holds a crystal up to the light, shrugs, sets it back.
@@ -87,7 +87,7 @@ He explains: who he is, where he is from, that he is here to seek recognition an
 
 And the Fedpol officer corrects him.
 
-"You think this building grants that? We can't. We're security for Parliament. You don't ask us for immunity � that's not ours to give, and that's not how this works. You're in the wrong building."
+"You think this building grants that? We can't. We're security for Parliament. You don't ask us for immunity — that's not ours to give, and that's not how this works. You're in the wrong building."
 
 Colin flinches, internally.
 
@@ -123,7 +123,7 @@ The refusal is the officer reasserting that here, in this room, Earth's rules st
 
 The officer sets the test, and it is the only strong version of this beat: something private, spoken, and unanswerable by homework.
 
-"This morning. My shift lead. Out of everyone's earshot. Tell me what he said to me about the scaffolding work � and I'll know."
+"This morning. My shift lead. Out of everyone's earshot. Tell me what he said to me about the scaffolding work — and I'll know."
 
 Colin:
 
@@ -134,7 +134,7 @@ No negotiation. No telekinesis.
 
 He warns first, because the cost should be dramatized:
 
-"This will cost me, and you'll feel it � roughly here."
+"This will cost me, and you'll feel it — roughly here."
 
 He touches his own temple.
 
@@ -148,7 +148,7 @@ He leaves it on the table where it can be picked up later.
 A clean disappearance is denial.
 A leftover inert artifact is evidence.
 
-The officer flinches � not just hears it, feels the cold thread of being read.
+The officer flinches — not just hears it, feels the cold thread of being read.
 
 Colin tells him the words. Exactly.
 
@@ -193,7 +193,7 @@ He should not be fluent in a system he has never actually worked inside.
 
 ## Rough Flow In Plain Language
 
-### Colin is screened at the entrance, where his bag is dumped and found to hold treasure, stones, bottles, and a coin � confusing but not dangerous. In the interview room the officers relax into treating him as the day's entertainment, then go serious and correct his demand for diplomatic immunity: wrong building, wrong layer, and the realization dawns that he is real and lost at the same time. Pressed, he spends a crystal on a deep-read of something only the officer could know, leaves the dead crystal on the table, and watches the officer who refused close the window himself. The escalation is not a bigger trick. It is the officer finally calling up the chain.
+### Colin is screened at the entrance, where his bag is dumped and found to hold treasure, stones, bottles, and a coin — confusing but not dangerous. In the interview room the officers relax into treating him as the day's entertainment, then go serious and correct his demand for diplomatic immunity: wrong building, wrong layer, and the realization dawns that he is real and lost at the same time. Pressed, he spends a crystal on a deep-read of something only the officer could know, leaves the dead crystal on the table, and watches the officer who refused close the window himself. The escalation is not a bigger trick. It is the officer finally calling up the chain.
 
 ## Short Version
 

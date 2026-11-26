@@ -16,7 +16,8 @@ The strongest version is:
 - the depot holds: a rug over the anchor circle (the cargo dock), boxes of Earth goods, and the gold jammed on a shelf (hidden-ish, not really)
 - the kingdom buff runs through the ebook spreading (transcribed into copied books) plus physical templates bought from IKEA/Home Depot for the smiths to reverse-engineer
 - the cargo dock mechanism: store -> move the rug -> dump goods on the circle -> ping the mage -> the mage pulls the cargo through WITHOUT Colin
-- the sister's perspective hardens slightly: her own intern, a brother who is out a lot, sometimes in nice clothes ("a date? a side gig?"), who pays for things — light suspicion, still let go
+- one early cargo experiment is load-bearing later: Rieke once tried pulling a small animated golem through as a living-mass test — it arrived inert with a cracked mana-crystal and physically broke the receiving circle (this is the exact incident the Bern night's "the last time we sent a golem here, it broke the circle" refers back to, and the origin of "broke" as a courier term)
+- the sister's perspective hardens slightly: her own internship, a brother who is out a lot, sometimes in nice clothes ("a date? a side gig?"), who pays for things — light suspicion, still let go
 - the refugee foreshadow: a small buffer kingdom collapses in a succession crisis (quietly rival-backed), and the wave of refugees begins to build on the frontier
 - he accepts the "keep working part-time during the semester" offer, because he needs the money — which sets the collision for Callback 2
 - the mage, reckless and curious, finds a flimsy excuse to teleport to the depot, explores, is weirded out by the dead air, cannot get out, and — having seen it — messages Colin as if nothing happened
@@ -65,7 +66,7 @@ The circle is a two-way shipping pad, and the mage does the actual transit (she 
 
 ## 4. The sister's perspective
 
-The sister has her own intern now, at a different company.
+The sister has her own internship now, at a different company.
 
 Her read, in her own register:
 
@@ -128,7 +129,7 @@ What's wrong is the air itself — the weightless, dead, *unanswering* air. The 
 
 ### The errand, then the curiosity
 
-She finds the missing pile of clothes (the ninth and tenth, sitting in a box that never made the circle). She picks it up.
+She finds the missing pile of clothes (the tenth, sitting in a box that never made the circle). She picks it up.
 
 She is about to teleport back.
 

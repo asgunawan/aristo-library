@@ -41,7 +41,7 @@ Note: "tank" in older notes = the PALADIN (Marquard). They are the same person â
 
 ### Maren Whitmore (the sister) â€” female, ~18, Earth (Ohio)
 
-- two years younger than Colin; the gap closed while he was missing, so she is now in the same college and Information Systems degree
+- two years younger than Colin; she started college at 17, so by the time he returns and restarts his year-1 credits she has caught up to his year â€” same college, same Information Systems degree
 - practical, sharp, slightly over-responsible from two years of watching the family deal with Colin's disappearance
 - shows care through logistics, not speeches (*"let's study together," "let me help you pick a car on Marketplace," "you haven't slept"*)
 - PAYLOAD: the Earth emotional anchor; her growing worry turns into confrontation in Phase 3, and Colin deliberately keeps her in the dark so her ignorance is her legal armor
@@ -53,7 +53,7 @@ Note: "tank" in older notes = the PALADIN (Marquard). They are the same person â
 - high-ranking Church emissary; mace and shield; anchor of the front line
 - gave Colin the souvenir box (gold + jewelry) at the Callback 1 goodbye
 - **core flaw:** genuinely believes in oaths and order; when the Church hesitates in Callback 3, he cannot laugh it off â€” it cracks his identity in half
-- PAYLOAD: Callback 1 (the gold temptation), Callback 2 (*"50 or 100 kg?"* comedy), Callback 3 (the Church loyalty crisis)
+- PAYLOAD: Callback 1 (the gold temptation â€” including his *"50 or 100 kg?"* comedy line, spoken there), Callback 3 (the Church loyalty crisis)
 
 ### Adelheid von Breitenbach (Healer) â€” female, mid-20s
 
@@ -97,7 +97,7 @@ Note: "tank" in older notes = the PALADIN (Marquard). They are the same person â
 |---|---|---|---|---|
 | **Maren** | Emotional anchor, college reunion | Study partner, MacBook gift, helps pick $3k car, growing worry | Confrontation (*"what are you in?"*), Colin keeps her clean | Absent (protected by ignorance) |
 | **Rieke (Mage)** | Mirror stone message, CB1 banter | **Big spotlight:** iPad, cargo dock, sneaks to Ohio | Preps Bern relay lock | Runs the Bern teleport demo |
-| **Marquard (Paladin)** | **Big spotlight:** CB1 banter, gives souvenir gold box | *"50 or 100 kg?"* comedy beat | **Big spotlight:** Church loyalty bind | Encampment presence (Church bomb) |
+| **Marquard (Paladin)** | **Big spotlight:** CB1 banter, gives souvenir gold box, says *"borrow a hundred kilos"* | *"50 or 100 kg?"* aftermath / vault comedy | **Big spotlight:** Church loyalty bind | Encampment presence (Church bomb) |
 | **Adelheid (Healer)** | Warm CB1 reunion | **Big spotlight:** Earth medicine vs. potions, cholera camps | Shares the Church bind with Marquard | Encampment presence (Church bomb) |
 | **Kaspar (Ranger)** | Dry CB1 check-in; notices Colin isn't resting | Drops buffer-kingdom collapse rumor + quietly warns Colin he looks ragged | **Big spotlight:** Lays out the coalition encirclement map | Walks Swiss delegation through the kingdom map |
 

@@ -41,7 +41,7 @@ Brief reference for the kingdom and the wider fantasy world. Kept deliberately s
 - a HUMAN institution with a strong anti-demon doctrine
 - the healer and paladin are Church EMISSARIES — their vows bind them to the Church, not to the crown. They fought the demon-lord war at the kingdom's side because demons are an existential threat the Church blesses fighting. A rival HUMAN/non-human coalition is a different matter
 
-### The Church's war-posture — OPEN (resolved in Callback 3)
+### The Church's war-posture — OPEN (planted in Callback 3; resolution deferred by design)
 
 When the coalition declares war, the Church is pulled three ways at once:
 

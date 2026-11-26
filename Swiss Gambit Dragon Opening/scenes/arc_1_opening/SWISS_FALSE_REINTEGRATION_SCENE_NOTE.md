@@ -69,7 +69,7 @@ The sister is droning about something — a class, a roommate, a grocery run. Th
 Then the exchange that is the scene's spine:
 
 - Colin: "You should search for your first internship, y'know."
-- Sister (quick, laughing-painful): "You're missing for two years and the first thing you do is search for a job, lol."
+- Sister (quick, laughing-painful): "You're missing for two years and your first advice is 'get a job,' lol."
 
 That quip is the whole weight of the scene. It names the gap without softening it, and it lets him off the hook of saying anything heavy at all.
 

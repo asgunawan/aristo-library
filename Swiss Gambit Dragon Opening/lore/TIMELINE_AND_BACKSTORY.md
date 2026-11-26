@@ -57,7 +57,7 @@ Thematic resonance: the double life lasts long enough that the burnout earns its
 
 ## Kingdom size and state (brief)
 
-For full detail see `KINGDOM_SIZE_AND_STATE.md` (to be written). Working snapshot:
+For full detail see `KINGDOM_SIZE_AND_STATE.md` (written and current). Working snapshot:
 
 - scale: roughly "Germany-sized" / HRE-ish — a major continental power, one crown over many semi-autonomous provinces and marches
 - governance: loose, not modern-centralized; a king who cannot micromanage, frontier lords with real autonomy

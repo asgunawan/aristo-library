@@ -90,6 +90,8 @@ He is just underdressed, undersupplied, and trying not to escalate.
 
 This should be his default serious Earth mode.
 
+(NOTE: the Bern-night screening in `scenes/arc_1_closing/` shows a REDUCED variant of this kit — the bag dump finds no bracer, no seals, no medical supplies; he crossed as an asylum-seeker, not as the High Chancellor. The full kit below is his prepared serious mode; the closing packet's lighter bag is the panic-departure version. Both are canon; they are different situations, not a contradiction.)
+
 He is still mostly dressed like a modern person, but he has a prepared transition package.
 
 Base clothing:
@@ -105,7 +107,7 @@ What the bag contains:
 - one proper focus item
 - one belt or sash with hidden attachment points
 - compact medical supplies
-- one or two mana potions or their equivalent
+- one or two mana potions or their equivalent (NOTE: on dead-mana Earth these are effectively dead weight for regen — "nothing you drink creates mana" — they are carried for kingdom-side use only, per the locked field-kit note)
 - several prepared seals, tags, or ward slips
 - passport, burner phone, cash, and normal-world documents
 

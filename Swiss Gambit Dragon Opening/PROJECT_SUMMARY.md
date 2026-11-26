@@ -5,14 +5,14 @@ This is a temporary working summary based on the current project markdown and th
 ## Source status
 
 Verified against current project structure:
-- `Swiss Gambit Dragon Opening.md`
+- `[FIRST OUTDATED ROUGH BRAINSTORMING DRAFT] Swiss Gambit Dragon Opening.md`
 - `SWISS_WORKING_SUMMARY.md`
 - `scenes/arc_1_closing/` as the latest writing and strongest current canon for the Swiss end-of-Arc-1 sequence
 - `lore/` as the consolidated working reference set
 - `archive/` as the retained superseded source-note set
 
 Important note:
-- `Swiss Gambit Dragon Opening.md` remains the old draft and is preserved as reference-only
+- the `[FIRST OUTDATED ROUGH BRAINSTORMING DRAFT]` file remains the old draft and is preserved as reference-only
 - the Arc 1 closing scene packet in `scenes/arc_1_closing/` should be treated as the latest writing surface
 - this file is still clunky and exploratory in places, but the main premise is already fairly clear
 - the strongest material is the bridge between fantasy-world statecraft and Earth-side diplomatic / logistical reality
@@ -99,19 +99,17 @@ That makes the protagonist less a conquering chosen one and more a desperate imp
 
 ## Protagonist direction currently visible
 
-The file actively debates what kind of civilian identity best fits the lead.
+The civilian identity is LOCKED (supersedes the old debate below):
+- **Colin Whitmore**, ~20, Ohio — Year 2 Information Systems student, two years missing, restarted year-1 credits
+- the "systems-logic brain / glue" identity: someone underestimated on Earth, used to working with systems and abstractions, capable of translating one world's problems into another world's solutions
+- Maren Whitmore, his younger sister, same college and degree (started at 17)
 
-Versions in play include:
+The old draft debated these versions (retained for history):
 - freelance programmer
 - student / dropout / missing college undergrad
 - logistics / systems-oriented professional
 
-What seems to matter most is not the exact job title, but the role logic:
-- someone underestimated on Earth
-- someone used to working with systems, abstractions, or logistics
-- someone capable of translating one world's problems into another world's solutions
-
-The student version in particular seems to carry strong narrative advantages in the current brainstorming because it makes the hero more socially awkward, politically underestimated, and materially unstable.
+The student version won, and for the reasons the debate predicted: it makes the hero more socially awkward, politically underestimated, and materially unstable.
 
 ## Tone
 
@@ -132,11 +130,15 @@ The project reads as:
 ## Future-safe caution
 
 What feels less settled right now:
-- exact protagonist background
-- exact Earth-country solution for recognition / asylum
 - how much the story wants to be a diplomatic thriller versus a more personal two-world identity story
 
-So for future summary work, the safest approach is to keep the premise broad and focus on the bridge-role, the weak-on-Earth constraint, and the coalition / modernization pressure.
+Now LOCKED (no longer open questions):
+- protagonist background (Colin Whitmore, Year 2 IS student, Ohio)
+- Earth-country solution (Switzerland — the Bern gambit, per the closing scene packet)
+- Arc 1 calendar (~14 months, scene layer as calendar of record)
+- the sole-teleporter rule (Rieke runs all transits; Colin anchors and translates)
+
+So for future summary work, keep the premise broad where it is still genuinely broad (tone balance), but treat identity, country, calendar, and transit rules as settled canon.
 
 ## What the README entry should emphasize
 

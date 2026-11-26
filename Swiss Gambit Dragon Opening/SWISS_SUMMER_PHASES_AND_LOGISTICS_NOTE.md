@@ -218,24 +218,22 @@ Already happened before the summer schedule starts: the town pawn shop, the refu
 
 ## The Mage's Visits
 
-### Phase 1 (weeks 1–3): The First Visit
+### Phase 1 (weeks 1–3): No Earth visit
+
+| Detail | Value |
+|---|---|
+| What happens | The ebook handoff is kingdom-side (the Trial-and-Error visit). Rieke's tablet research begins over there. No unauthorized crossings yet. |
+| The point | The whimsy is still kingdom-contained. |
+
+### Phase 2 (weeks 4–8): The Visit (the only one)
 
 | Detail | Value |
 |---|---|
 | Trigger | "Colin said ten piles of clothes. There are nine. I have to go look." |
-| Where | Colin's apartment (storage not rented yet) |
-| What happens | She teleports in. "Wow, I'm really in Colin's world!" Gets trapped. Feels dead air. Comes back. Messages: "double check next time, okay?" |
-| Colin's reaction | Freezes. Terrified, grateful, furious. Sets boundary. |
-| The point | Intimacy. She's seen his exile. She calls it "stale." |
-
-### Phase 2 (weeks 4–8): The Second Visit
-
-| Detail | Value |
-|---|---|
-| Trigger | She's curious. Maybe the storage unit this time. |
-| Where | Storage unit |
-| What happens | Shorter. More cautious. She respects the boundary. Mostly on the tablet now. |
-| The point | The whimsy is ending. The research is beginning. |
+| Where | The 10×10 storage unit — locked from the outside, windowless, alone, on a dead world |
+| What happens | She teleports in, gets trapped when the door won't open from inside without the code, feels the dead air closing in, and is genuinely stuck until Colin's next dock visit. He finds her there. The boundary gets set: "you can't just do that." Her message afterward: "double check next time, okay?" |
+| Colin's reaction | Freezes. Terrified, grateful, furious. Sets the boundary — and realizes for the first time that someone from the kingdom has now seen his exile. |
+| The point | Intimacy plus horror. She's seen his exile, and it nearly killed her. |
 
 ### Phase 3+ (weeks 9+): No More Visits
 
@@ -251,11 +249,11 @@ Already happened before the summer schedule starts: the town pawn shop, the refu
 ### Phase 1: Summer Beginning (Weeks 1–3)
 
 **Kingdom:** Quiet. One visit (the ebook).
-**Gold:** Fumble only. No routine.
+**Gold:** No sales yet — the Fumble was pre-summer, at finals.
 **Storage:** Not rented. Supplies go to apartment.
 **Internship:** 4 days/week. Light.
 **Sister:** Normal. No flags.
-**Mage:** First visit (fluff).
+**Mage:** No Earth visit yet.
 
 | Day | Morning | Afternoon | Evening |
 |---|---|---|---|
@@ -351,10 +349,10 @@ Already happened before the summer schedule starts: the town pawn shop, the refu
 
 | Day | Morning | Afternoon | Evening |
 |---|---|---|---|
-| Mon | Classes (skipped) | Metro pawn run (2 shops) | Metro pawn run (2 shops) |
-| Tue | Classes (skipped) | Metro pawn run (3 shops) | Storage run |
-| Wed | Internship (skipped) | Metro pawn run (3 shops) | Order supplies |
-| Thu | Classes (skipped) | Metro pawn run (2 shops) | Storage/cargo prep |
+| Mon | Classes (skipped) | Metro pawn run (2 shops) | Storage run |
+| Tue | Classes (skipped) | Metro pawn run (2 shops) | Order supplies |
+| Wed | Internship (skipped) | Metro pawn run (2 shops) | Supply pickup |
+| Thu | Classes (skipped) | Metro pawn run (1 shop, last of the seven) | Storage/cargo prep |
 | Fri | Internship (skipped) | Supply pickup | Ping mage. Teleport. |
 | Sat | Storage. Cargo. | Kingdom visit | Kingdom visit |
 | Sun | Collapse. | Internship dead. | Case open. He doesn't know. |
@@ -457,7 +455,7 @@ Already happened before the summer schedule starts: the town pawn shop, the refu
 | **Total** | **73** |
 | **Remaining** | **95** |
 
-**Verdict:** ❌ Impossible. He's running on adrenaline. The schedule breaks. That's the point.
+**Verdict:** ❌ Impossible — not by arithmetic, by fragmentation. The remaining 95 hours are unusable slivers: the crisis tasks are burst-loaded into four days, sleep is 3 hours against weeks of already-accrued debt, and the skipped classes plus the dying internship generate their own emergency cleanup that devours the "spare" time. A calendar with 95 free hours can still be a schedule that has already broken. That's the point.
 
 ---
 
@@ -525,7 +523,7 @@ It's a $3,000 beater. It fits the persona. It's not a symbol of success. It's a 
 
 ## Short Version
 
-Colin runs two rhythms — a weekly Earth cycle (sell, buy, store, ping) and a tapering kingdom-visit cycle. He grosses ~$35–40k over summer, spends ~$25k on the kingdom, and keeps ~$10–15k buffer. He buys a $3,000 beater car, rents a 10×10 storage unit, runs 5 bank accounts, and structures deposits. The mage visits twice in Phase 1–2 (fluff), then stops — too busy researching. The sister notices, worries, lets it go. Phase 2 works (60 hrs buffer). Phase 3 barely works (5 hrs sleep). Phase 4 is a thin lull. Phase 5 breaks completely. The logistics fit — until they don't. That's the point.
+Colin runs two rhythms — a weekly Earth cycle (sell, buy, store, ping) and a tapering kingdom-visit cycle. He grosses ~$35–40k over summer, spends ~$25k on the kingdom, and keeps ~$10–15k buffer. He buys a $3,000 beater car, rents a 10×10 storage unit, runs 5 bank accounts, and structures deposits. The mage makes one secret Earth visit (the depot incident, Phase 2), then stops — too busy researching. The sister notices, worries, lets it go. Phase 2 works (60 hrs buffer). Phase 3 barely works (5 hrs sleep). Phase 4 is a thin lull. Phase 5 breaks completely. The logistics fit — until they don't. That's the point.
 
 ---
 

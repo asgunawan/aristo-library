@@ -18,7 +18,7 @@ The strongest version is:
 - he casts small, cheap things only — analyze, a little telekinesis, a cheap glow — no teleport (he has no anchor yet)
 - the dead-mana air answers wrong: some spells trickle, some do not work at all, and he cannot tell which is the anomaly
 - the forest is the closest Earth gets to kingdom terrain, and it still comes up dead — that is the ache made physical
-- the half-hope he carried ("maybe Earth is only quiet, maybe my power is dimmed, not gone") dies here
+- the knowing becomes feeling: the crystal-backed fireball already told him Earth is mana-dead; here, alone in the silence, he finally stops hoping he misread it
 
 That is the cleanest dramatic version.
 
@@ -59,7 +59,7 @@ It is the fantasy equivalent of checking his own pulse in a soundproof room.
 
 ## 4. The half-hope dies
 
-He carried a private hope into the forest: that Earth was not dead, only *quiet*; that his power was dimmed, not gone; that maybe he had misread it in the early disorientation.
+He already knows Earth is dead — the crystal-backed fireball proved that days ago. But knowing and believing are different organs, and he carried the residue of a hope into the forest anyway: that the tests were somehow wrong, that the air was quiet rather than empty.
 
 The forest disabuses him.
 
@@ -109,11 +109,11 @@ Nobody fixes this. He walks home with it. The forest gives nothing back, on purp
 
 ## My Blunt Recommendation
 
-Write the experiment as an errand of longing. Walk him to the forest like a normal kid, let him cast three cheap things that the dead air will not answer, and let the half-hope he carried die without a fight. The scene succeeds when the reader feels the *silence* of Earth's air in their own chest — not when any rule is explained.
+Write the experiment as an errand of longing. Walk him to the forest like a normal kid, let him cast three cheap things that the dead air will not answer, and let the last residue of denial die without a fight. The scene succeeds when the reader feels the *silence* of Earth's air in their own chest — not when any rule is explained.
 
 ## Short Version
 
-Colin walks to the forest to feel the magic again, casts a few cheap spells, and finds that Earth's air does not answer back — some things trickle, some do not work, and the half-hope that his power was only dimmed dies in the open silence. He walks home carrying the knowledge that the part of him that works is in a kingdom that is now drifting.
+Colin walks to the forest to feel the magic again, casts a few cheap spells, and finds that Earth's air does not answer back — some things trickle, some do not work, and the last residue of denial (the fireball already proved the truth; this is where he finally believes it) dies in the open silence. He walks home carrying the knowledge that the part of him that works is in a kingdom that is now drifting.
 
 ## Continues In
 

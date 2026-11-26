@@ -45,7 +45,7 @@ Needing cash to bridge the gap, he tries one last pawn run in a neighboring town
 
 The clerk doesn't call the cops or pull a gun. The clerk just recognizes him, glances at the back room, and says flatly: *"We're not buying today."*
 
-What happened offscreen: a local detective noticed the multi-shop LeadsOnline cluster + the weird unhallmarked 24k purity + the fact that the seller's ID belongs to a kid who was a national missing-person headline a few months ago. The detective called the shops, then kicked the weirdness upstairs to a federal financial task force.
+What happened offscreen: a local detective noticed the multi-shop LeadsOnline cluster + the weird unhallmarked gold that started too pure and then shifted karat mid-summer + the fact that the seller's ID belongs to a kid who was a national missing-person headline a few months ago. The detective called the shops, then kicked the weirdness upstairs to a federal financial task force.
 
 Colin walks back to his $3,000 beater knowing the gold tap is dead.
 
@@ -57,7 +57,7 @@ They show credentials, stay completely polite, and ask if he has a few minutes f
 
 Key details that make this terrifying:
 - they do NOT mention magic, portals, or anything supernatural
-- they read his life back to him through paper: *"You were missing for two years, Mr. Whitmore. You came back with no ID, took an IT internship you stopped attending, opened five accounts, deposited ~$38,000 in cash in sub-$10,000 increments, sold unhallmarked high-purity gold across seven shops, rented a storage unit, and received $20,000 in bulk medical supplies."*
+- they read his life back to him through paper: *"You were missing for two years, Mr. Whitmore. You came back with no ID, took an IT internship you stopped attending, opened five accounts, deposited ~$38,000 in cash in sub-$10,000 increments, sold unhallmarked gold across seven shops — gold that started the summer too pure and then changed karat, which is a thing suppliers do — rented a storage unit, and received $20,000 in bulk medical supplies."*
 - their working theory is completely rational: **unlicensed broker, smuggling cutout, or a kid recruited/coerced by whoever took him during those two years**
 
 Colin's internal realization:

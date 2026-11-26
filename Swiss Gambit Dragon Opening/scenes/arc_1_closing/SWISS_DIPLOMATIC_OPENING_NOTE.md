@@ -84,10 +84,10 @@ Locked for now, explored more deeply later:
 
 - teleportation needs an anchor at the destination, and a confirmed reference of it
 - Earth is mana-dead, so jumping to Earth takes more careful, more symbol-dense etching than jumping within the kingdom
-- the etched circle is a two-way anchor: he jumps out on it, and returns to the same circle with the passenger
-- a passenger is possible if he has the mana, and a living body costs more than inert mass
-- the cost of this jump is real but quietly absorbed here, partly because the passenger is coming from a mana-rich kingdom and is already mana-soaked; Colin does not advertise the cost
-- the harder problem � moving a dead-mana passenger the other direction � has not been asked yet, and is the thing the Swiss do not yet know to fear
+- the etched circle is a two-way anchor: once keyed, the kingdom side can lock onto it and push transits through it
+- a passenger is possible, and a living body costs more than inert mass — but the transits themselves are mage-work: Rieke runs them from the mana-rich kingdom side; Colin etches, keys, and holds the address. (Locked: Colin is NOT the one who teleports people.)
+- the cost of the etching and keying is real and quietly absorbed here; the transit cost is Rieke's, and she makes Colin listen to the arithmetic later
+- the harder problem — moving a dead-mana passenger the other direction — has not been asked yet, and is the thing the Swiss do not yet know to fear
 - translation is a script, a spell; it runs through Colin, and it solves words, not meaning
 
 ## The Teleport Demonstration
@@ -98,7 +98,7 @@ The DV officer pushes to the point that defeats Colin: exact territorial extent,
 
 Colin sits with it, then offers instead of answering:
 
-### "I can't give you that. But I can bring someone whose job is to. From [kingdom]. I'll need a room � empty, big enough, one you don't mind me damaging the floor of. I'll teleport him here."
+### "I can't give you that. But I can bring someone whose job is to. From [kingdom]. I'll need a room — empty, big enough, one you don't mind me damaging the floor of. I'll teleport him here."
 
 "What."
 
@@ -120,13 +120,13 @@ Each has standing: law, security, documentation, corroboration.
 
 Colin crouches, begins to etch, then stops mid-air and deflates.
 
-He pulls out his phone and scrolls through photos, awkwardly, while the room watches.
+He pulls out his phone and scrolls, awkwardly, while the room watches.
 
 "Forgot something," he mutters, to himself.
 
-He forgot he is bringing a person, not proof, and needs their face to anchor the search-lock.
+He forgot the locking-glyph — the discrimination mark Rieke dictated at Callback 3 prep, the one her search-probe uses to pick his circle out of a city of nine hundred thousand. He is not bringing a person here on his own strength; he is writing an address her probe can find.
 
-He finds the reference image, locks the screen, concentrates, and the phone floats up beside him, angled so he can see it while he works.
+He finds her sketch, locks the screen, concentrates, and the phone floats up beside him, angled so he can see it while he works.
 
 The officers are now past "good magician." One of them stops breathing normally.
 
@@ -134,9 +134,9 @@ The officers are now past "good magician." One of them stops breathing normally.
 
 He etches deliberately into the concrete floor.
 
-This is not the panic-circle painted under a rug in Ohio.
+This is not the circle under his bed in Ohio — that one he etched once, at home, in a room he knew.
 
-It is slower and more symbol-dense, because Earth is mana-dead and jumping to it, and carrying a body back out of it, is the hard direction.
+It is slower and more symbol-dense, because Earth is mana-dead, and locking a route onto it from the kingdom — and pushing a living body through — is the hard direction. That is Rieke's job, not his.
 
 The effort is visible. A fake is effortless. This is not.
 
@@ -146,7 +146,7 @@ They drift closer to look at the circle: geometry that should not be, light sitt
 
 Colin catches them and starts to explain, and for the first time all night he sounds homey.
 
-The outer ring stabilizes spatial reference. The second array holds temporal lock so one arrives when one left. The inner set lets him carry mass instead of just himself.
+The outer ring stabilizes spatial reference. The second array holds the transit steady — the crossing takes one breath of experienced time, no matter the distance. The inner set lets him carry mass instead of just himself.
 
 He nerds out, almost childlike. The threat dissolves into a kid explaining a hobby.
 
@@ -162,7 +162,7 @@ He steps to the circle's edge and the robe starts to move: a slow lift, in still
 
 The glove-hand flexes.
 
-Camera guy: "Wait, sorry � face this way?"
+Camera guy: "Wait, sorry — face this way?"
 
 Colin blinks out of the trance.
 
@@ -172,7 +172,7 @@ He re-poses, turns to the lens, tucks the robe straight with both hands, waits.
 
 Thumbs up.
 
-He chants � low, syllables from no language in the room � and is simply gone.
+He chants — low, syllables from no language in the room — and is simply gone.
 
 The circle goes dark. A pressure-pop in everyone's ears, like the room exhaled.
 
@@ -196,11 +196,13 @@ The circle lights, sudden and total.
 
 Everyone takes five steps back without deciding to.
 
-Two of them now.
+Three of them now.
 
-Colin, visibly wrong: sweat-soaked, grey, breathing like a fever.
+Colin, visibly wrong: sweat-soaked, grey, breathing like a fever — and he did not even run the transit; being a passenger dragged through dead air is just like that.
 
-Beside him, an impossible person in medieval court dress, looking yanked out of his own world mid-sentence.
+Beside him, an impossible person in medieval court dress, looking yanked out of his own world mid-sentence — because the mage behind him did exactly that, on purpose, mid-sentence.
+
+And behind them both, a young woman in road leathers, already scanning the circle's grooves with professional irritation.
 
 Colin, hoarse:
 
@@ -212,7 +214,7 @@ He speaks, and it is not a language anyone in the room knows.
 
 Colin, from the chair, remembering:
 
-"Oh � right. Give me a second."
+"Oh — right. Give me a second."
 
 Then he translates.
 
@@ -226,19 +228,17 @@ Colin, having produced a nation out of nowhere and pulled a man through a wall i
 
 ## The Mage Arrives
 
-### 10. The mage is fetched
+### 10. The mage was already here
 
 Colin was never the one who teleports people; a kingdom mage is.
 
-So he makes one last crossing: a short jump back, a single "we need you here," and he does not return alone.
+She came through with the envoy — same push, same circle — and has been standing quietly at the edge of the room while the diplomat performed, because the one whose actual job the night's travel has been impersonating is Colin, who only etched the address.
 
-The mage comes back with him � the teleport specialist, the one whose actual job the night's travel has been impersonating.
-
-Colin is at roughly 90 percent: grey, slow, but still here, still grounding the scene.
+Colin is down to one spare crystal besides the emergency one: grey, slow, but still here, still grounding the scene.
 
 ### 11. The something that is missing
 
-The mage arrives on Earth and it is wrong.
+The mage is on Earth for the second time — the depot incident was the first — and it is still wrong.
 
 Not painful, and not lethal. Not tired.
 
@@ -288,7 +288,7 @@ The answer, now, is possible in principle.
 
 Not tonight. Not safely. Not in the numbers they would want. Not without preparation.
 
-Moving dead-mana living bodies across that jump is the unexplored dangerous edge of the whole system, and no one in the room � not even the mage � wants to be first to test it on Swiss officials.
+Moving dead-mana living bodies across that jump is the unexplored dangerous edge of the whole system, and no one in the room — not even the mage — wants to be first to test it on Swiss officials.
 
 So the answer stays: yes, but.
 
@@ -298,7 +298,7 @@ A project, not a revelation.
 
 Five hours later. The deferred reward beat.
 
-The language barrier is solved � translation is a spell, and it runs through Colin like a low-grade hum he no longer fully notices.
+The language barrier is solved — translation is a spell, and it runs through Colin like a low-grade hum he no longer fully notices.
 
 What remains after words are solved is meaning, and that is the part no spell does.
 
@@ -312,7 +312,7 @@ The paladin, politely, about a point of order:
 
 Colin, translating, hoarse with the drag of it:
 
-### "Yes, but we can't count them as the same jurisdiction as the kingdom �"
+### "Yes, but we can't count them as the same jurisdiction as the kingdom —"
 
 He coughs once.
 
@@ -322,7 +322,7 @@ The healer is already leaning in:
 
 Colin, not looking up:
 
-"No. That's fine. Just � can you help me explain how the Church works?"
+"No. That's fine. Just — can you help me explain how the Church works?"
 
 He is not sick. He is tired, and the difference is the whole scene.
 
@@ -333,6 +333,8 @@ The reader should now be shown what "five hours" actually became.
 It is the holding room, transformed.
 
 An improvised table. Folding chairs. A power strip. A laptop near the wall. Takeaway coffee gone cold.
+
+Rieke has been running scheduled shuttle hops on the two-way anchor since the demo — that is how the six mages, the herald, and the whole party are here now; every hop is charged against her mana budget, and she is openly cranky about the arithmetic.
 
 The etched two-way anchor is still there, under all of them, and nobody thinks about stepping on it anymore.
 
@@ -423,7 +425,7 @@ It is a nest: the kingdom, the Church as a separate jurisdiction, and whatever e
 
 Colin is the only one who can translate the meaning, not just the words.
 
-That is why, at 90 percent and sinking, he is still the load-bearing piece of the room.
+That is why, running on his last spare crystal and sinking, he is still the load-bearing piece of the room.
 
 ### 4. The king's name in the air
 
@@ -537,7 +539,7 @@ He has been absorbed entirely into the machinery he forced into motion.
 
 The world he opened will not stop producing schematics.
 
-And he, translating, does not participate in his own moment � except now it is not a single night, but his whole position, and there is no chair far enough away from it.
+And he, translating, does not participate in his own moment — except now it is not a single night, but his whole position, and there is no chair far enough away from it.
 
 ## The Crossing
 
@@ -555,7 +557,7 @@ So the delegation is three now:
 
 - the diplomat, to meet the king
 - the security man, the army-general type
-- the cameraman � the one who asked what broke means, and whose camera goes with him
+- the cameraman — the one who asked what broke means, and whose camera goes with him
 
 ### 2. The broke question, one more time
 
@@ -573,7 +575,7 @@ The Earth side stops what it is doing and watches.
 
 Not in terror, this time. In the raw curiosity of watching a process instead of its result.
 
-The circle fills with light, and the light has structure � a pattern, a pressure, syllables in no language, and the strange lift of the air.
+The circle fills with light, and the light has structure — a pattern, a pressure, syllables in no language, and the strange lift of the air.
 
 The Swiss do not run.
 
@@ -605,7 +607,7 @@ The mage, offhand, without looking up from her recalculations:
 
 "Hm? Oh. Yes. You brought the large camera. I forgot to calculate the large camera."
 
-The cameraman pulls out his phone instead � unbroken, mundane, already recording:
+The cameraman pulls out his phone instead — unbroken, mundane, already recording:
 
 "Should've brought the scientist."
 
@@ -665,7 +667,7 @@ They do not have to.
 
 The kingdom wants to receive them and has no protocol for it, so it overdoes it with sincerity.
 
-The herald comes first � not the king, not yet � and bows too deep and speaks a title none of them recognize, and then, because they are Earth visitors, does it wrong in a very human way:
+The herald comes first — not the king, not yet — and bows too deep and speaks a title none of them recognize, and then, because they are Earth visitors, does it wrong in a very human way:
 
 - over-serving, apologizing for the wrong things
 - offering refreshment that is not quite food
@@ -673,7 +675,7 @@ The herald comes first � not the king, not yet � and bows too deep and speak
 
 The envoy, already present, steps back and yields. This is not his moment.
 
-The hero party forms a loose line behind Colin: healer, paladin, ranger, tank. Not a guard. Just the people who are always there.
+The hero party forms a loose line behind Colin: healer, paladin, ranger, mage. Not a guard. Just the people who are always there.
 
 ### 4. The three reactions, in parallel
 
@@ -701,7 +703,7 @@ Colin stands slightly apart, and for the first time in five hours he is not the 
 
 He lets himself be home for exactly two seconds.
 
-Then he notices the diplomat unraveling, and quietly moves to catch him � not with words, just by being there, translating the welcome into something the Swiss can stand upright in.
+Then he notices the diplomat unraveling, and quietly moves to catch him — not with words, just by being there, translating the welcome into something the Swiss can stand upright in.
 
 ### 6. The capper
 
@@ -735,7 +737,7 @@ He looks at the page and the words will not hold still.
 
 Not defeat. Exhaustion. He can read a sentence and lose it by the third clause.
 
-"I can't. Just � tell me what it says. Plain."
+"I can't. Just — tell me what it says. Plain."
 
 ### 3. The diplomat translates the state to the boy
 
@@ -752,7 +754,7 @@ He does not soften it. His kindness is in the clarity:
 The de facto / de jure line, made explicit:
 
 - de facto: we acknowledge you exist and will deal with you, provisionally, because ceasing would be worse
-- de jure: we recognize you as a sovereign state � which this does not do, which only the Federal Council could do, and which the page does not even gesture toward
+- de jure: we recognize you as a sovereign state — which this does not do, which only the Federal Council could do, and which the page does not even gesture toward
 
 ### 4. Colin's landing
 
@@ -762,7 +764,7 @@ Colin, exhausted, finds the one honest thing in it:
 
 Not a victory.
 
-The confirmation that the hard road is open and barely passable � which is more than he had in Ohio.
+The confirmation that the hard road is open and barely passable — which is more than he had in Ohio.
 
 It is the burnout thesis in a single breath: he already knew it would be provisional, conditional, legal to the point of insulting. He came anyway.
 
@@ -797,12 +799,12 @@ The connection is procedural, and it has been accumulating all night:
 - that circulation reaches the Swiss passively, through the consular and liaison channels
 - someone runs a routine check against Swiss systems because the urgency is unusual
 - and it hits the passport entry from earlier tonight
-- he was at their desk three hours ago
+- he was at their desk this morning
 - and the passport itself is already strange: a real U.S. citizen whose travel history is nearly flat, a Japan holiday years ago, then nothing international, and no recorded entry into Switzerland at all
 
 A quiet word reaches the room:
 
-### "The Americans are asking about a missing citizen. We had him three hours ago. They are going to want him back."
+### "The Americans are asking about a missing citizen. We had him this morning. They are going to want him back."
 
 The room's temperature drops again.
 
@@ -826,7 +828,7 @@ That is the closing image of the arc.
 
 ## Continues In Next Beats
 
-The next surface: the actual American arrival � how and when Washington moves physically to reclaim its missing citizen, and what the Swiss decide to do with an asset they now have to protect or surrender.
+The next surface: the actual American arrival — how and when Washington moves physically to reclaim its missing citizen, and what the Swiss decide to do with an asset they now have to protect or surrender.
 
 Also unresolved and deliberate:
 

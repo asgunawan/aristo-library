@@ -44,7 +44,7 @@ He is leaving at the point where the ordinary American version of himself is abo
 
 He pulls back the rug.
 
-Under it is the emergency circle he painted earlier.
+Under it is the Callback 1 anchor — the circle he etched into the floorboard under his bed months ago, now half-hidden under a rug like everything else in his double life.
 
 This is not a beautiful ceremonial object.
 It is a practical panic exit.
