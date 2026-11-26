@@ -85,6 +85,8 @@ When Colin physically goes to the kingdom. Not for delivery — the mage handles
 | Emergency need (Callback 2) | **~$20,000** |
 | Shortfall | **~$5,000–10,000** |
 
+Note: the Callback 2 emergency bulk order is also the predicate that starts the U.S. trace — the distributor's fraud desk calls it in within days (see the trace scene note).
+
 **The shortfall is the crisis.** He has to accelerate to cover it. Acceleration trips the wires.
 
 ### The 5 Bank Accounts

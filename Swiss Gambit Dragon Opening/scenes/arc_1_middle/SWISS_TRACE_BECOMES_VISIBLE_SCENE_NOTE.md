@@ -16,7 +16,7 @@ The strongest version is:
 
 - banks legally **cannot** tell Colin a SAR was filed (tipping-off ban), so the first crack is mundane and cold: an online bank sends a boilerplate source-of-funds review, then abruptly closes his account as a "business decision"
 - the second crack is social: a local pawn dealer he used before suddenly turns cold and refuses to buy, because a local pawn-detail detective already called asking about the unhallmarked high-purity gold
-- the real break is **the polite knock**: two federal agents (IRS-CI / FBI task force) visit his apartment for a "voluntary interview" — calm, courteous, no cuffs, holding a thin folder that connects his two-year disappearance, the pawn logs, the five bank accounts, and the bulk medical deliveries
+- the real break is **the polite knock**: two federal agents (IRS-CI / FBI task force) visit his apartment for a "voluntary interview" — calm, courteous, no cuffs, holding a thin folder that connects the bulk medical deliveries (the predicate that got his name run), the pawn logs, the five bank accounts, and his two-year disappearance
 - Colin does not confess and does not fight; he gives polite non-answers and ends the interview — and immediately understands that the next visit will not be voluntary
 - over the next 48 hours he notices the subtle surveillance (the parked sedan, the slight phone/device weirdness) and realizes Ohio is no longer home — it is a containment box
 - his sister's worry hits a breaking point; he deliberately keeps her completely in the dark so she has zero legal exposure when he disappears
@@ -45,7 +45,7 @@ Needing cash to bridge the gap, he tries one last pawn run in a neighboring town
 
 The clerk doesn't call the cops or pull a gun. The clerk just recognizes him, glances at the back room, and says flatly: *"We're not buying today."*
 
-What happened offscreen: a local detective noticed the multi-shop LeadsOnline cluster + the weird unhallmarked gold that started too pure and then shifted karat mid-summer + the fact that the seller's ID belongs to a kid who was a national missing-person headline a few months ago. The detective called the shops, then kicked the weirdness upstairs to a federal financial task force.
+What happened offscreen: Callback 2's ~$20,000 bulk medical-supply order — an uncredentialed individual paying cash for pallets of ORS, saline, and water purification — was flagged by the distributor's fraud/compliance desk within days, as ordinary fraud hygiene, and called in to local police. The local detective on the referral ran the buyer's name, got back the closed "found, disoriented" file — a two-year national missing-person headline — and reopened it reactively. Only then did he query LeadsOnline, where the multi-shop cluster of unhallmarked gold (too pure early, karat-shifted mid-summer, same face, monthly cadence) surfaced in a single search. The detective called the shops, then kicked the whole package upstairs to a federal financial task force. Nobody betrayed anyone; a distributor's checklist and a detective's routine name-check did it. Machinery, not malice.
 
 Colin walks back to his $3,000 beater knowing the gold tap is dead.
 
@@ -110,6 +110,17 @@ The agents should feel tired, professional, and completely reasonable. Their the
 
 ### 3. Explaining magic to his sister
 Keep her out of the loop for Arc 1. Her ignorance is her legal armor.
+
+---
+
+## Post-Knock Offscreen — The Lab Confirmation
+
+After the voluntary interview, the task force's confirmation work happens entirely offscreen and entirely on paper:
+
+- the regional refiner that bought the shops' scrap gold after their hold periods kept retained assay samples of each incoming lot — standard settlement practice
+- a subpoena returns samples of Colin's batches; trace-element and isotope analysis (LA-ICP-MS) at a federal forensic lab confirms the metal's composition matches no known deposit — the foreign signature, confirmed in a lab, not at a counter
+- that confirmation is what converts the criminal file into something else (see the Arc 2 brainstorm draft, Phase 2, beat 2: the case is not closed, it is reclassified)
+- nobody at the distributor, the shops, or the refiner acted out of malice — every step was ordinary compliance hygiene doing its job
 
 ---
 
