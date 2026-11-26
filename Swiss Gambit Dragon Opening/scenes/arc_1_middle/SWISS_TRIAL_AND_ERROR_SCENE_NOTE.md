@@ -103,7 +103,7 @@ The shopping list writes itself, and the bicycle is the object lesson:
 - **bicycles** — he wants them for couriers and patrol, but rubber does not exist in this world (natural rubber is New World, synthetic is petrochemical). Wooden or iron wheels gut the point. The bicycle dies here, and he learns the rule: **the gifts that work need no exotic materials.**
 - **hand-crank water pump** — pure mechanics, like an Archimedes screw but modern. Works.
 - **sanitation tools** — shovels, soap, chlorine. Works.
-- **medicine** — ORS, antibiotics. Works.
+- **medicine** — ORS, berberine (the catalogue's legal over-the-counter antibiotic-alternative). Works.
 
 The pattern: mundane-but-scalable beats mythic-but-scarce. And mundane-but-scalable costs *money*.
 

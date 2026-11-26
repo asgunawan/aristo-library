@@ -35,6 +35,7 @@ A clean mirror-stone. Feed it a little mana and it can receive messages from the
 
 Locked properties:
 - receive-only + vague status glow; no outgoing channel (he cannot easily talk back — feeds the "cut off" feeling)
+- one locked exception: a pre-agreed "knock" — pulsing a stored crystal against the stone's keystone glyph sends a single cheap one-way blip that trips the mage's passive watcher line in the receiving vault. It carries no words; it means only "call me / cargo ready / I'm alive." Real messages still flow only kingdom -> Earth.
 - on-demand activation: he feeds it mana to check, so checking becomes a small ritual
 - does not constantly drain his trickle; it is inert until activated
 
@@ -48,6 +49,10 @@ At baseline Colin has NO ready teleport anchor back to the kingdom. He has the k
 ### Stash origin (reconciliation)
 
 Colin landed in Ohio with a small load of kingdom parting-gifts (crystals, a coin, focus glove, the mirror stone), immediately hid it near the landing site, then walked into town empty-handed (so the officer finds him with nothing on him). Later he dug the stash back up and moved it to a hidden compartment under his bed — the apartment reads normal on the surface while he keeps his hold on the kingdom-side out of sight.
+
+### Canvas-mat anchors (locked with the Bern preparation)
+
+A destination anchor can be painted, etched, or carved; durability tiers apply (etched > painted). A commissioned anchor on a heavy canvas floor mat — the Bern solution, where the storage unit forbids painting floors — is a valid address once it is laid flat and verified in situ: the high-resolution photographs (taken by the local freelance artist, returned through the commission channel) are what make the address confirmable. Rolling up or moving the mat breaks the spatial lock until it is re-laid and re-verified. That re-verification cost is exactly why fixed etched or painted anchors remain preferable wherever permanence is possible.
 
 ### Analyze reads mana (locked)
 
@@ -243,6 +248,8 @@ Keep Earth mana-dead, make real magical development require time on the fantasy 
 ---
 
 ### SWISS_TELEPORTATION_AND_ANCHOR_MODEL.md
+
+> **SUPERSEDED (Arc 1 drills):** The retained text below predates the locked callbacks. Current canon overrides it on three points: (1) Colin's apartment anchor is the circle he ETCHED into the floorboard under his bed at Callback 1 — a rug now covers it; there is no separate pre-painted emergency circle. (2) The Swiss destination anchor is a commissioned canvas floor mat by a local Swiss freelance artist, verified by high-resolution photographs — not a "Fiverr mural," and there is no livestream. (3) Passenger transit is mage-work: Rieke runs the crossings from the kingdom side (including the entire Bern night); Colin anchors, signals, and translates. Retained below for reasoning history only.
 
 # Swiss Teleportation And Anchor Model
 

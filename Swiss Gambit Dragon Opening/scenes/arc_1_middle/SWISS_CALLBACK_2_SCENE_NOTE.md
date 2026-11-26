@@ -14,7 +14,7 @@ The strongest version is:
 
 - cholera breaks out in the frontier refugee camps, where Colin's sanitation never reached and the influx overwhelmed what did
 - magic cannot scale to it: potions mend wounds, not disease; healers are scarce and treat one patient at a time
-- the fix is modern and cheap but must be bought in BULK: ORS, antibiotics, water purification, IV supplies — roughly $20,000, fast
+- the fix is modern and cheap but must be bought in BULK: ORS, berberine, water purification, IV supplies — roughly $20,000, fast
 - the real killer is the logistics: buy in bulk, take delivery at his apartment, lie to his sister, teleport cargo through the kingdom mages, teach them to use it, verify it is used right
 - the overdrive breaks his cadence: shop after shop, city after city, days in a row, spreading it out because he thinks geography is caution
 - the trip wires fire: the LeadsOnline cluster (same face, high-purity gold, many shops, one week) and the structuring flag (cash deposited in chunks, SAR to FinCEN)
@@ -40,7 +40,7 @@ The disease breaks out in the places his reach never touched, not the places he 
 The locked rules do the work here:
 
 - health potions mend the body — tissue, wounds. They do not kill bacteria and do not fix dehydration
-- healers exist, but they are 1–2% of the population, and even the party's healer treats one patient at a time
+- healers exist, but trained casters of all kinds are only 1–2% of the population (healers are a fraction of those), and even the party's healer treats one patient at a time
 
 A healer can save a dozen. The camps hold thousands. Magic is powerful but *scarce*; the crisis is *scale*.
 
@@ -51,13 +51,13 @@ This is the collision that is Colin's whole thesis: **mundane-but-scalable beats
 The answer is modern, cheap, and mundane — and it must be bought in bulk:
 
 - **oral rehydration salts (ORS)** — the star. A 50-cent packet of salt + sugar + clean water that drops cholera mortality from ~50% to under 1%. Not even really medicine. Electrolyte powder.
-- **antibiotics** — kill the bacteria and the secondary infections
+- **berberine (bulk)** — the legal over-the-counter antibiotic-alternative; it kills the bacteria and the secondary infections in ways potions can't touch
 - **water purification** — chlorine tablets, portable filters, to stop it at the source
 - **IV saline and kits** — for the severe cases
 
 He needs roughly **$20,000 worth, fast** — days, not the months his weekly gold rhythm was built for.
 
-The key insight: he *can* hand-carry one box of antibiotics (that was the manageable phase's gift). He **cannot** hand-carry ORS + antibiotics + IV for a camp of thousands. The need outgrew what one guy can carry, so he has to *buy in bulk*, and bulk needs money.
+The key insight: he *can* hand-carry one small medicine gift (the Callback 1 blister-pack lesson). He **cannot** hand-carry ORS + berberine + IV for a camp of thousands. The need outgrew what one guy can carry, so he has to *buy in bulk*, and bulk needs money.
 
 ## 4. The logistics chain (this is the real trap)
 
@@ -67,7 +67,7 @@ The cholera is solvable. The logistics are not — and every step leaves a trace
 - **take delivery at his apartment** — boxes arriving at a student's door, a signature, a receipt
 - **lie to his sister** — she already worries; now there are pallets of medical supplies and no explanation that survives a second question
 - **teleport the cargo** — by now the kingdom has recovered enough mage infrastructure to semi-consistently run cargo teleports, but heavy mass is expensive and it still requires the mages' cooperation
-- **teach them to use it** — ORS ratio, antibiotic dosage, how to chlorinate water; he has to be there, not just drop it
+- **teach them to use it** — ORS ratio, berberine dosage, how to chlorinate water; he has to be there, not just drop it
 - **verify it is used right** — follow-up, because ORS that is mixed wrong kills as surely as no ORS at all
 
 The gold-selling was discrete — cash, one shop at a time. This is a **visible operation** running through his own front door. That is the difference, and it is why this is the callback that breaks the balance.
@@ -80,7 +80,7 @@ He tells himself he is still careful because he is spreading it across many shop
 
 ## 6. The trip wires (fire near-simultaneously)
 
-**The LeadsOnline cluster:** every transaction logged his real ID, photo, thumbprint. Same person, same face, high-purity unhallmarked gold (his blacksmith fixed the shape, not the metal), $20k+, six to eight shops, three to four days, multiple jurisdictions. That signature — no hallmarks, inconsistent cover stories, deliberate geographic spread — matches organized fencing, not "broke college kid."
+**The LeadsOnline cluster:** every transaction logged his real ID, photo, thumbprint. Same person, same face, high-purity unhallmarked gold (his blacksmith fixed the shape, not the metal), $20k+, seven shops across four days, multiple jurisdictions. That signature — no hallmarks, inconsistent cover stories, deliberate geographic spread — matches organized fencing, not "broke college kid."
 
 **The structuring flag:** he cannot move $20k by hand, so it goes through the bank in chunks over a few days. He tells himself he is being careful. He does not know that *intent to stay under reporting thresholds is itself a federal crime*, independent of the money's origin. The bank's automated systems flag the pattern and file a **SAR to FinCEN**.
 
@@ -142,7 +142,7 @@ Write Callback 2 as the moment the double life stops being clever and starts bei
 
 ## Short Version
 
-Cholera hits the frontier camps, and magic cannot scale to it, so Colin needs $20,000 of ORS, antibiotics, and water purification — fast. The buying, delivery, lying, teleporting, teaching, and verifying is a visible operation, not a secret, and the overdrive to fund it breaks his rhythm. The trip wires fire around him — a LeadsOnline cluster and a structuring flag — and the case opens while he still believes he got away with it. The internship dies quietly in the middle, the first real thing the double life took from him.
+Cholera hits the frontier camps, and magic cannot scale to it, so Colin needs $20,000 of ORS, berberine, and water purification — fast. The buying, delivery, lying, teleporting, teaching, and verifying is a visible operation, not a secret, and the overdrive to fund it breaks his rhythm. The trip wires fire around him — a LeadsOnline cluster and a structuring flag — and the case opens while he still believes he got away with it. The internship dies quietly in the middle, the first real thing the double life took from him.
 
 ## Continues In
 

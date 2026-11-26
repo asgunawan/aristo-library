@@ -41,11 +41,11 @@ Quick reminder of what is established, what still needs a name, and what is deli
 - mirror stone: kingdom status/message tool; receive-only + vague status glow; on-demand activation (feed it mana to check)
 - teleport: anchor + search + lock; the mage does the heavy transit; at Callback 1 Colin is pulled both directions by the mage (he grows toward self-transit only later)
 - Earth is mana-dead: spells trickle or refuse; the air "does not answer"
-- antibiotics do NOT undercut potions (potions mend wounds; antibiotics cure infection/disease)
+- antibiotics do NOT undercut potions (potions mend wounds; antibiotics cure infection/disease) — but on Earth they exist only as Colin's one leftover personal blister pack; the bulk version is illegal without prescription, which is the gap Callback 2 has to solve with berberine
 
 ## Souvenirs (Callback 1, locked list)
 
-- Dunkin' box (devoured, not sacramental), ballpoint pen, cheap lighter ("can't you just use fire magic?"), mass-produced paper book, 5 cheap adjustable wristwatches, solar calculator, antibiotics
+- Dunkin' box (devoured, not sacramental), ballpoint pen, cheap lighter ("can't you just use fire magic?"), mass-produced paper book, five cheap adjustable wristwatches (one each for Marquard, Adelheid, Kaspar, and Rieke — plus a fifth explicitly for Rieke to take apart), solar calculator, one personal blister pack of antibiotics
 
 ## Deliberately Unresolved (carried forward)
 

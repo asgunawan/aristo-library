@@ -12,7 +12,7 @@ The strongest version is:
 - the kingdom's problems are **mundane problems** — clean water, sanitation, food preservation, disease, communication, knowledge
 - Colin's supply line is the **infrastructure layer** beneath the kingdom's magic — cheap, boring, scalable, replicable
 - the kingdom's power shifts from **mana alone** to **mages × infrastructure** — same mages, stronger ground beneath them
-- the rivals are racing to match the Empire's mage count; they don't realize the Empire has started winning on a different axis entirely
+- the rivals are racing to match the kingdom's mage count; they don't realize the kingdom has started winning on a different axis entirely
 - the shopping list is tiered by impact-per-dollar — force multipliers first, medicine second, infrastructure third, comfort last
 - the dead ends matter too — guns, generators, bicycles, bulk antibiotics — because they define what Colin cannot do
 
@@ -31,7 +31,7 @@ This is the foundation. Everything else follows from it.
 | **Preserve food (bulk)** | No | Gentle Repose-style spells exist, but they're personal-scale and costly per item. You can't preserve a winter's worth of meat with magic. |
 | **Create salt** | No | Salt is a mineral. It requires mines, evaporation, fuel, and labor. Magic can accelerate evaporation in a saltworks, but that's a minor optimization, not a replacement. |
 | **Kill bacteria** | No | Potions mend tissue, not disease. Healers treat symptoms, not causes. Germ theory is the gap. |
-| **Scale to thousands** | No | Healers are 1–2% of the population and treat one patient at a time. Mages are scarce. Magic is powerful but personal. |
+| **Scale to thousands** | No | Trained casters of all kinds (mages, healers, paladins) are 1–2% of the population; healers are a fraction of those, and each treats one patient at a time. Magic is powerful but personal. |
 | **Replace logistics** | No | Magic can teleport a crate. It cannot move a warehouse. It cannot build roads. It cannot coordinate a supply chain. |
 | **Feed an army** | No | Feeding an army is "one of the most difficult problems faced by any medieval government." Magic doesn't solve it. |
 | **Build infrastructure** | No | Magic doesn't build roads, wells, latrines, or granaries. It doesn't replace labor. |
@@ -139,13 +139,13 @@ Before Colin, the kingdoms competed on **mage throughput**.
 - Powerful mages win battles, kill monsters, project force
 - Everything else (roads, farms, wells, sanitation) is background noise
 
-The German-sized Empire wins this game because it has the most crystal mines. It has the most mages. It is the hegemon.
+The German-sized kingdom wins this game because it has the most crystal mines. It has the most mages. It is the hegemon.
 
-The rivals are racing to catch up. Their strategy: get more crystals, train more mages, match the Empire's magical firepower.
+The rivals are racing to catch up. Their strategy: get more crystals, train more mages, match the kingdom's magical firepower.
 
 ### The New Model
 
-Colin doesn't change the mana equation. He doesn't give the Empire more crystals or more mages.
+Colin doesn't change the mana equation. He doesn't give the kingdom more crystals or more mages.
 
 He changes **everything underneath the mages**.
 
@@ -158,7 +158,7 @@ He changes **everything underneath the mages**.
 
 None of this is "magic." It's **infrastructure**. But it makes the same mages more effective.
 
-**The Empire's mages are the same. But the Empire itself is stronger, because the ground beneath the mages is stronger.**
+**The kingdom's mages are the same. But the kingdom itself is stronger, because the ground beneath the mages is stronger.**
 
 ### The Comparison
 
@@ -174,7 +174,7 @@ None of this is "magic." It's **infrastructure**. But it makes the same mages mo
 
 ### The Rivals' Blind Spot
 
-The rivals are still playing the old game. They're racing to match the Empire's mage count. They don't realize the Empire has started winning on a different axis entirely.
+The rivals are still playing the old game. They're racing to match the kingdom's mage count. They don't realize the kingdom has started winning on a different axis entirely.
 
 - Clean water doesn't look like a weapon.
 - Soap doesn't look like a weapon.
@@ -183,7 +183,7 @@ The rivals are still playing the old game. They're racing to match the Empire's 
 
 But they are. They're force multipliers for everything else.
 
-**The rivals are applying old-model pressure (military, economic, demographic) to a kingdom that's quietly shifting to a new model.** The Empire is winning the long game — but it's vulnerable in the short term, because the refugee crisis is hitting before the infrastructure has fully scaled.
+**The rivals are applying old-model pressure (military, economic, demographic) to a kingdom that's quietly shifting to a new model.** The kingdom is winning the long game — but it's vulnerable in the short term, because the refugee crisis is hitting before the infrastructure has fully scaled.
 
 That's the tension. That's why Colin's supply line matters so much. That's why the cholera crisis is a test.
 
@@ -210,7 +210,7 @@ These change how much the kingdom can do, not just what it has.
 
 ### Tier 2 — Medicine
 
-The cholera fix. The stuff that stops the dying.
+The cholera fix. The stuff that stops the dying. This tier is the *standing summer medicine chest* at routine scale — the Callback 2 crisis basket (roughly $20,000 of ORS, IV saline, berberine, and water purification bought in a panic, in bulk) is NOT part of this budget; it is the unbudgeted emergency that creates the shortfall and forces the gold overdrive.
 
 | Item | Cost | Who it's for | Why |
 |---|---|---|---|
@@ -219,7 +219,7 @@ The cholera fix. The stuff that stops the dying.
 | Berberine | ~$100/kg | Healer | Legal, over-the-counter herbal alternative to antibiotics. |
 | Bandages, sutures, antiseptic | Bulk | Healer | Potions mend tissue, but they don't clean wounds. |
 
-**Tier 2 total: ~$12,000**
+**Tier 2 total: ~$6,000**
 
 ### Tier 3 — Water & Sanitation
 
@@ -262,7 +262,9 @@ Small, human, warm.
 
 **Tier 5 total: ~$1,000**
 
-### Total Summer Spend: ~$30,000
+### Total Summer Spend: ~$24,000 (routine kingdom supplies)
+
+This matches the Summer note's routine kingdom budget (~$21k routine + ~$4k setup ≈ $25k; the tiers sum to $24k). It does NOT include the Callback 2 crisis basket (~$20k, unbudgeted) — that emergency is what drains the buffer and forces the seven-shop overdrive.
 
 ---
 
@@ -276,7 +278,7 @@ The dead ends matter too. They define what Colin cannot do.
 | **Explosives** | Same. |
 | **Generators/batteries** | Require a supply chain he can't replicate. |
 | **Bicycles** | Rubber problem. Natural rubber is New World. Synthetic is petrochemical. Dead. |
-| **Antibiotics (bulk)** | Illegal without prescription. Berberine is the legal alternative. |
+| **Antibiotics (bulk)** | Illegal without prescription. Berberine is the legal alternative. (The only legal shape the item ever takes on-page is Colin's one leftover personal prescription blister pack, gifted at Callback 1.) |
 | **Anything with non-rechargeable batteries** | Dead on arrival. |
 | **Anything requiring an industrial base** | Dead on arrival. |
 | **Anything with exotic materials** | The bicycle lesson. If it needs rubber, plastic, or silicon, it can't be replicated kingdom-side. |
@@ -339,7 +341,7 @@ This catalogue does the quiet worldbuilding that makes the supply line land:
 - the locked magic rules explain why magic can't solve the kingdom's problems
 - the function-by-function breakdown shows what Colin actually provides
 - the class-by-class breakdown shows who asks for what
-- the benefit framework (mages × infrastructure) explains why the Empire is winning
+- the benefit framework (mages × infrastructure) explains why the kingdom is winning
 - the shopping list is tiered by impact-per-dollar, not coolness
 - the dead ends define the limits of what Colin can do
 - the force multiplier logic explains why cheap beats powerful
@@ -379,7 +381,7 @@ The rivals are playing the old game well. They're not dumb. They just don't see 
 
 ## Short Version
 
-Magic is powerful but small. It cannot create food, preserve food in bulk, create salt, kill bacteria, or scale to thousands. The kingdom's problems are mundane problems — clean water, sanitation, food preservation, disease, communication, knowledge — and they're solvable with cheap, boring, modern stuff. Colin's supply line is the infrastructure layer beneath the kingdom's magic. The Empire's power shifts from mana alone to mages × infrastructure. The rivals are racing to match the mage count; they don't realize the Empire has started winning on a different axis. The shopping list is tiered by impact-per-dollar: force multipliers, medicine, water, infrastructure, comfort. The dead ends matter too — guns, generators, bicycles, bulk antibiotics — because they define what Colin cannot do. The kingdom's mages win battles. Colin's supplies keep the kingdom alive between battles.
+Magic is powerful but small. It cannot create food, preserve food in bulk, create salt, kill bacteria, or scale to thousands. The kingdom's problems are mundane problems — clean water, sanitation, food preservation, disease, communication, knowledge — and they're solvable with cheap, boring, modern stuff. Colin's supply line is the infrastructure layer beneath the kingdom's magic. The kingdom's power shifts from mana alone to mages × infrastructure. The rivals are racing to match the mage count; they don't realize the kingdom has started winning on a different axis. The shopping list is tiered by impact-per-dollar: force multipliers, medicine, water, infrastructure, comfort. The dead ends matter too — guns, generators, bicycles, bulk antibiotics — because they define what Colin cannot do. The kingdom's mages win battles. Colin's supplies keep the kingdom alive between battles.
 
 ---
 

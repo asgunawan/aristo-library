@@ -116,7 +116,9 @@ When Colin physically goes to the kingdom. Not for delivery — the mage handles
 
 ## The Gold Selling Stages
 
-### Stage 1: The Fumble (Week 1)
+### Stage 0: The Fumble (pre-summer — December finals)
+
+Already happened before the summer schedule starts: the town pawn shop, the refused too-pure gold bar, the $500 ring, the ID quietly logged. The summer gold-selling stages below begin AFTER the Trial-and-Error kingdom visit teaches him the persona strategy.
 
 | Detail | Value |
 |---|---|
@@ -155,7 +157,7 @@ When Colin physically goes to the kingdom. Not for delivery — the mage handles
 |---|---|
 | Where | Metro heavy. 2–3 shops per trip. |
 | What | Multiple rings per visit. |
-| Total | $2,500–3,500 per visit |
+| Total | $2,500–3,500 per trip (across the 2–3 shops) |
 | Dealer's read | "This kid is selling a LOT of gold. Every week. Same story. Too consistent to be inherited. Either a supplier or a fence." |
 | Procedure | Some dealers stop buying. Some lowball. Form 8300 close. Cluster undeniable. |
 | Colin's margin | Very thin. |
@@ -164,7 +166,7 @@ When Colin physically goes to the kingdom. Not for delivery — the mage handles
 
 | Detail | Value |
 |---|---|
-| Where | 6–8 shops in 3–4 days |
+| Where | Seven shops in four days |
 | What | Everything he has |
 | Total | $20,000 |
 | Dealer's read | "Same kid, every shop, every day. This is a pipeline. I'm logging everything." |
@@ -341,7 +343,7 @@ When Colin physically goes to the kingdom. Not for delivery — the mage handles
 ### Phase 5: Before Midterms (Weeks 17–20)
 
 **Kingdom:** Crisis. Cholera. $20k needed.
-**Gold:** Overdrive. 7–10 shops in 4 days.
+**Gold:** Overdrive. Seven shops in four days.
 **Storage:** Chaos. Boxes everywhere.
 **Internship:** Dead.
 **Sister:** Alarmed.

@@ -17,7 +17,7 @@ The strongest version is:
 - the mage reaches through and pulls him; the transit is a collaboration, and Colin cannot go back alone
 - kingdom-side, the thick warm air almost undoes him before the work (anti-banditry advice, light, systems-logic)
 - the exchange lands the arc's thesis as banter: envy + worry + "you know where the door is"
-- he brings Earth souvenirs (Dunkin' box, pen, lighter, paper book, wristwatches, solar calculator, antibiotics)
+- he brings Earth souvenirs (Dunkin' box, pen, lighter, paper book, wristwatches, solar calculator, one personal blister pack of antibiotics from his own medicine cabinet)
 - the paladin presses a "souvenir" box on him at goodbye; on Earth it turns out full of wealth
 - he slams it shut, reopens it, holds the gold carefully, and the temptation becomes physical
 - the scene ends on the closed box under the bed, not on false confidence
@@ -104,7 +104,7 @@ Light, high-value-per-gram, no bulk. He brings:
 - a **handheld mass-produced paper book** (rope bookmark, rubber-band closure) — the object-as-craft marvel
 - **five cheap adjustable wristwatches** (Temu-tier, clasp bands) — one each for the party; hand-wave the timezone as "kingdom day roughly matches Earth's 24/7, close enough he does not over-explain"
 - a **solar calculator** — gag gift: it does sums without an abacus, forever
-- **antibiotics** — the genuinely world-changing item; it does NOT undercut potions (potions mend wounds, antibiotics cure infection/disease), and it is a small package that fights camp-fever
+- **one blister pack of prescription antibiotics** — leftover from his own medicine cabinet, a personal-scale demonstration of the genuinely world-changing item; it does NOT undercut potions (potions mend wounds, antibiotics cure infection/disease). Bulk antibiotics are illegal without prescription (see the supply catalogue) — this one pack is the only legal shape the gift can take, and that limit is itself the lesson
 
 ## 9. The souvenir box (the goodbye)
 

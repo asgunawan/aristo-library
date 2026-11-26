@@ -36,21 +36,24 @@ The post-war deterioration is NOT slow for the early steps, and SLOW only at the
 
 Background fact (locked): the rival alliance was already partially pre-warmed DURING the war — a pact half-formed before Colin even returned. So the post-war proof just had to arrive; it did not have to start from zero. This is what makes Callback 3's timing feel earned rather than rushed.
 
-### The two clocks synced (Arc 1 spans ~2 years / 18-24 months)
+### The two clocks synced (Arc 1 spans ~14 months)
+
+The scene-note layer is the calendar of record; this table matches it. Counted honestly from return to Bern, the arc is one academic year plus a summer — long enough for the burnout to earn its weight and for the kingdom's "a year or more" of coalition-watching to complete.
 
 | Month (Earth) | Colin | Kingdom |
 |---|---|---|
-| 0-1 | return, reinstatement, media dies | post-war scatter begins |
-| 2-3 | baseline, forest experiments, mirror ritual begins | banditry hardens |
-| 3-4 | CALLBACK 1 (banditry help) | flare-up handled |
-| 4-8 | "manageable" phase: internship, the fumble (first accidental pawn sale -> macbook, ~month 5-6), trial-and-error kingdom visit + gold system built (~month 8) | false calm |
-| 8-11 | summer: supply line + storage depot + kingdom buff; mage's secret visit; rival-backed succession crisis begins the refugee wave | rivals consolidating |
-| ~11-12 | CALLBACK 2 (cholera): gold system stressed to overdrive; internship abandoned at the fall-semester start | second-tier crisis |
-| 10-16 | burnout + financial trace + pattern visible | rivals watching / negotiating |
-| 16-20 | CALLBACK 3 (alliance pressure) | alliance actualizes |
-| 20-24 | gambit -> Switzerland | — |
+| 0-1 (late Aug/Sep) | return, reinstatement, media dies | post-war scatter begins |
+| 1-3 (fall semester) | baseline, forest experiments, mirror ritual begins; internship starts | banditry hardens |
+| ~3 (late fall, just before finals) | CALLBACK 1 (banditry help) | flare-up handled |
+| ~4 (December finals) | THE FUMBLE: first accidental pawn sale -> macbook | false calm |
+| 5-9 (spring semester) | "manageable" phase: internship, savings, normal life; no gold sales yet — the kingdom motive hasn't landed | rivals consolidating quietly; decay proof accumulates |
+| ~10-13 (the 20-week summer schedule) | trial-and-error kingdom visit -> gold system + persona built; supply line + storage depot + gold stages 2-4; the mage's secret depot visit; rival-backed succession crisis begins the refugee wave | rivals watching / negotiating |
+| ~13 (September) | fall semester starts; the double life runs alongside a full course load | — |
+| ~14 (October, fall midterms) | CALLBACK 2 (cholera): $20k overdrive across seven shops; the internship dies mid-crisis | second-tier crisis; the proof lands |
+| ~14 (the following 2-3 weeks) | burnout, silent chill, de-banking, the polite knock, watched | alliance actualizes |
+| ~14 (days later) | CALLBACK 3 (walls close in) -> escape -> Bern gambit | — |
 
-Thematic resonance: Colin holds the double life for roughly as long on Earth as he was away in the kingdom (~2 years each). The burnout earns its weight; the rival alliance builds at the same slow rate he erodes.
+Thematic resonance: the double life lasts long enough that the burnout earns its weight, and the rival alliance finishes forming at exactly the rate the decay chain depicts. The kingdom-side "a year or more" is satisfied the honest way — banditry visible by month ~3, buffer-state collapse and the refugee wave by month ~10-13, cholera as the final proof at month ~14 — with the pre-warmed wartime pact covering the coalition's remaining caution. Both walls, federal and geopolitical, land in the same October.
 
 ## Kingdom size and state (brief)
 
