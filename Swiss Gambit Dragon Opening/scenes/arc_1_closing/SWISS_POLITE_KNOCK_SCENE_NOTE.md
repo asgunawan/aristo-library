@@ -46,7 +46,7 @@ It sounds true. That's the worst part — it is true.
 
 *"It's... alright. Harder than I expected, honestly."*
 
-*"Funny,"* the talker says, pleasant, no edge at all. *"We did the rounds on campus last week. Your professor — the one who's had you twice — says you're the most disciplined kid he's taught in ten years. Says this term you just... stopped coming."* A pause. *"That's a change, for a kid like that. We asked around about the internship too. Help desk, right? Stopped showing there as well."*
+*"Funny,"* the talker says, pleasant, no edge at all. *"We did the rounds on campus last week. Your professor — the one who's had you twice — says you're the most disciplined kid he's taught in ten years. Says this term you just... stopped coming."* A pause. *"That's a change, for a kid like that. We asked around about the internship too. Help desk, right? Strong summer, apparently — and then he turned down the return offer. The fall extension. Just said no and walked."*
 
 *"I got burnt out,"* Colin says. *"Juggling more than I thought I could."*
 
@@ -62,7 +62,7 @@ It sounds true. That's the worst part — it is true.
 
 The folder-holder reads. Flat, unhurried, the cadence of a man who has done this exactly like this four hundred times:
 
-*"Colin Whitmore, age twenty. Missing persons case, two years' duration, [file number]. Recovered, case closed. No ID on return, identity re-established by [—]. No employment on return except IT internship, terminated by non-attendance. Enrolled, current term, attendance irregular. Five bank accounts opened since return. Aggregate cash deposits approximately thirty-eight thousand dollars, in increments under ten thousand. Precious metal sales across seven licensed buyers in three jurisdictions — "*
+*"Colin Whitmore, age twenty. Missing persons case, two years' duration, [file number]. Recovered, case closed. No ID on return, identity re-established by [—]. No employment on return except IT internship, completed summer term, declined return offer. Enrolled, current term, attendance irregular. Five bank accounts opened since return. Aggregate cash deposits approximately thirty-eight thousand dollars, in increments under ten thousand. Precious metal sales across seven licensed buyers in three jurisdictions — "*
 
 *" — oh, hold on,"* the talker cuts in, genuinely delighted, like a man remembering the good part. *"First one. The little shop out in [town]. You came in with a bar, right? Didn't sell it. Guy still talks about it — says it's the purest gold he's ever held in thirty years of buying, not even his refiner sends him stuff that clean. Funniest thing."* The warmth doesn't move. *"You still have it, I assume? Since you never sold it?"*
 
@@ -74,7 +74,7 @@ The folder-holder coughs. One syllable of punctuation, perfectly placed.
 
 *" — sorry,"* the talker says, all kindness. *"Go ahead."*
 
-The read-back resumes: the first ring, $500, the anchor shop. The summer rotation — *second sale, third shop; third sale, second shop again; same story, estate jewelry, consistent profile across all seven.* The account openings timed to the sales. The storage unit, rented [date], gate log attached, entries at consistent late-night intervals. The purchases — tools, radios, tablets, water purification. Then October: *"bulk medical order, approximately twenty thousand dollars — ORS, IV saline, berberine, water treatment — delivered to this address, signed for by the subject. Six days later, a second accelerated sales burst: seven shops in four days, cadence broken, volume spike."*
+The read-back resumes: the first ring, $500, the anchor shop. The summer rotation — *second sale, third shop; third sale, second shop again; same story, estate jewelry, consistent profile across all seven.* The account openings timed to the sales. The storage unit, rented [date], gate log attached, entries at consistent late-night intervals. The purchases — tools, radios, tablets, water purification. Then October: *"bulk medical order, approximately twenty thousand dollars — ORS, IV saline, berberine, water treatment — delivered to the storage unit, signed for by the subject. Six days later, a second accelerated sales burst: seven shops in four days, cadence broken, volume spike."*
 
 The folder closes. It never made a single accusation. It didn't have to.
 
@@ -82,7 +82,7 @@ The folder closes. It never made a single accusation. It didn't have to.
 
 The talker settles in — the recitation is over; this is why they came.
 
-*"Colin, I'm going to be straight with you. I don't think this is normal college-kid stuff. My kid's version of trouble is passing out at a party. You bought twenty thousand dollars of medical supplies and had it delivered to your door — and then nothing. No shipping labels, no freight pickup, no van rental, no second address, no charity, no clinic, no church group, no export declaration. Nothing going out. That stuff didn't evaporate, Colin. Things go places. Yours stopped existing, and I've been doing this long enough to know things don't stop existing — they go somewhere, and someone sends the bill somewhere."*
+*"Colin, I'm going to be straight with you. I don't think this is normal college-kid stuff. My kid's version of trouble is passing out at a party. You bought twenty thousand dollars of medical supplies and had it delivered to your storage unit — and then nothing. No shipping labels, no freight pickup, no van rental, no second address, no charity, no clinic, no church group, no export declaration. Nothing going out. That stuff didn't evaporate, Colin. Things go places. Yours stopped existing, and I've been doing this long enough to know things don't stop existing — they go somewhere, and someone sends the bill somewhere."*
 
 A beat.
 
@@ -97,6 +97,8 @@ Silence. The refrigerator hums. Colin closes his eyes — a long moment, a man r
 *"I can't answer that,"* he says. Open eyes, level voice. *"Any further questions go through my lawyer."*
 
 The talker blinks once — genuine surprise, quickly filed. *"Okay."* Almost gentle. It's the expected answer. It was always one of two expected answers, and they'd written the plan for both. He stands, and the interview is over because the invocation ended it — that's how the law works, and it works for Colin too, which nobody in the room says out loud.
+
+(The invocation is a pure procedural off-switch: he has no lawyer on retainer and never calls one afterward. It ends the interview and buys silence, nothing more — the feds notice three or four days later that no attorney ever enters an appearance.)
 
 ### Beat 7 — The exit (the compliment with a folder behind it)
 

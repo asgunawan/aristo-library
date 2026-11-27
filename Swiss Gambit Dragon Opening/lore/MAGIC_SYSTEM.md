@@ -83,6 +83,18 @@ This is why Colin is the GLUE, not the GENIUS: he does not write stronger spells
 
 The anchor for all of this is already locked: translation is "a script/spell running through Colin, solving words not meaning."
 
+### Earth-to-Earth short-range teleportation (locked)
+
+Colin can perform short-range Earth-to-Earth teleportation between two prepared anchors — e.g. his apartment rug anchor <-> his Ohio storage-unit floor anchor. This is not the Switzerland escape and does not loosen it; it is the reason local hops work and the long jump does not.
+
+**Clearer, but harder (strictly net-negative):** because Earth has zero ambient mana, there is zero background noise, so his own mana line reads unusually clear — the search-lock is cleaner than it would ever be in the kingdom. But with no ambient mana to reuse or piggyback on, he must fund 100% of the transit line from his own core and stored crystals. Nothing is subsidized.
+
+- the clarity is a gain in precision, never in cost
+- the whole line comes out of his reserves: he arrives heavily drained
+- the drain scales with distance and path complexity, which strictly limits practical range
+
+That is why a hop across town between two anchors he laid himself is possible, while solo-teleporting to Switzerland is impossible — too far, path too complex, cost unpayable without the kingdom relay.
+
 ## Retained source material
 
 ### SWISS_MANA_AND_GAMBIT_RULES_NOTE.md

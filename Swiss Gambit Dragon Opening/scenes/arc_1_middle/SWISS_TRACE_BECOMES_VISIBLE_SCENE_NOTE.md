@@ -57,7 +57,7 @@ They show credentials, stay completely polite, and ask if he has a few minutes f
 
 Key details that make this terrifying:
 - they do NOT mention magic, portals, or anything supernatural
-- they read his life back to him through paper: *"You were missing for two years, Mr. Whitmore. You came back with no ID, took an IT internship you stopped attending, opened five accounts, deposited ~$38,000 in cash in sub-$10,000 increments, sold unhallmarked gold across seven shops — gold that started the summer too pure and then changed karat, which is a thing suppliers do — rented a storage unit, and received $20,000 in bulk medical supplies."*
+- they read his life back to him through paper: *"You were missing for two years, Mr. Whitmore. You came back with no ID, completed a summer IT internship, declined the return offer, opened five accounts, deposited ~$38,000 in cash in sub-$10,000 increments, sold unhallmarked gold across seven shops — gold that started the summer too pure and then changed karat, which is a thing suppliers do — rented a storage unit, and received $20,000 in bulk medical supplies."*
 - their working theory is completely rational: **unlicensed broker, smuggling cutout, or a kid recruited/coerced by whoever took him during those two years**
 
 Colin's internal realization:
@@ -79,7 +79,7 @@ This is Beat 9 (**America stops feeling like home**). Not because America is car
 
 ## 5. The sister wall (keeping her clean)
 
-His sister catches him in the hall or calls — she already knew he dropped the internship, saw the stress, maybe even saw the agents leaving or noticed the pallets/boxes from the rush cholera order.
+His sister catches him in the hall or calls — she already knew he turned down the internship return offer, saw the stress, maybe even noticed the smaller routine/overflow boxes from the October rush cholera order (she never saw the agents — they came and went before she arrived, per Beat 10 of the polite-knock note).
 
 She asks him straight: *"Colin, what are you in? Are you in trouble?"*
 
@@ -95,8 +95,9 @@ This is the emotional gut-punch of Phase 3:
 In `SWISS_CALLBACK_2_SCENE_NOTE.md`, bulk cholera supplies arrive at Colin's apartment, while `SWISS_SUMMER_PHASES_AND_LOGISTICS_NOTE.md` routes routine deliveries to his 10×10 storage unit.
 
 Clean bridge between both:
-- routine summer supplies went to the **storage unit**
-- during the Callback 2 cholera panic, a couple of rush overnight medical pallets overflowed to his **apartment** (and/or the sister saw receipts/boxes), which is how both the sister and the paper trail connect directly to his front door
+- the **$20k bulk medical order** — the predicate that got his name run — was delivered to the **storage unit** and signed for by the subject. That is what makes the unit the feds' #1 warrant target: the medicine is on paper as entering a locked box and never leaving
+- routine summer supplies also went to the **storage unit**
+- Maren only helped carry **smaller routine/overflow boxes** (the thirty boxes of October), which is how she and the paper trail connect to the apartment's front door without the big pallets ever being there
 
 ---
 
@@ -113,13 +114,48 @@ Keep her out of the loop for Arc 1. Her ignorance is her legal armor.
 
 ---
 
-## Post-Knock Offscreen — The Lab Confirmation
+## Post-Knock Fed Timeline & Offscreen Escalation (Days 0–8)
 
-After the voluntary interview, the task force's confirmation work happens entirely offscreen and entirely on paper:
+Everything past the closed door happens offscreen and entirely on paper. The refiner/LA-ICP-MS confirmation below is the terminal beat of the sequence, not a standalone note.
 
-- the regional refiner that bought the shops' scrap gold after their hold periods kept retained assay samples of each incoming lot — standard settlement practice
-- a subpoena returns samples of Colin's batches; trace-element and isotope analysis (LA-ICP-MS) at a federal forensic lab confirms the metal's composition matches no known deposit — the foreign signature, confirmed in a lab, not at a counter
-- that confirmation is what converts the criminal file into something else (see the Arc 2 brainstorm draft, Phase 2, beat 2: the case is not closed, it is reclassified)
+### Day 0 — Tuesday, 3:47 p.m. (the knock)
+
+- working theory after the interview = **coerced cult mule.** Kid gets taken, comes back wrong, runs logistics for his old friends. It is the only story that fits the folder and requires no new physics.
+- Colin does not confess; he audits them and invokes counsel as a procedural off-switch (no lawyer on retainer, never calls one — the feds will notice in a few days that no attorney enters an appearance)
+- immediate parallel response: rotating sedans on the apartment + eyes on the storage unit (72-hour panic window — does the subject run for the unit, call someone, or move anything?), plus grand jury subpoenas out the same week: 5 banks, phone toll records, storage gate logs/CCTV, refiner retained assay samples
+
+### Days 1–2
+
+- phone stays dead-boring: no handler, no burner pattern, no unusual contacts
+- no defense attorney calls in
+- Colin never visits the storage unit — not once, not to "check"
+- the street team logs an uncanny counter-surveillance awareness: he spots static posts, avoids fixed cameras, breaks a tail cleanly without ever hurrying. Nothing they can write as probable cause, everything they can write as *trained*
+- *Offscreen Night 1–2:* Colin teleports apartment <-> storage unit on his prepared anchors, clears out his kingdom gear, scuffs and covers the concrete floor etching, and hops back. Zero gate-log entries. Zero CCTV movement. The cameras keep their perfect record of a man who did not come and go
+
+### Days 3–4 (Theory #1 dies)
+
+- bank records confirm clean structuring — ~$38k in sub-$10k increments, 31 U.S.C. § 5324 — but no second party, no deposits from anyone else
+- phone toll records show **zero handler**
+- cult prison/associate check shows **zero connection** — nobody inside, nobody out, nobody visiting
+- storage gate logs & CCTV confirm the $20k medical order entered and **no van ever left**
+- conclusion: there is no handler, and the medicine must still be behind the padlock
+- AUSA pulls a **search warrant for the storage unit** plus a **digital/account search warrant**
+
+### Days 5–6 (storage unit raid — Theory #2: "new cult / compound")
+
+- executed while Colin is still in Ohio (around Callback 3). He receives no notice — he already cleared his gear, and simply reads the tightening heat on his street
+- the unit is **completely empty** except for a partially ground-down, covered geometric etching on the solid concrete slab. No tunnel. The manager is clueless
+- the digital warrant returns his "harmless" kingdom-building searches on his own phone/laptop: well-digging, lime mortar, field sanitation, cholera ORS, basic agriculture, smelting. His gold/escape OPSEC stays clean (library terminals, VPN)
+- the feds pivot to a 90% rational theory: *"trauma pushed him to start his own off-grid compound/cult."* The missing pallets get patched as small trunk loads or a camera blind spot
+- 10% jagged edge they cannot file away: the weight math, the blueprint-like etching, the operative-level surveillance awareness
+- empty unit + flight risk + structuring hook = **apartment search warrant + arrest warrant**, 24–72 hour window
+
+### Days 7–8 (the vanishing & the lab kill shot)
+
+- surveillance logs him entering his apartment one last time; he never exits
+- the morning warrant execution finds an empty apartment, passport gone, and the rug pulled back to reveal a matching etched floor circle
+- days later the federal lab's LA-ICP-MS assay on the refiner's retained gold sample — standard settlement samples, returned by subpoena — confirms a non-terrestrial/unknown geological signature
+- that kills the "new cult" theory and reclassifies the file upstairs just as Bern calls Washington (see the Arc 2 brainstorm draft, Phase 2, beat 2: the case is not closed, it is reclassified)
 - nobody at the distributor, the shops, or the refiner acted out of malice — every step was ordinary compliance hygiene doing its job
 
 ---
