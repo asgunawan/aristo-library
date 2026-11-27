@@ -25,6 +25,7 @@ This is the calendar the opening and callbacks run on, now that the return and e
 
 - return at age ~20, immediately after the war; he vanished mid-semester during year 1 (or just before year 2), so returning means restarting/finishing year-1 credits and slipping into year 2
 - the missing-persons case reopens and closes fast ("found, disoriented"); media coverage has a short half-life and dies down by ~month 1
+- locked canon (2026-11-27): during the two missing years, Earth blamed the disappearance on a caught cult — perpetrator convicted of the other crimes, claiming every member (Colin included) was voluntary, uncorroborated by any other member; his "found, disoriented" return slots into that pre-existing file, which is why the case closes fast, the media half-life is short, and the feds arrive at the knock pre-loaded with the coerced-cult-mule theory (source: `SWISS_POLITE_KNOCK_SCENE_NOTE.md` Beat 3)
 
 ### Kingdom-side clock (the escalation)
 
