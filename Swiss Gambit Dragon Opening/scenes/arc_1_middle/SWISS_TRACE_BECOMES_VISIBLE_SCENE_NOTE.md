@@ -126,4 +126,6 @@ After the voluntary interview, the task force's confirmation work happens entire
 
 ## Continues In
 
+### `scenes/arc_1_closing/SWISS_POLITE_KNOCK_SCENE_NOTE.md` (the voluntary interview itself, beat by beat — the workshopped full scene)
+
 ### `SWISS_CALLBACK_3_AND_GAMBIT_PREP_SCENE_NOTE.md` (Callback 3 convergence -> Church hesitation -> choosing Switzerland -> setting up the Bern storage anchor -> handoff to `scenes/arc_1_closing/`)
