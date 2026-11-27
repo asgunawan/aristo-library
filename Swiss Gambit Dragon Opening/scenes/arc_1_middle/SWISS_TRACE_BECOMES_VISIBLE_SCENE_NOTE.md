@@ -114,7 +114,7 @@ Keep her out of the loop for Arc 1. Her ignorance is her legal armor.
 
 ---
 
-## Post-Knock Fed Timeline & Offscreen Escalation (Days 0–8)
+## Post-Knock Fed Timeline & Offscreen Escalation (Days 0–10)
 
 Everything past the closed door happens offscreen and entirely on paper. The refiner/LA-ICP-MS confirmation below is the terminal beat of the sequence, not a standalone note.
 
@@ -148,12 +148,21 @@ Everything past the closed door happens offscreen and entirely on paper. The ref
 - the digital warrant returns his "harmless" kingdom-building searches on his own phone/laptop: well-digging, lime mortar, field sanitation, cholera ORS, basic agriculture, smelting. His gold/escape OPSEC stays clean (library terminals, VPN)
 - the feds pivot to a 90% rational theory: *"trauma pushed him to start his own off-grid compound/cult."* The missing pallets get patched as small trunk loads or a camera blind spot
 - 10% jagged edge they cannot file away: the weight math, the blueprint-like etching, the operative-level surveillance awareness
-- empty unit + flight risk + structuring hook = **apartment search warrant + arrest warrant**, 24–72 hour window
+- alongside the raid and the flight-risk pivot, the feds obtain a **live cell-site location warrant** — a **CSLI / ping order**, not a Title III wiretap. They can ask the carrier where his phone is; they cannot listen to it. (The Callback 3 overnight silence looked like a powered-off or dead phone, and nobody on the task force knows there are no towers in a fantasy kingdom)
+- empty unit + flight risk + structuring hook = **apartment search warrant + arrest warrant**, but that is not a 24–72 hour instrument: AUSA review, magistrate signature, and staging take **3–4 days**
 
-### Days 7–8 (the vanishing & the lab kill shot)
+### Days 6–8 (tower-jump anomaly & warrant rush)
 
-- surveillance logs him entering his apartment one last time; he never exits
-- the morning warrant execution finds an empty apartment, passport gone, and the rug pulled back to reveal a matching etched floor circle
+- Colin's Day 6–7 anchor hop with his personal phone still in his pocket triggers a cross-town tower ping while the apartment sedan swears he never exited the building
+- the feds scramble a unit to that sector; Colin spots it, breaks clean, and is gone before anyone gets a camera on him
+- with no other explanation available, the anomaly gets logged as *"tower glitch / SIM spoof / accomplice carrying the phone"* — none of it provable, all of it reading as flight risk
+- the contradiction accelerates the apartment warrant rather than replacing it
+- if U.S. PayPal or card records surface the Bern storage/art booking late, the feds put an **airport departure lookout** on his passport — watching flights he never takes
+
+### Days 9–10 (the vanishing & the lab kill shot)
+
+- Day 9, night: surveillance logs him entering his apartment one last time. The tracked personal phone stays behind on the desk; the passport does not. He never exits
+- Day 10, morning: warrant execution finds an empty apartment, the desk phone still on the charger, and the rug pulled back to reveal a matching etched floor circle
 - days later the federal lab's LA-ICP-MS assay on the refiner's retained gold sample — standard settlement samples, returned by subpoena — confirms a non-terrestrial/unknown geological signature
 - that kills the "new cult" theory and reclassifies the file upstairs just as Bern calls Washington (see the Arc 2 brainstorm draft, Phase 2, beat 2: the case is not closed, it is reclassified)
 - nobody at the distributor, the shops, or the refiner acted out of malice — every step was ordinary compliance hygiene doing its job

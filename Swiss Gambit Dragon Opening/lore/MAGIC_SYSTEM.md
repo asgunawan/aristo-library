@@ -87,6 +87,15 @@ The anchor for all of this is already locked: translation is "a script/spell run
 
 Colin can perform short-range Earth-to-Earth teleportation between two prepared anchors — e.g. his apartment rug anchor <-> his Ohio storage-unit floor anchor. This is not the Switzerland escape and does not loosen it; it is the reason local hops work and the long jump does not.
 
+**Colin's prepared Ohio anchors (locked, four):**
+
+- apartment — floorboards under the rug (the concealed emergency exit)
+- Ohio storage unit — the concrete slab, scuffed and burned during the Night 1–2 clear-out
+- forest / woods — near the original landing and experiment site
+- college — an overlooked alcove / stairwell corner
+
+The network stays deliberately small: etching a durable Earth anchor is effortful, and every extra circle is one more fixed object a search warrant can find.
+
 **Clearer, but harder (strictly net-negative):** because Earth has zero ambient mana, there is zero background noise, so his own mana line reads unusually clear — the search-lock is cleaner than it would ever be in the kingdom. But with no ambient mana to reuse or piggyback on, he must fund 100% of the transit line from his own core and stored crystals. Nothing is subsidized.
 
 - the clarity is a gain in precision, never in cost
