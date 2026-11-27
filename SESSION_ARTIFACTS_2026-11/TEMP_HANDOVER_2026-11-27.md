@@ -1,7 +1,7 @@
 # TEMP HANDOVER — Between-Days & Day 9 Workshop Session (2026-11-27, ~16:45 +08:00)
 
 **For:** the next session (same chat or fresh — self-contained; full ledger lives in `PENDING_CHANGES_AND_PLAN.md`).
-**Repo state:** `main`, working tree clean. Local commits from this session (all unpushed; author pushes personally — do not push from the agent): `67f6f35`, `c2b3844`, `98922db` (plus earlier unpushed commits `7406f54`, `e5095b0`, `a44b584`, `d5537b5`).
+**Repo state (end of day, 2026-11-27):** `main`, working tree clean, **pushed to origin** — the author explicitly authorized this one-time push before leaving. Commits included in the push: earlier unpushed `7406f54`, `e5095b0`, `a44b584`, `d5537b5`; between-days/Day-9 workshop session `67f6f35`, `c2b3844`, `98922db`, `941a7e3`; Day-9 refinement session `ed1b033`, `bef946f`, `6ab1ac4`, `2a02ad1`, plus the handover-update commit itself. The standing rule resumes afterward: the author pushes personally; the agent never pushes without explicit instruction.
 
 ## What this session did (all committed)
 
@@ -32,12 +32,22 @@
    - **Maren stays safe kingdom-side** (serving as the Arc 2 fresh-eyes POV learning the kingdom/magic from zero, mirroring the kingdom party discovering Earth in Bern), while Colin tops off mana crystals/potions/gold proof items and relays **alone** to Bern (leaving Arc 1's Bern closing intact).
    - Added a 3-line `[CANON RIPPLE NOTE]` at the top of `SWISS_ARC_2_BRAINSTORM_DRAFT.md` flagging Phase 2 Beat 3 ("Ohio visits Maren") and Phase 4 ("The Sister") for future Arc 2 revision.
 
+## Day 9 refinement session (2026-11-27, ~17:00–18:05 +08:00) — all committed
+
+1. `ed1b033` — Day 9 Ohio visit scene, OPSEC/craft refinements: robes photo moved to a backup burner (three-phone inventory canon: personal decoy phone + Swiss burner, stays clean for Bern + backup burner, which goes to Maren; her personal phone only photographs the circle); Maren's "they saw me walk in" leverage line; wiretap line softened to CSLI-accurate wording; framing check done through a projected mana "eye" (same detached probe as the teleport search); rug deliberately left pulled back (last time either of them will be in Ohio).
+2. `bef946f` — explanation sequence expanded with the gold-bar evidence beat (awe into anger into sadness; "you made it true"; the voice crack happens here so the later orphan speech can harden) + anime-medieval exchange in the wind-down ("Game of Thrones doesn't have actual magic. So — anime medieval... they got disturbingly close. Just with worse everything." / "Wait — dwarves are real?" / "Very.") ending in her first real anticipatory dread. Gold bar shown, not given; glove/warded phone/potions stay unopened so Bern's unpacking stays fresh.
+3. `6ab1ac4` — Bern escape note aligned with salvage canon and Option B: the duffel is carried from Ohio, not a kingdom-side bag; the kingdom relay now drops Maren safely with the party and tops off reserves/proof items.
+4. `2a02ad1` — caught-cult canon propagated to `lore/TIMELINE_AND_BACKSTORY.md` Earth-side clock (closure-line bullet with source pointer), and ledger item 7 in `SESSION_ARTIFACTS_2026-11/PENDING_CHANGES_AND_PLAN.md` marked closed.
+
+All file changes this session were applied via the DeepSeek-4.1-flash scribe with verbatim text (author preference, followed consistently from this session on).
+
 ## NEXT SESSION — open items
 
-1. **Remaining cult-propagation edit:** update `HANDOVER.md` backstory wording for the caught-cult canon (Arc 2 draft beat 3 is now superseded by Option B's canon ripple note).
-2. **Surveillance Days (Days 1–4, Colin POV):** intentionally deferred as straightforward (salvaging into apartment, running scenarios, tired/frustrated under surveillance) — expand only if/when needed during drafting.
-3. **Arc 2 revision pass (when ready):** revise `SWISS_ARC_2_BRAINSTORM_DRAFT.md` for **Option B** (Maren learning the kingdom/magic from zero ↔ kingdom party discovering Earth in Bern; FBI reacts to *both* siblings vanishing instead of visiting Maren in Ohio).
-4. **Other parked threads:** Swiss realism items 6–8; Psychic Revolution Phase B (Great Refit note keystone); Chapter 2 + Arc 2 draft author review; rival-faction name; OPSEC channel rule + Bern-research-to-Washington beat (candidate, unsigned).
+1. **Surveillance Days (Days 1–4, Colin POV):** intentionally deferred as straightforward (salvaging into apartment, running scenarios, tired/frustrated under surveillance) — expand only if/when needed during drafting.
+2. **Arc 2 revision pass (when ready):** revise `SWISS_ARC_2_BRAINSTORM_DRAFT.md` for **Option B** (Maren learning the kingdom/magic from zero ↔ kingdom party discovering Earth in Bern; FBI reacts to *both* siblings vanishing instead of visiting Maren in Ohio).
+3. **Other parked threads:** Swiss realism items 6–8; Psychic Revolution Phase B (Great Refit note keystone); Chapter 2 + Arc 2 draft author review; rival-faction name; OPSEC channel rule + Bern-research-to-Washington beat (candidate, unsigned).
+
+(The cult-propagation item is DONE as of the Day 9 refinement session — see `2a02ad1`.)
 
 ## Standing instructions (unchanged)
 
