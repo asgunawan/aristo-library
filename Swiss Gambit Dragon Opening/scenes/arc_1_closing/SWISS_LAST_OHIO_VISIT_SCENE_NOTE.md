@@ -1,6 +1,6 @@
 # Swiss Last Ohio Visit Scene Note
 
-Workshopped full scene note for Day 9 (Thursday night, ~10:15 p.m.) — the final return to the Ohio apartment, bridging `scenes/arc_1_middle/SWISS_CALLBACK_3_AND_GAMBIT_PREP_SCENE_NOTE.md` into `scenes/arc_1_closing/[START HERE] SWISS_ESCAPE_AND_BERN_SCENE_NOTE.md`. Canon-locked with the author 2026-11-27 (Option B: Maren catches Colin before the morning warrant, learns the truth, crosses into the kingdom with him via Rieke's double-knock heavy pull, and stays safe in the kingdom while Colin tops off mana crystals/proof items and jumps alone to Bern).
+Workshopped full scene note for Day 9 (Thursday night, ~10:15 p.m.) — the final return to the Ohio apartment, bridging `scenes/arc_1_middle/SWISS_CALLBACK_3_AND_GAMBIT_PREP_SCENE_NOTE.md` into `scenes/arc_1_closing/[START HERE] SWISS_ESCAPE_AND_BERN_SCENE_NOTE.md`. Canon-locked with the author 2026-11-27 (Option B: Maren catches Colin before the morning warrant, learns the truth, crosses into the kingdom with him via Rieke's double-knock heavy pull, and stays safe in the kingdom while Colin tops off mana crystals/proof items and jumps alone to Bern). Same-day refinements with the author: three-phone inventory (Colin's personal decoy phone + the Swiss burner + a backup burner, which goes to Maren); the robes photo is taken on the backup burner, not Maren's phone (her phone only photographs the circle); Maren's "they saw me walk in" leverage beat; the framing check done through a projected mana "eye" (the same detached probe the teleport search uses); and the rug deliberately left pulled back — the last time either of them will be in Ohio.
 
 ---
 
@@ -58,7 +58,7 @@ She sets the ice back into the glass. It clinks loud in the quiet room.
 
 *"Maren, listen to me—"* He steps around the table, sharper than he ever was with the FBI. *"You're eighteen. You have college, friends, an actual life here. You step through that floor, you can't just walk back into Ohio next month."*
 
-*"My name is already in their folder,"* she says, eyes locked on his. *"If you vanish tonight, I'm not 'safe' — I'm the only lever they have left."*
+*"My name is already in their folder,"* she says, eyes locked on his. *"And they watched me walk through that front door tonight with my own key — no one is ever going to watch me leave. If you vanish tomorrow, I'm not 'safe' — I'm the only lever they have left."*
 
 *"That's not why you're asking."*
 
@@ -80,7 +80,7 @@ A camera shutter clicks.
 
 Colin whips around. Maren is already holding her phone up, eyes wide: *"Whoa—"*
 
-*"What are you doing?!"* he snaps, half-whispered. *"We are literally under federal surveillance and your first instinct is to—"* He stops, rubs his face, lets out a breath. *"Okay. It's fine. It's fine. They don't have a wiretap on your phone."*
+*"What are you doing?!"* he snaps, half-whispered. *"We are literally under federal surveillance and your first instinct is to—"* He stops, rubs his face, lets out a breath. *"Okay. It's fine. It's fine. They track where phones go — they don't listen to them."*
 
 *"Sorry, it's a habit,"* she mutters, lowering it — the habit of a sister who lost her brother for two years and never stopped taking pictures once he came back. *"Okay, I'll put it down."*
 
@@ -106,19 +106,19 @@ Maren loses it — a real, breathless laugh, the first one either of them has ha
 
 *"Alright, 'Grand' 'Chancellor' 'Colin.'"*
 
-He pulls the robe and short mantle on over his hoodie and sneakers, feeling absurd. She hands him the phone, hits the twenty-second timer, and steps into the circle beside him.
+He digs a plain black phone out of the duffel — the backup burner, the second cash phone he'd bought just in case, still factory-clean — and tosses it to her. *"Not on yours. Photos go on this. Anything on your phone ends up in a cloud account somewhere, and I'd rather their warrant finds nothing but texts about finals. Keep your real phone here on the desk next to mine."*
 
-*"Might as well burn the rest of this crystal,"* he mutters.
+She turns it over like a kid in a movie. *"Whoa — this is like a spy thriller."*
 
-He lifts two fingers. The phone rises smoothly out of his palm and hovers six feet out in front of them like an invisible tripod, tilting a few degrees as he pushes a thin trickle of mana-sight into the lens to check the framing — Maren grinning like she just discovered fire, Colin in full chancellor robes over sneakers, the etched circle glowing faintly at their feet. The shutter clicks: one last ridiculous, impossible photo of the two of them on Earth.
+He pulls the robe and short mantle on over his hoodie and sneakers, feeling absurd. She powers the burner on, sets the twenty-second timer, and hands it to him, then steps into the circle beside him.
+
+He lifts two fingers. The burner rises smoothly out of his palm and hovers six feet out in front of them like an invisible tripod. He sends a small detached "eye" of mana drifting up beside it — the same kind of probe the teleport search uses — and checks the screen through it, tilting the phone a few degrees until the framing is right: Maren grinning like she just discovered fire, Colin in full chancellor robes over sneakers, the etched circle glowing faintly at their feet. The shutter clicks: one last ridiculous, impossible photo of the two of them on Earth.
 
 After that, Maren goes quiet and operational again. She sends two vague *"taking a break / family stuff, talk soon"* texts to her friends, then actually opens her laptop to email her professor and her group-project partners so she doesn't leave them hanging.
 
-Colin hands her his spare backup burner phone. *"Use this. Keep your real phone here on the desk next to mine."*
+*"Okay, give me ten minutes,"* she adds, thumb already working the burner. *"Anything essential that might actually be useful gets transferred over — and my phone's not tapped, right? You can use mine for the last-minute offline downloads before we leave it."*
 
-She turns it over like a kid in a movie. *"Whoa — this is like a spy thriller. Okay, give me ten minutes to transfer anything essential that might actually be useful over there — and wait, my phone isn't tapped, right? You can use mine for last-minute offline downloads before we leave it."*
-
-While the files copy over and the photo transfers onto the offline device (deleted off her personal phone afterward), the room finally slows down. Maren leans against the counter and lets out a long, quiet sigh.
+While the files copy over and the circle photo transfers onto the burner (deleted off her personal phone afterward), the room finally slows down. Maren leans against the counter and lets out a long, quiet sigh.
 
 *"I'm glad you didn't leave me a second time, Colin."*
 
@@ -134,7 +134,7 @@ Maren blinks. The spy-thriller grin fades into sudden, dawning horror. *"...oh r
 
 He pulls the mirror stone from his pocket and presses a crystal against the keystone glyph — *pulse, pause, pulse.* Double knock: heavy load, pour extra mana.
 
-Forty minutes later — hair dry, two silent personal phones left side-by-side on the desk, duffel slung over his shoulder and her tote over hers — Colin checks the blinds one last time, then steps onto the etched floorboards.
+Forty minutes later — hair dry, two silent personal phones left side-by-side on the desk, duffel slung over his shoulder and her tote over hers — Colin checks the blinds one last time. The rug stays where it is, bunched against the wall; there's no reason to cover the circle again. This is the last time either of them will ever be in Ohio. He steps onto the etched floorboards.
 
 *"Alright, everything ready? This is the last time you'll be in Ohio. I think. Maybe. Yeah, probably the last time."*
 
