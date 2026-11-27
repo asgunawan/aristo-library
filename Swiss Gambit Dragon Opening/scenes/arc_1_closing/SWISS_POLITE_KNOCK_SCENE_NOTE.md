@@ -130,8 +130,42 @@ The folder-holder: *"It is a good story. That's what bugs me about it."* He's qu
 
 Neither of them says the next sentence out loud, because neither of them has it yet: *interesting isn't the word. There's no theory that fits that kid. Not yet.*
 
+### Beat 10 — The sister, that evening
+
+The text comes at 6:41: *"omw. bringing food. don't argue."* No question mark — an operational announcement. Maren doesn't knock on her brother's door; she schedules herself into it. He has an hour to rebuild a person.
+
+He does what he can: lights on, dishes cleared, laundry relocated out of sight. He knows exactly what she's been tracking, because he watched her track it — the Tuesday-Thursday library sessions she stopped getting texts about, the internship he'd claimed was going fine, the thirty boxes she helped him carry in October and never once asked about. He stages *fine.* It's the same craft as a certain basement room in Bern: one performance, one audience. The audience is the problem. She's better at reading him than a folder is.
+
+She arrives with a paper bag — a Dunkin' dozen, glazed and chocolate-sprinkled, the exact mirror of his own move from a year ago, reversed direction. And she takes her half without ceremony. The sister who was *trying not to eat sugar after four* eats a glazed donut at seven in the evening like it's nothing, and that's how he knows she's scared.
+
+She reads the apartment in one pass — not suspiciously, just *professionally*, the way she reads everything. Then, mid-box, mid-chew, flat:
+
+*"Colin. What are you in? Are you in trouble?"*
+
+Not cornering him. Asking while doing something mundane, so he's allowed to pretend it's casual. She watches him not take the out.
+
+And here's the trap the afternoon built: the feds' folder already has her name in it — *your sister's file says* — so the last protection left in inventory isn't whether they know she exists. It's what she *knows.* The truth would finish the file; the lie is the only gift he has left that the folder can't confiscate.
+
+*"I'm fine,"* he says. Flat, kind, final. *"I'm sorting out a mess from while I was gone. If anyone asks — you don't know anything. Don't cover for me."*
+
+Silence. She does the math in real time — he can watch it land, because her face does the same thing his does: nothing, on the outside; the whole ledger, on the inside. Something happened today. He's not going to say what. He's asking her to be a stranger to it.
+
+Then she does the thing that's worse than crying, worse than fighting: **she cooperates.** Flat, the way you sign paperwork you've already read:
+
+*"Okay. Then I don't know anything."*
+
+She signs his armor for him, out loud, so it's at least partly her own decision — the only agency he left her, and she takes it without thanking him for it.
+
+They eat the donuts. They perform family for forty minutes — her classes, Thanksgiving logistics, a cousin's engagement — and both of them know the shape of the room they're standing in, and neither names it. That's the wall. It holds exactly as designed.
+
+She leaves. At the window he checks the street first — the new habit, running before he can veto it — and catches himself doing it *for her*: her car pulling away, his eyes sweeping the curb for a sedan that isn't there, hasn't been assigned yet, and his brain is already watching her door instead of his.
+
+*Your sister's file.* The folder already contains her. The only question left in his inventory is which door gets its knock first — and which of them has to hear what from a stranger.
+
+He stands in the kitchen until the sugar smell goes stale. The armor held. Both of them knew it was a wall. Nobody said so.
+
 ### Continues In
 
 (per the locked calendar)
-- That evening: Maren — the sister wall, the truth-shaped lie (trace scene note, section 5)
+- That evening: Maren — the sister wall, the truth-shaped lie (Beat 10 above; the trace note's section 5 remains the summary version)
 - Days later: the mirror stone flares — Callback 3, the convergence, the birth of the Swiss Gambit → `SWISS_CALLBACK_3_AND_GAMBIT_PREP_SCENE_NOTE.md`
