@@ -161,8 +161,8 @@ Everything past the closed door happens offscreen and entirely on paper. The ref
 
 ### Days 9–10 (the vanishing & the lab kill shot)
 
-- Day 9, night: surveillance logs him entering his apartment one last time. The tracked personal phone stays behind on the desk; the passport does not. He never exits
-- Day 10, morning: warrant execution finds an empty apartment, the desk phone still on the charger, and the rug pulled back to reveal a matching etched floor circle
+- Day 9, night: surveillance logs him entering his apartment one last time. **Both** siblings' personal phones stay behind side-by-side on the desk; the passport does not. Neither exits — and neither does Maren, who went in with him
+- Day 10, morning: warrant execution finds an empty apartment, two silent personal phones still on the desk, and the rug pulled back to reveal a matching etched floor circle. Both siblings have vanished, which mutates the working theory one more time: the subject either recruited his sister into his "new cult" or abducted her into it
 - days later the federal lab's LA-ICP-MS assay on the refiner's retained gold sample — standard settlement samples, returned by subpoena — confirms a non-terrestrial/unknown geological signature
 - that kills the "new cult" theory and reclassifies the file upstairs just as Bern calls Washington (see the Arc 2 brainstorm draft, Phase 2, beat 2: the case is not closed, it is reclassified)
 - nobody at the distributor, the shops, or the refiner acted out of malice — every step was ordinary compliance hygiene doing its job

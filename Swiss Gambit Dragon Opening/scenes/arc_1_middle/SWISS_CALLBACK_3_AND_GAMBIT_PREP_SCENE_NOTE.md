@@ -149,11 +149,11 @@ How the anchor gets there without him flying:
 
 ### Packing the Field Kit & the last return to Ohio
 
-On the kingdom side, Colin stages his prepared **Field Kit** (hero robe with short mantle, focus glove, finite crystal belt-case, warded spare phone, 3 modern bottles, rough gold bar, minted coin) in the vault so it is waiting at the relay point.
+Colin's everyday/serious gear never lives in the kingdom at all: the hero robe with short mantle, the left-hand focus glove, and the warded spare phone were salvaged from the Ohio storage unit during the Night 1–2 teleport clear-out and have been sitting folded in his apartment closet ever since, ready to be walked out through the floorboards. What he stages on the **kingdom side** is only the consumable tail of the Field Kit — a topped-off crystal belt-case, the three modern bottles (water, mana-regen, health), a rough gold bar, and a single minted coin — so those are waiting at the relay point while the worn gear travels on his back.
 
-He makes **one last quick return** to his Ohio apartment — plain civilian clothes — to grab his real passport and the remaining cash/card, leaving the tracked personal phone behind on the desk, and to make sure nothing incriminating is left pointing at his sister. The burner phone is what he carries as his "ordinary phone" from here; the personal phone stays in Ohio pretending to be him.
+He makes **one last quick return** to his Ohio apartment — plain civilian clothes — to grab his real passport and the remaining cash/card, to pull the salvaged robe, glove, and warded phone out of the closet, and to make sure nothing incriminating is left pointing at his sister. His personal phone stays plugged in on the desk, still pretending to be him; the cash-bought burner is what he carries as his "ordinary phone" from here.
 
-Whether Maren is handled on this last visit — a clean zero-goodbye exit, or a final confrontation — is **parked for author decision** (see Day 9 night, below).
+Maren is handled on this visit — she catches him, learns the truth, and crosses into the kingdom with him (see Day 9 night, below).
 
 He steps inside, sees the watchers still outside, and realizes the clock just hit zero.
 
@@ -191,13 +191,16 @@ There are no cell towers in the kingdom. When Colin crosses with his phone in hi
 ### Day 8–9 — relay lock and Field Kit
 
 - The personal phone stays on the desk. He hops out, pulls the artist's verification photos + GPS on the burner, crosses to the kingdom, and gives Rieke everything she needs to prep the Bern relay lock (photos, floor dimensions, exact GPS — the canvas mat is the address, not the power source).
-- He stages the **Field Kit** in the vault: hero robe with short mantle, focus glove, crystal belt-case, warded spare phone, 3 bottles, rough gold bar, minted coin.
+- The worn half of the **Field Kit** — hero robe with short mantle, left-hand focus glove, warded spare phone — was salvaged from the Ohio storage unit on Night 1–2 and is folded in his apartment closet, not the vault. On the kingdom side he only tops off the consumables and proof items (crystal belt-case, 3 bottles, rough gold bar, minted coin) against the Bern jump.
 - The **burner becomes his "ordinary phone"** for Bern. The still-live card and cash cover the Bern taxi.
 
-### Day 9 night — the last Ohio visit (PARKED / TBD)
+### Day 9 night — the last Ohio visit (locked: Option B)
 
-- One quick return in plain civilian clothes: grab the real passport and the remaining cash/card, leave the tracked personal phone behind, and pull back the rug.
-- **Parked for author decision:** whether and how Maren is handled on Day 9 — a clean zero-goodbye exit or a final confrontation — is currently undecided. Do not write it either way until the author rules.
+- One quick return in plain civilian clothes: grab the real passport and the remaining cash/card, leave the tracked personal phone on the desk, pull the salvaged robe/glove/warded phone out of the closet, and pull back the rug.
+- **Locked (Option B):** Maren lets herself in with the spare key and catches him before the morning warrant. He tells her the truth, proves it with a mana crystal, and she refuses to be left behind a second time. He texts Rieke the double-knock (pulse, pause, pulse — heavy load, pour extra mana), and Rieke pulls them both across.
+- Both silent personal phones are left side-by-side on the desk when they go.
+- Maren stays safe in the kingdom with the party while Colin tops off mana crystals, potions, and gold proof items, then relays alone to Bern.
+- Full scene, beat by beat: `scenes/arc_1_closing/SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md`.
 
 ---
 

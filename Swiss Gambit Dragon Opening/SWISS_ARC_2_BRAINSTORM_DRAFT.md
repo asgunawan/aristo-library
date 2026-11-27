@@ -4,6 +4,8 @@ Working beat-sheet and brainstorm for Arc 2, built directly on top of `scenes/ar
 
 The (DRAFT) label means review-pending: nothing here locks canon, but everything here tries to be consistent with what IS locked (Earth is mana-dead, finite countable crystals, Rieke runs the heavy teleports, recognition is a Federal Council decision measured against the three-element doctrine, the Church is a separate sovereign, Colin's title was never formally issued).
 
+> **CANON RIPPLE NOTE (2026-11-27):** Option B is now locked for Day 9 (`scenes/arc_1_closing/SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md`): Maren catches Colin before the morning warrant, learns the truth, and crosses into the kingdom with him (staying safe kingdom-side while Colin goes to Bern). In Arc 2, Maren will serve as the fresh-eyes POV learning the kingdom/magic from zero (mirroring the kingdom party discovering Earth in Bern). Phase 2 Beat 3 ("Ohio visits Maren") and Phase 4 ("The Sister") below are pending revision to reflect this.
+
 ## Short Answer
 
 Arc 1 was about a person forcing a category change: crank -> containment problem -> diplomatic problem.
