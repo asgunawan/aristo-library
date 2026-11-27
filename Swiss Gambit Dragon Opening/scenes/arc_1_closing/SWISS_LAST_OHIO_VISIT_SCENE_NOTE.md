@@ -1,6 +1,6 @@
 # Swiss Last Ohio Visit Scene Note
 
-Workshopped full scene note for Day 9 (Thursday night, ~10:15 p.m.) — the final return to the Ohio apartment, bridging `scenes/arc_1_middle/SWISS_CALLBACK_3_AND_GAMBIT_PREP_SCENE_NOTE.md` into `scenes/arc_1_closing/[START HERE] SWISS_ESCAPE_AND_BERN_SCENE_NOTE.md`. Canon-locked with the author 2026-11-27 (Option B: Maren catches Colin before the morning warrant, learns the truth, crosses into the kingdom with him via Rieke's double-knock heavy pull, and stays safe in the kingdom while Colin tops off mana crystals/proof items and jumps alone to Bern). Same-day refinements with the author: three-phone inventory (Colin's personal decoy phone + the Swiss burner + a backup burner, which goes to Maren); the robes photo is taken on the backup burner, not Maren's phone (her phone only photographs the circle); Maren's "they saw me walk in" leverage beat; the framing check done through a projected mana "eye" (the same detached probe the teleport search uses); and the rug deliberately left pulled back — the last time either of them will be in Ohio.
+Workshopped full scene note for Day 9 (Thursday night, ~10:15 p.m.) — the final return to the Ohio apartment, bridging `scenes/arc_1_middle/SWISS_CALLBACK_3_AND_GAMBIT_PREP_SCENE_NOTE.md` into `scenes/arc_1_closing/[START HERE] SWISS_ESCAPE_AND_BERN_SCENE_NOTE.md`. Canon-locked with the author 2026-11-27 (Option B: Maren catches Colin before the morning warrant, learns the truth, crosses into the kingdom with him via Rieke's double-knock heavy pull, and stays safe in the kingdom while Colin tops off mana crystals/proof items and jumps alone to Bern). Same-day refinements with the author: three-phone inventory (Colin's personal decoy phone + the Swiss burner + a backup burner, which goes to Maren); the robes photo is taken on the backup burner, not Maren's phone (her phone only photographs the circle); Maren's "they saw me walk in" leverage beat; the framing check done through a projected mana "eye" (the same detached probe the teleport search uses); and the rug deliberately left pulled back — the last time either of them will be in Ohio, gold-bar evidence beat (awe into anger into sadness) and the anime-medieval exchange added to the wind-down.
 
 ---
 
@@ -42,7 +42,27 @@ He doesn't argue. He sets a half-full glass of tap water between them on the tab
 
 The water rises straight out of the glass in a smooth, impossible sphere, hovering three inches above the rim. A sharp, dry crack of cold, and it locks into solid, frosted ice. He lets it drop gently into her palm.
 
-Maren stares at the ice melting against her fingers. Her breath catches once. She looks at the dry glass, the crystal, the faint geometric grooves peeking from under the rug.
+Maren stares at the ice melting against her fingers. Her breath catches once. She looks at the dry glass, the crystal — and before she can find the trick in it, he crosses to the duffel, unzips it, and answers her question from ten minutes ago with his hands.
+
+He puts a gold bar in them.
+
+*"Is this—"* Her voice comes out wrong. *"Is this real? Like, actual gold?"*
+
+*"It's real. The rest of it is why there's a federal case."*
+
+For a second there's nothing on her face but stunned, eighteen-year-old greed — the weight alone is ridiculous, so much heavier than anything that shiny has a right to be, more money in her two hands than their parents made in a year. Then the wonder curdles.
+
+*"You had this."* Flat now. She sets the bar down on the table carefully, like it might still be evidence against her. *"You had this, and I sat in a room with two federal agents saying 'I don't know anything' over and over. And it was true, Colin — you made it true. You kept me ignorant enough to pass a polygraph, and they looked at me like I was either an idiot or a liar, and I went home and defended you to myself anyway."*
+
+*"Maren—"*
+
+*"No."* Her voice cracks once, and she hates that it does — she wipes her eyes with the heel of her hand, fast, like he won't notice. *"Don't tell me it was for my own good. Not this time."*
+
+The half-questions start surfacing before she can stop them — *"Wait, the donuts, that whole summer you were—"* — and *"The war, are people you know—"* — and each one dies halfway out of her mouth, because there are six hours on the clock and neither of them can spend them on twenty questions.
+
+The refrigerator hums. The ice in the glass is almost water again.
+
+Maren looks at the dry glass, the warm crystal, the gold bar catching the lamplight. Whatever was still fighting in her face finally loses.
 
 *"Okay,"* she whispers. *"Okay. You weren't lying."*
 
@@ -119,6 +139,18 @@ After that, Maren goes quiet and operational again. She sends two vague *"taking
 *"Okay, give me ten minutes,"* she adds, thumb already working the burner. *"Anything essential that might actually be useful gets transferred over — and my phone's not tapped, right? You can use mine for the last-minute offline downloads before we leave it."*
 
 While the files copy over and the circle photo transfers onto the burner (deleted off her personal phone afterward), the room finally slows down. Maren leans against the counter and lets out a long, quiet sigh.
+
+*"Okay, but is it like Game of Thrones over there, or like your anime medieval?"*
+
+*"Game of Thrones doesn't have actual magic. So — anime medieval. Demon kings, elves, dwarves... they got disturbingly close. Just with worse everything."*
+
+*"Wait — dwarves are real?"*
+
+*"Very."*
+
+*"...Wow. What a coincidence."*
+
+The joke sits for a second, and then it stops being one — the first quiet, real fear she's let show about where she's going. Then she shoves it somewhere out of sight.
 
 *"I'm glad you didn't leave me a second time, Colin."*
 
