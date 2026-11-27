@@ -56,8 +56,9 @@ It says:
 - he hoped not to need it
 - now he needs it
 
-He teleports in what he is wearing: plain civilian clothes.
-His gear lives on the kingdom side, in the prepared bag.
+He teleports in what he is wearing, carrying the duffel of salvaged Earth-side gear — robe with short mantle, focus glove, warded spare phone — which he moved to the apartment during the Night 1–2 storage-unit salvage (`SWISS_TRACE_BECOMES_VISIBLE_SCENE_NOTE.md`), not a kingdom-side bag.
+
+(Note: this older draft also predates the locked Option B crossing with Maren; treat `SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md` as the canon departure sequence.)
 
 ## 3. What the watchers see
 
@@ -88,7 +89,7 @@ He lands first in a known kingdom-side anchor point.
 This does several jobs at once:
 - gives the magic system internal logic
 - explains where the real mana comes from
-- gives him a moment to reset, grab reserves, grab the prepared bag, and commit
+- gives him a moment to reset, drop Maren safely with the party, and top off reserves and proof items (the duffel already came with him from Ohio)
 - keeps Earth from feeling too easy to work around
 
 This is a mana and reset beat, not a suiting-up beat.
