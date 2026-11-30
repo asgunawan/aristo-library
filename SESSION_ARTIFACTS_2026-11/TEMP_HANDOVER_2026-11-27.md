@@ -43,6 +43,7 @@ All file changes this session were applied via the DeepSeek-4.1-flash scribe wit
 
 ## NEXT SESSION — open items
 
+0. **IN PROGRESS (2026-11-30) — Bern scene review:** the author is going over `scenes/arc_1_closing/[START HERE] SWISS_ESCAPE_AND_BERN_SCENE_NOTE.md` (and likely `SWISS_BERN_OFFICE_SCENE_NOTE.md`) against the locked Day 9 scene (`SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md`) to find improvements or contradictions. Baseline already reconciled by commit `6ab1ac4` (duffel carried from Ohio, Maren dropped at the relay) — the review starts from there. Expect discussion-before-action on anything found; file changes via the DeepSeek-4.1-flash scribe with verbatim text.
 1. **Surveillance Days (Days 1–4, Colin POV):** intentionally deferred as straightforward (salvaging into apartment, running scenarios, tired/frustrated under surveillance) — expand only if/when needed during drafting.
 2. **Arc 2 revision pass (when ready):** revise `SWISS_ARC_2_BRAINSTORM_DRAFT.md` for **Option B** (Maren learning the kingdom/magic from zero ↔ kingdom party discovering Earth in Bern; FBI reacts to *both* siblings vanishing instead of visiting Maren in Ohio).
 3. **Other parked threads:** Swiss realism items 6–8; Psychic Revolution Phase B (Great Refit note keystone); Chapter 2 + Arc 2 draft author review; rival-faction name; OPSEC channel rule + Bern-research-to-Washington beat (candidate, unsigned).
