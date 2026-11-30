@@ -6,6 +6,8 @@ This is a rough scene-direction note for the Federal Palace office sequence, not
 
 ## Short Answer
 
+*(Worked prose above, author-approved 2026-11-30; this Short Answer is the reasoning that shaped it.)*
+
 Colin enters the building a probable crank with a demonstrated trick.
 
 He leaves it a classified problem that has been handed one rung up the state.
@@ -16,166 +18,103 @@ It is the moment the Fedpol officer corrects Colin's procedure and realizes this
 
 ## Scene Logic
 
-## 1. Screening: the bag gets dumped first
+## 1. Screening: the bag gets dumped first (~10:20 a.m.)
 
-The backpack never sits unopened in a federal office.
+Workshopped with the author (2026-11-30). Aebi walks him in and hands him to the entrance post, and the bag stops being his before anything else does. Bomb procedure: surrendered, unzipped, dumped on the steel table in one motion that has nothing to do with curiosity.
 
-It is surrendered and inspected at the entrance, because that is bomb procedure.
+Out comes a rough gold bar. A single medieval coin. A padded case of crystals — the officer doing the check holds one up to the light, shrugs, sets it back. Three scuffed sports bottles. A prepaid Swiss phone with a local SIM. Papers.
 
-The dump is the first confusion beat:
+The pat-down finds the second phone in his jacket. No SIM, no carrier, no explanation.
 
-- out comes a rough gold bar, a single medieval coin, a padded case of crystals, three scuffed sports bottles, a prepaid Swiss phone with a local SIM, papers — and a pat-down finds the second phone in his jacket: no SIM, no carrier, no explanation
+No weapon. Nothing that scans as a threat. Nothing, in fact, that any of them can file under a heading — which turns out to be the problem.
 
-The bag phone is his ordinary Swiss burner, clean — the artist thread and verification photos were wiped at the storage unit before he ever approached the building. The jacket phone is the warded one (`SWISS_FIELD_KIT_CONTENTS_NOTE.md`).
+The officer holds the crystal up to the light a second time, as if filing it might work on the second attempt. *"What is all this?"*
 
-- no obvious weapon, nothing that scans as a threat, and nothing they can file under any heading
+*"I'll explain inside,"* Colin says, tired. *"It's most of what I can't explain standing here."*
 
-The officer doing the check holds a crystal up to the light, shrugs, sets it back.
-Holds up the coin, turns it over, glances at Colin.
+Aebi has had his passport since the plaza. They run his documents; the answer comes back fast, and it coughs up two facts that refuse to sit side by side: the passport is real — a U.S. citizen, an otherwise clean record — and the travel history is nearly flat. A Japan holiday years ago. Nothing international since. No recorded entry into Switzerland at all.
 
-"What is all this?"
+A valid passport, owned by a real person, standing inside a country he never legally entered.
 
-Colin, tired:
+Nobody says the word *impossible* yet. They just keep re-reading the screen.
 
-"I'll explain inside. It's most of what I can't explain standing here."
+## 2. The room
 
-The mystery is front-loaded as physical objects on a table, not a performance.
+He is walked through, past staff who half-turn. Aebi mutters to a colleague in Bernese German — not quietly enough — and the translation script Colin has kept running since the plaza, a low hum beneath everything, the one spell he does spend mana on today, renders it slightly too literally: *"Crank. But a good one."* The dialect doesn't survive the script; the judgment does.
 
-### The passport anomaly
-
-When they run his documents, the machine coughs up two facts side by side:
-
-- the passport is real, a U.S. citizen, an otherwise clean record
-- but the travel history is nearly flat: a Japan holiday years ago, then nothing international, and no recorded entry into Switzerland at all
-
-A valid passport, owned by a real person, showing a man standing inside a country he never legally entered.
-
-Not proof of anything, but an irregularity that no procedure can file.
-
-It is the first quiet flag, and it will matter again later when the missing-person query arrives.
-
-## 2. Arrival in the room: false comfort
-
-He is walked through, past staff who half-turn.
-
-The escorting officer mutters to a colleague: "crank, but a good one."
-
-The room is primed to treat this as the day's entertainment.
-
-He is put in a small interview room, not a cell.
-
-Containment by routine, not arrest.
-
-Other officers drift to the doorway to watch. Not alarmed. Curious.
-One leans on the frame like it is a smoke break.
-
-This is the second false-comfort plateau.
-They should be relaxed here, so the drop lands.
+They put him in a small interview room, not a cell. Containment by routine. Officers drift toward the doorway to watch — not alarmed, curious; one leans on the frame like it's a smoke break. The room is primed to treat this as the day's entertainment, and that is exactly the plateau the day needs: they should be relaxed here, so the drop lands.
 
 ## 3. The downshift
 
-The door closes and the tone changes.
+The door closes, and the senior officer doesn't sit.
 
-"Don't do that again."
+*"Let's say we ignore everything so far,"* he says — cautious and scolding at once, a man reading an inventory of the un-fileable. *"Your illegal entry into the country. A gold bar with no paperwork. A bag of trinkets we can't identify. And apparently, this morning, some magic tricks."* He lets the last two words carry all the sarcasm available to them. *"What do you want?"*
 
-"What do you want?"
-
-Two officers now. The good-cop posture is gone.
+Two officers now: this one — senior, who missed the plaza and has only heard the radio traffic — owns the room. Aebi stands by the wall: the man who watched a service weapon rise in still air an hour ago and has already stopped being entertained.
 
 Colin has to stop performing and start being.
 
 ## 4. The pitch, and the correction
 
-He explains: who he is, where he is from, that he is here to seek recognition and protect his people, and that he needs diplomatic immunity.
+He explains it plainly: who he is, where he is from, that he is here to seek recognition and protect his people — and that he needs diplomatic immunity.
 
-And the Fedpol officer corrects him.
+The senior officer corrects him the way a man corrects paperwork.
 
-"You think this building grants that? We can't. We're security for Parliament. You don't ask us for immunity — that's not ours to give, and that's not how this works. You're in the wrong building."
+*"You think this building grants that? We can't. We're security for Parliament. You don't ask us for immunity — that's not ours to give, and that's not how this works. You're in the wrong building."*
 
-Colin flinches, internally.
+Colin flinches — internally, but the performance slips one visible notch.
 
-The careful performance slips, just an instant, but visible.
+And that slip is the real event of the scene, because of what it shows: the gun was real, the crystal is real, the passport is real — and the ask was guesswork. Real power and no real protocol. Undeniably real, visibly lost. That combination is scarier than either alone, and the officer's next move — the whole room's next move — comes from recognizing it.
 
-### This correction is the spine of the scene.
+## 5. The pushback, and the Google question
 
-Not because he made a small mistake.
+*"How did you do the gun? Fishing line on a hook — some app? And his name. Aebischer, the transfer, the shift lead. Is any of that on the internet? Did you Google us in a taxi?"*
 
-Because the officer just realized the truth of him:
+*"No,"* Colin says. *"I read it off him. Out on the plaza, while I was standing there. It's a spell — reading a person. I use magic."* Flat, no performance — the same register as *"it's an office."*
 
-### real power, and no real protocol.
+Silence. Aebi looks at the floor. The officer's mind runs the only branch left open to it: *if he can read people — then prove it.*
 
-Undeniably real, and visibly lost.
+Colin looks at the window instead. *"Close the window. I'd rather no one outside sees this."*
 
-That combination is what converts "impressive crank" into "I have to hand this upward."
+*"No."*
 
-## 5. The pushback
-
-"How did you do the gun? Fishing line on a hook? Are you asking to be arrested?"
-
-Colin does not rise to it.
-
-"Close the window. I'd rather no one outside sees this."
-
-The officer, flat:
-
-"No."
-
-The refusal is the officer reasserting that here, in this room, Earth's rules still rule.
+Flat. Final. The officer reasserting that in this room, Earth's rules still rule. Aebi, by the wall, doesn't react at all — which is its own kind of testimony.
 
 ## 6. The deep-read
 
-The officer sets the test, and it is the only strong version of this beat: something private, spoken, and unanswerable by homework.
+The senior officer sets the test, and it is the only strong version of this beat — something private, spoken, and unanswerable by homework:
 
-"This morning. My shift lead. Out of everyone's earshot. Tell me what he said to me about the scaffolding work — and I'll know."
+*"This morning. My shift lead. Out of everyone's earshot. Tell me what he said to me about the scaffolding work — and I'll know."*
 
-Colin:
+Colin: *"I can do that. Give me a second."*
 
-"I can do that. Give me a second."
+He reaches into the already-dumped bag on the table — hands, no telekinesis, no negotiation; the bag is simply open, and the crystal is simply there. He warns first, because the cost should be dramatized:
 
-He reaches into the already-opened, already-inspected bag on the table.
-No negotiation. No telekinesis.
+*"This will cost me. And you'll feel it — roughly here."* He touches his own temple. *"The cheap way is a hand on your arm — I'm not going to do that. So it costs more instead."*
 
-He warns first, because the cost should be dramatized:
+He presses the crystal. It splinters, goes dark. Expended — visibly, undeniably dead. He leaves it on the table where it can be picked up later, because a leftover inert artifact is evidence, and a clean disappearance would just be denial.
 
-"This will cost me, and you'll feel it — roughly here."
+The belt case is down one crystal, and the night ahead is longer than the morning behind.
 
-He touches his own temple.
-
-He presses a crystal from the padded case, and it splinters and goes dark.
-Expended. Visibly dead.
-
-Not vanished.
-
-He leaves it on the table where it can be picked up later.
-
-A clean disappearance is denial.
-A leftover inert artifact is evidence.
-
-The officer flinches — not just hears it, feels the cold thread of being read.
+The officer flinches. Not hears it — *feels* it, the cold thread of being read, exactly where Colin's finger pointed.
 
 Colin tells him the words. Exactly.
 
-## 7. The window closes
+## 7. The window, and the call
 
 Silence.
 
-The officer who said no gets up and closes the window himself.
+The officer who said *no* gets up and closes the window himself.
 
-That mirrored reversal is the scene's payoff.
+Nobody in the room is qualified anymore, and everyone in the room knows it — the senior officer because he set a test and lost it, Aebi because he stopped being surprised an hour ago and has merely been waiting for the rest of the building to catch up.
 
-## 8. The escalation is the officer's, not Colin's
+The officer reaches for the phone. Not to arrest, not to dismiss — to hand the problem up the chain, which is the one thing Colin could not arrange from a storage unit: the machinery deciding, on its own, that he is a matter for bigger offices.
 
-Nobody in the room is qualified anymore, and everyone knows it.
+The plot moves because Fedpol recognized the category.
 
-The officer reaches for the phone.
+Somewhere over the ocean, it is noon here's mirror — six in the morning in Ohio — and his apartment door is opening on two silent phones and a rug that never got pulled back into place.
 
-### The plot moves because the Fedpol recognizes the category, not because Colin flexes harder.
-
-Colin's job was to be undeniable-but-restrained.
-
-The officer's job, discovered mid-scene, is to realize this is above this building's pay grade, and do the thing Colin could not arrange:
-
-### call up the chain.
+*(The sections below — What To Avoid, the Rough Flow, and the Short Version — are the reasoning that shaped this worked scene, kept as drafting guidance.)*
 
 ## What To Avoid
 

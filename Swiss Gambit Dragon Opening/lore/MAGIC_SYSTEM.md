@@ -61,6 +61,8 @@ Analyze reads MANA, not matter. The unifying rule is one sentence:
 ### analyze reads mana. No mana, nothing to read.
 
 - living beings in the kingdom = soaked in ambient mana = their surface is a readable "signature" (shallow read: name/age/occupation, near-free; deep read: private intent, costs mana + time + proximity + target resistance)
+- shallow reads skim the surface and usually pass unfelt; deep reads are FELT — the cold thread, exactly where warned. Depth, the target's guard, and mana spent decide how loudly it registers (rough rule, not law)
+- touch is a shortcut: a hand on the target makes a read cheaper and sharper, at the price of proximity
 - people on Earth = no mana = nothing to read, so analyze must actively push mana into them — harder
 - magical objects (a crystal, a ward) = they hold mana = readable ("stored mana, this much")
 - mundane objects (a tablet, a steel sword) = no mana = nothing to read; analyze returns only what the user's own eyes and knowledge already tell them
@@ -81,7 +83,7 @@ The distinction that matters is how a person engages with the script:
 
 This is why Colin is the GLUE, not the GENIUS: he does not write stronger spells, he writes better combinations. Native mages still out-cast him; he makes their spells interlock. His edge is systems-thinking, not raw power — which is also why the kingdom needs him back despite having plenty of mages, and why the "singularity" mage is still a big deal.
 
-The anchor for all of this is already locked: translation is "a script/spell running through Colin, solving words not meaning."
+The anchor for all of this is already locked: translation is "a script/spell running through Colin, solving words not meaning." On the kingdom's ambient mana it runs free; on mana-dead Earth only a magician can keep it running — self-funded, a low idle hum under everything — and dialects and meaning still get mangled (the Bernese-German mutter in the Bern office renders slightly too literally).
 
 ### Earth-to-Earth short-range teleportation (locked)
 

@@ -178,7 +178,7 @@ The radio-taxi is a five-minute wait he spends deciding whether to put the hood 
 
 *"Bern, please. The old town side — near the Bundeshaus."*
 
-The driver's face does the arithmetic every Bern driver can do blind: robe plus Bern equals the medieval old town. *"Ah — for the Zytglogge! Very nice."* Colin lets the assumption sit there like a paid fare. After two years of kingdom translation, the first Earth conversation he has is in his own language, and it's this. (No translation spell on Earth: everyone speaks their own language; the spell is kingdom-side work, or a magician's self-funded trick — never mana spent on small talk.)
+The driver's face does the arithmetic every Bern driver can do blind: robe plus Bern equals the medieval old town. *"Ah — for the Zytglogge! Very nice."* Colin lets the assumption sit there like a paid fare. After two years of kingdom translation, the first Earth conversation he has is in his own language, and it's this. (No translation spell in the cab: the driver's English is enough. The spell does run on Earth — kingdom-side it is free on ambient mana; here only a magician can keep it going, self-funded, a low idle hum — but it is never mana spent on small talk.)
 
 The ride is twenty minutes of a man building theories out of nothing and being politely wrong. *"Where are you from?"* — *"Far away."* — *"How long are you in Switzerland?"* — *"Got in last night."* — *"What is in the bag?"* — *"Office things."* Not one of these is a lie, and he clings to that distinction like a handrail.
 
