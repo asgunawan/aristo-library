@@ -130,7 +130,7 @@ Everything past the closed door happens offscreen and entirely on paper. The ref
 - no defense attorney calls in
 - Colin never visits the storage unit — not once, not to "check"
 - the street team logs an uncanny counter-surveillance awareness: he spots static posts, avoids fixed cameras, breaks a tail cleanly without ever hurrying. Nothing they can write as probable cause, everything they can write as *trained*
-- *Offscreen Night 1–2:* Colin teleports apartment <-> storage unit on his prepared anchors, clears out his kingdom gear, scuffs and covers the concrete floor etching, and hops back. Zero gate-log entries. Zero CCTV movement. The cameras keep their perfect record of a man who did not come and go
+- *Offscreen Night 1–2:* Colin teleports apartment <-> storage unit on his prepared anchors, clears out his kingdom gear, scuffs and covers the concrete floor etching, and hops back. Zero gate-log entries. Zero CCTV movement. The cameras keep their perfect record of a man who did not come and go. Home-side OPSEC in the same pass: he scrubs his Callback 1 bedside circle out of the apartment floor (it sits beside the stash compartment, and under-the-bed is a search team's first stop) and etches a new, deliberately sloppier circle into the living-room floorboards under a dragged rug — a ten-second exit that needs no furniture moved.
 
 ### Days 3–4 (Theory #1 dies)
 

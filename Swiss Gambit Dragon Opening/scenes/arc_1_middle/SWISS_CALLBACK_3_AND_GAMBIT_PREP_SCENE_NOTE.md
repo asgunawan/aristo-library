@@ -21,7 +21,7 @@ The strongest version is:
 - Colin realizes the truth in one breath: **a 20-year-old pawning gold in Ohio cannot save a Germany-sized kingdom from a continental coalition.** Private smuggling is dead on both sides of the portal
 - the **Swiss Gambit** is born: if the kingdom needs state-level recognition and backing — and if America will only cage him as a domestic suspect/asset — he must walk into a **neutral, law-bound, non-superpower** state and force recognition *on his own terms* before the U.S. arrests him
 - **the Bern anchor setup (no passport stamp needed):** before his last working cards freeze, Colin rents a self-storage unit in Bern online (Zebrabox/MyPlace-style remote contract + PIN access) and commissions a local Swiss freelance artist/contractor under an "ARG / art installation" cover to paint the exact geometric anchor pattern onto a **heavy canvas floor mat** (avoiding facility paint bans), unroll it inside the unit, lock up, and send high-res photos + exact address/GPS
-- he returns to Ohio one last time to grab his real passport, burner/ordinary phone, and tie off loose ends — setting up the exact opening beat of `SWISS_ESCAPE_AND_BERN_SCENE_NOTE.md` (watched apartment -> pull back the rug -> flash -> gone)
+- he returns to Ohio one last time to grab his real passport, burner/ordinary phone, and tie off loose ends — setting up the exact opening beat of `SWISS_ESCAPE_AND_BERN_SCENE_NOTE.md` (watched apartment -> rug already pulled back -> double-knock heavy pull -> both siblings gone, unseen)
 
 That is the cleanest dramatic version.
 

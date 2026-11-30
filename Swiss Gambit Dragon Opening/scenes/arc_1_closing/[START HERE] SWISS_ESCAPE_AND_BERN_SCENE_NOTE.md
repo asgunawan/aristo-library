@@ -12,8 +12,8 @@ The goal is to make the chain feel coherent, tense, and usable.
 
 The strongest version is:
 
-- Colin escapes from a watched apartment using a concealed emergency anchor
-- the U.S. side witnesses only the departure anomaly
+- Colin and Maren leave a watched apartment through a concealed emergency anchor, and no one sees them go
+- the U.S. side witnesses nothing at all: the surveillance record shows two people entering and no one leaving
 - he relays through the kingdom because that is where the mana and stable transit logic live
 - he arrives in a Swiss storage unit with enough reserves to function, but not enough reason to act theatrical
 - he goes to the Federal Palace perimeter in field-kit mode
@@ -40,45 +40,47 @@ This matters because he is not leaving on a whim.
 
 He is leaving at the point where the ordinary American version of himself is about to become procedurally unrecoverable.
 
-## 2. The hidden anchor
+The departure itself is locked in `SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md` (Option B: Maren catches him packing, learns the truth, and crosses with him — Rieke's double-knock heavy pull takes both siblings, unseen). This note picks up the chain from the moment the floorboards answer.
 
-He pulls back the rug.
+## 2. The two circles
 
-Under it is the Callback 1 anchor — the circle he etched into the floorboard under his bed months ago, now half-hidden under a rug like everything else in his double life.
+There are two circles in the apartment's history, and the scene needs both.
 
-This is not a beautiful ceremonial object.
-It is a practical panic exit.
+The first is the Callback 1 anchor — etched months ago into the floorboards under his bed, the slow, committing inscription, the most hidden version of the door he could build. It served every callback: drag the bed aside, stand, cross, push the bed back.
 
-That detail helps the scene.
+He retired it on the Night 1–2 salvage. A home search warrant was now plausibly coming, under-the-bed is the first place a search team looks, and that circle sat beside the hidden compartment holding the whole story of his double life. He scrubbed it out of the floor.
+
+The second circle is the one this scene uses: etched that same night into the open floorboards of the living room, a rug dragged over it. Sloppy on purpose. With sedans rotating outside he needed an exit he could use in ten seconds without dragging furniture at 3 a.m., and if a search came, let them find exactly one weird thing in plain sight instead of a working circle next to his stash.
+
+So the departure anchor is not a beautiful ceremonial object.
+It is a practical panic exit, etched under pressure, half-hoping he'd never need it.
+
+That detail still helps the scene.
 
 It says:
 - he planned for a bad day
-- he hoped not to need it
+- the plan got upgraded the moment the bad day arrived
 - now he needs it
 
-He teleports in what he is wearing, carrying the duffel of salvaged Earth-side gear — robe with short mantle, focus glove, warded spare phone — which he moved to the apartment during the Night 1–2 storage-unit salvage (`SWISS_TRACE_BECOMES_VISIBLE_SCENE_NOTE.md`), not a kingdom-side bag.
-
-(Note: this older draft also predates the locked Option B crossing with Maren; treat `SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md` as the canon departure sequence.)
+He is wearing the robe. The hero robe with the short mantle went on over his hoodie for the last photo with Maren and never came off — kingdom-side, nobody flagged it, because over there a robe is not a costume, it is clothing. He carries the duffel of salvaged Earth-side gear — focus glove, warded spare phone, crystals, proof items — moved to the apartment during the Night 1–2 storage-unit salvage (`SWISS_TRACE_BECOMES_VISIBLE_SCENE_NOTE.md`) and carried from Ohio, not a kingdom-side bag, per the locked Option B departure (`SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md`).
 
 ## 3. What the watchers see
 
-The surveillance team does not get a full magical lecture.
+Nothing.
 
-They see something like:
-- Colin clearing the center of the room
-- Colin exposing some kind of geometric painted pattern
-- Colin stepping into it
-- a ritualized verbal or physical sequence they cannot categorize
-- then a flash that blows out sensors
-- then an empty room
+That is the point — and it is better drama than any light show.
+
+The surveillance log records Colin entering the apartment that night, then Maren going in with her own key. After that, the record is a perfect, boring nothing: no exit on foot, no vehicle, no light, no sound, no sensor event. Two people enter a watched apartment and simply stop being there.
+
+By morning the team's flawless record is a hole, and no one can say what happened, because there was nothing to see. To the people leaving, the departure reads as warm, heavy air and the smell of stone and cedar. To everyone outside, it does not read at all.
 
 The image they are left with is not "wizard confirmed."
 
 It is:
 
-### something impossible just happened in a room we thought we controlled.
+### two people we were watching vanished from inside a sealed apartment, and our cameras kept a perfect record of a night when nothing happened.
 
-That is enough.
+That is enough. It is also the pattern the feds have been choking on since the storage unit: the uncanny no-record. The morning warrant execution — the paper was already signed for daylight, so no nighttime breach — finds the empty room, both siblings' personal phones silent on the desk side by side, the passport gone, and the rug pulled back off the etched circle. (Fed-side fallout: `SWISS_TRACE_BECOMES_VISIBLE_SCENE_NOTE.md`, Days 9–10.)
 
 ## 4. Kingdom relay
 
@@ -100,6 +102,8 @@ Emotionally, this beat is useful too.
 
 For a moment, he is back in the world where he actually knows who he is.
 Then he has to leave again.
+
+Nobody comments that he is still in the robe — kingdom-side it is just clothing. That is how it stays on all the way to Bern.
 
 ## 5. The Swiss jump
 
@@ -123,24 +127,23 @@ He is arriving there to change categories.
 
 This pause matters.
 
-He does not step into Bern already performing myth.
-
-He uses the storage unit to become legible.
+He does not step into Bern already performing myth — and he no longer needs to change into anything. The robe has been on since Ohio.
 
 This is where he:
-- changes into field-kit mode
-- puts on the hero robe with the short mantle
-- checks crystals and proof items
-- steadies himself
-- rehearses the first sentence in his head
+- steadies himself after the long-range jump (the relay topped him off, but the Earth-side leg is self-funded; he arrives heavily drained)
+- puts on the focus glove
+- checks crystals and proof items against the manifest in his head
+- rehearses the first sentence
 
 This is the transition from:
 
-### terrified student fleeing containment
+### brother who just got his sister out
 
 to:
 
 ### representative attempting recognition.
+
+The emotional register for that transition: not despair, and not confidence. Day 9 buried his Earth life — the apartment, the degree, the ordinary-Colin track — and he knows it. What is left is a real plan the party built together, plus something new and heavier: Maren is kingdom-side now, on his promise, and if the gambit collapses she is stranded in another world forever. He did not lose hope; he lost the luxury of having nothing to protect. The fear stays — it just points forward now, at the Bundeshaus, instead of back at himself.
 
 ## 7. The taxi
 
@@ -155,10 +158,11 @@ He is an ordinary Bern cabbie, and he half-deflates the myth.
 
 Rough beat:
 
-- the driver jokes: is this a costume party, are you a tourist, what is in the bag
-- Colin answers lightly, tired, halfway between identities
+- the driver jokes about the robe: is this a costume party, are you a tourist, what is in the bag
+- Colin realizes, halfway to an answer, that he genuinely forgot to take it off — it has been on since the last photo with his sister, and nobody kingdom-side ever flagged it
+- he says so, awkwardly, and it is the truth
 - on arrival at the drop point the driver asks for a photo because the robe is cool
-- Colin lets him
+- Colin lets him (the driver's own phone)
 - he pays with a generous tip
 - the driver says something like don't do anything stupid
 - Colin says he won't
@@ -356,13 +360,13 @@ Write the Swiss pivot as a restrained escalation. Colin should not arrive trying
 
 ## Short Version
 
-He should flee quietly, travel magically, arrive awkwardly, and prove himself surgically. The proof is not one big trick but a sequence: know something, show something small, then do the one thing Earth cannot explain. The scene rises not because anyone believes, but because the category he occupies stops being dismissible.
+He should flee invisibly, travel magically, arrive awkwardly, and prove himself surgically. The proof is not one big trick but a sequence: know something, show something small, then do the one thing Earth cannot explain. The scene rises not because anyone believes, but because the category he occupies stops being dismissible. And the quiet exit is now literal: the watchers' perfect record of the night is itself the horror.
 
 ## Rough Flow In Plain Language
 
 If I were summarizing the sequence very simply:
 
-### Colin flees a watched Ohio apartment through a concealed emergency circle, relays through the kingdom to use its mana and stable anchor network, arrives at a Swiss storage unit and changes into field-kit mode, takes a taxi into Bern and approaches the Federal Palace as a serious but still deniable stranger. The guard escorts him in as a probable crank, tests him with a joke, and watches his loaded sidearm rise a few centimeters on its own. The scene never begins as a public stunt, but it leaks into public visibility because a man in a hero robe approached a federal officer on camera and was not immediately arrested.
+### Colin and Maren leave a watched Ohio apartment through a rug-hidden emergency circle while the surveillance log records nothing at all, relay through the kingdom so Maren is dropped safe with the party and Colin tops off reserves, then Colin jumps alone to a Swiss storage unit — still in the robe he forgot to take off — and takes a taxi into Bern to approach the Federal Palace as a serious but deniable stranger. The guard escorts him in as a probable crank, tests him with a joke, and watches his loaded sidearm rise a few centimeters on its own. The scene never begins as a public stunt, but it leaks into public visibility because a man in a hero robe approached a federal officer on camera and was not immediately arrested.
 
 ## Continues In
 
