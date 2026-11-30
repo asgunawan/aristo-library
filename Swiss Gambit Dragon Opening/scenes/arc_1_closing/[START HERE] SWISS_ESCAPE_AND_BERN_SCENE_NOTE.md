@@ -198,81 +198,69 @@ He will.
 
 ## 8. Approaching the Bundeshaus
 
-Briefly describe the Federal Palace for the reader:
-- tourists moving, filming, eating
-- the plaza broad and open, the building's green dome above it
-- ordinary civic life, not a fortress
+Workshopped with the author (2026-11-30). The taxi lets him off at the edge of the old town, and he walks the last stretch on purpose — a man should arrive at a parliament on his feet, not out of a car door someone could close on him.
 
-Colin's interior: nervous, tired, and quietly regretting he did not eat first.
+The Federal Palace does not look like a fortress, and that is the whole reason he chose it: a broad open plaza, the green dome above, ground fountains throwing their flat sheets of water, tour groups herding between photo stops, a school class sitting on the steps eating sandwiches. Ordinary civic life. The building is polite the way the whole country has been polite to him all morning.
 
-He scans the area, picks his officer, and walks toward him with purpose.
-He is already being eyed and filmed by tourists.
+Colin's interior is less composed: nervous, wrung out from the crossing, and quietly regretting he did not eat first. He catalogs the plaza the way he once cataloged his own street — exits, sightlines, who watches, who performs watching. The plaza itself is cantonal beat: a Kantonspolizei patrol pair at the corner, owning everything outside the buildings. He ignores them deliberately. His entire move is to stop being a street problem and become a federal one, and that crossing happens at the blue uniforms on the Parliament side — the Fedpol line, ten steps and one jurisdiction away.
 
-Crucially: he does not glide, blink, or strut.
+He does not glide, blink, or strut. A man in a strange robe already looks off in Bern; the weirdness should be the clothes, not the entrance. He walks.
 
-### He walks, because a man in a strange robe looks off in Bern regardless, and the weirdness should be the clothes, not the entrance.
+## 9. The pick, and the approach
 
-## 9. The first contact
+He stands at the fountain for ninety seconds like any tourist and reads the line of blue. No magic for this part — the same homework he did from Ohio, through a screen: who's bored, who's senior, who has the face of a man who escalates calmly instead of performing authority. He picks the one whose stance says twenty years and no drama. The one who will move a problem upstairs instead of winning an argument on the pavement.
 
-He drops the guard's nickname, then his full name.
+Then the one spell he spends on the street. A shallow read — name, age, the shape of an occupation — but on Earth it is not near-free the way it is at home. A person here carries no mana, so he has to push his own into them just to touch the surface, like reading a blank page by candlelight. It leaves a cold thread behind his temple that he rubs away with the back of the glove. What he gets: Beat Aebischer, forty-something, police, a career Bernese local who keyed his own radio checks with the short form until the short form became the name — Aebi.
 
-The guard locks eyes, bewildered.
+Phones are already rising as he crosses the plaza — the robe does the imposing; he only has to walk. He stops at the right distance, close enough to be heard, far enough not to loom, and gives the guard the sentence he rehearsed in a concrete box:
 
-Colin does not declare his own importance.
-That is what every crank does, and every guard has heard it.
+*"Good morning. My name is Colin Whitmore. I need to speak with someone from the Federal Department of Foreign Affairs — the Directorate of International Law, if possible. It concerns the recognition of a state."*
 
-Instead he:
-- names the supervisor's rank correctly
-- drops one small, non-public, surface fact about the officer
-- names the specific authority he needs to reach before it can be argued with
+The guard looks at him — the robe, the sneakers under the hem, the duffel, the American accent — and visibly reaches for a category and fails.
 
-He lets the officer choose to escalate rather than be argued into believing.
+Colin doesn't give him time to settle into one. Quietly, level: *"Good morning, Beat."* He says it like the English word — *beet* — and the guard's face does something complicated: the name is right, the pronunciation is a war crime, and both facts are impossible. *"Bay-aht,"* the guard corrects, reflexively, before his brain finishes telling him not to. *"— sorry. Aebischer. You transferred in from the Stadtpolizei in the spring, right? Your shift lead is Einsatzleiter Steiner — call it in, and you won't be the one deciding what to do with me. That's the point."* A beat. *"You've had weirder. This will be the weirdest."*
 
-This is the analyze beat, and it is kept shallow:
-- a name, an age, an occupation, a small detail
-- near-free, surface-only, and it reads as "this man did his homework," not yet "wizard"
+The name is a fact no tourist should have. The transfer is a fact no tourist could have. And the pronunciation is a fact about where Colin is from — which is somehow the most unsettling of the three.
 
-### The guard's read is not belief. It is: this is above my pay grade, so I move him, not argue with him.
+The guard's face does not perform belief. It does arithmetic: this is above my pay grade, so I move him, not argue with him.
+
+*"Okay. Come with me."*
 
 ## 10. The escort, and the joke
 
-Fedpol are protection officers, not investigators.
+The guard walks him toward the entrance, probing as they go — where from, what's in the bag, does he have ID. Colin answers in flat fragments: far away; office things; yes, and you can hold the passport while I'm inside. Every answer true, none of them helpful. Somewhere behind them, a tourist's phone is still recording the place where the robed man used to be standing.
 
-Their instinct with a weird-but-cooperative, non-aggressive stranger on camera is to move him off the plaza and assess him indoors, not to arrest him on the spot.
+At the doors, the guard tries one more angle, the casual one: *"So — the robe. Is this a costume thing? I have to ask."*
 
-So the guard escorts him in, probing as they walk.
+*"It's an office,"* Colin says. *"Where I'm from, it matters."*
 
-Then the joke, as a low-stakes management move:
+The guard half-smiles, deciding to enjoy his morning after all. *"Okay, magician,"* he says, and holds up his own phone. *"Make this float."*
 
-- the guard asks about the robe
-- Colin answers flat and refuses to perform: it is an office, it matters to someone where he is from
-- the guard, half-smiling: okay, magician, make this phone float
-- Colin does it, cheaply, and the guard laughs because so far it is still a box he can hold: good magician, at least this is entertaining
+Colin looks at it. Two fingers, a small lift — and the phone does not dangle or sway the way a trick does. It hangs in the still air, level as a shelf, absolutely stable, like something is holding it — a hand or a tether that isn't there. The guard's eyes flick to the colonnade, the pavement, Colin's sleeves, running the engineering backwards. A string wobbles. This does not wobble. It settles back into his palm without a sound.
 
-Keep the robe answer short.
-Colin should not lecture his clothing on camera.
+The guard laughs. But the laugh has a question in it now. The box holds — barely: good magician, entertaining crank, at least this is better than a Tuesday. One colleague drifts closer, curious, no alarm yet.
 
 ## 11. The sidearm
 
-This is the real escalation turn.
+Colin doesn't laugh with them. He is looking at the holster.
 
-Unprompted, the loaded service weapon begins to drift a few centimeters out of its holster.
+The loaded service weapon rises — slowly, quietly, a few centimeters, the way a man shows a cufflink. Unprompted.
 
-The guard slaps a hand down on it, grips it, and looks at Colin like the joke just died.
+The guard slaps a hand down on it before his brain finishes the word *gun* — and then he is stepping backward, putting real distance between himself and Colin, while his training does the arithmetic it insists on: *he's four meters away. Both hands visible. No string. No drone sound. The gun moved anyway.* His colleague has stopped smiling. Nobody has said anything in several seconds.
 
-One colleague sees. Maybe a second.
+Colin returns the weapon as gently as he lifted it. The holster takes it home. Nothing was threatened; nothing was said; the joke from a minute ago is lying dead on the pavement.
 
-The important movement is small:
-- a slow rise, a quiet return, as if Colin were showing a cufflink
+Restraint is the message: he could have done worse and chose not to — and no battery, no string, no projector floats a stranger's own firearm.
 
-### Restraint reads as control. Control reads as "he could have done worse and chose not to."
+The guard's face finishes its reclassification in real time, and it is not *wizard* and not *fear* — it is the professional version of both: *a crank, a really good one — and dangerous. Whatever this is, I can't name the trick, and the man doing it doesn't seem to want anything yet.* The second half is somehow the alarming half.
 
-That is what shatters the magician box.
+He takes out his radio. His voice is a notch too even — the evenness of a man deliberately choosing procedure over the thing he actually feels. Beat Aebischer has stopped being entertained and started being the first officer in Switzerland to correctly file a visitor from another world: as a matter for somebody with a bigger office.
 
-He has not threatened anyone.
-He has demonstrated capability, and capability that cannot be explained as hidden tech.
+The doors close behind them.
 
-No battery, no string, no projector floats a stranger's own firearm.
+Somewhere over the ocean, it is almost six in the morning, and the paper is signed.
+
+*(The sections below are the reasoning that shaped this worked scene — kept as drafting guidance.)*
 
 ## 12. Why this proof works
 

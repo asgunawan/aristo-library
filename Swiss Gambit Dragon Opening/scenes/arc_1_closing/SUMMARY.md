@@ -70,7 +70,7 @@ Quick reminder of what is established, what still needs a name, and what is deli
 - [name], [title] of the envoy / diplomat — placeholder
 - **Locked cast (see `lore/CHARACTERS_AND_PARTY.md`):** Colin Whitmore, Maren Whitmore (sister), Marquard von Dorn (paladin/tank), Adelheid von Breitenbach (healer), Rieke Bodeker (mage), Kaspar Holzer (ranger)
 - [name] of the Church / [name] the mage must "call" — placeholder
-- The older humanizing Fedpol officer, the senior FSS officer, the DV officer, the commander, the cameraman — unnamed, fine as archetypes for now
+- The humanizing Fedpol officer at the plaza approach is now named: **Beat Aebischer** — "Aebi" (which Colin butchers: "Beet") — a Bernese local transferred from the Stadtpolizei in the spring; his shift lead is Einsatzleiter Steiner. The senior FSS officer, the DV officer, the commander, the cameraman — still unnamed, fine as archetypes for now
 
 ## Deliberately Unresolved (future beats)
 
