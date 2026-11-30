@@ -62,7 +62,7 @@ It says:
 - the plan got upgraded the moment the bad day arrived
 - now he needs it
 
-He is wearing the robe. The hero robe with the short mantle went on over his hoodie for the last photo with Maren and never came off — kingdom-side, nobody flagged it, because over there a robe is not a costume, it is clothing. He carries the duffel of salvaged Earth-side gear — focus glove, warded spare phone, crystals, proof items — moved to the apartment during the Night 1–2 storage-unit salvage (`SWISS_TRACE_BECOMES_VISIBLE_SCENE_NOTE.md`) and carried from Ohio, not a kingdom-side bag, per the locked Option B departure (`SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md`).
+He crosses in civilian clothes. The robe came off at the kingdom relay — it went on over his hoodie for the last Ohio photo and comes back out in Switzerland, put on deliberately at the storage unit. He carries the duffel of salvaged Earth-side gear — focus glove, warded spare phone, the folded robe, crystals, proof items — moved to the apartment during the Night 1–2 storage-unit salvage (`SWISS_TRACE_BECOMES_VISIBLE_SCENE_NOTE.md`) and carried from Ohio, not a kingdom-side bag, per the locked Option B departure (`SWISS_LAST_OHIO_VISIT_SCENE_NOTE.md`).
 
 ## 3. What the watchers see
 
@@ -84,93 +84,117 @@ That is enough. It is also the pattern the feds have been choking on since the s
 
 ## 4. Kingdom relay
 
-He does not go straight from Ohio to Bern.
+The relay beat, workshopped with the author (2026-11-30). The party does not celebrate. The party does strategy the way other people do breathing.
 
-He lands first in a known kingdom-side anchor point.
+### The drop (~11 p.m. Ohio / ~5 a.m. Swiss)
 
-This does several jobs at once:
-- gives the magic system internal logic
-- explains where the real mana comes from
-- gives him a moment to reset, drop Maren safely with the party, and top off reserves and proof items (the duffel already came with him from Ohio)
-- keeps Earth from feeling too easy to work around
+The floorboards answer with warm, heavy air — stone and cedar, the receiving vault's lamplight. Maren lands on her feet but buckles at the knee, and Marquard's hand is already there, steadying her shoulder like she's a recruit who stumbled on a march. Rieke holds the crossing open one breath longer than she needs to, watching the floor where two Americans used to be.
 
-This is a mana and reset beat, not a suiting-up beat.
+Maren looks up at Colin. Neither of them makes it sentimental — they spent the sentiment in Ohio.
 
-The identity transition happens later, in Switzerland.
+*"Go be chancellor at somebody,"* she says.
 
-Emotionally, this beat is useful too.
+*"I'll send word back through the circle,"* he says. *"Ask Adelheid if the bathhouse is the far door or the near one. She'll like that you asked."*
 
-For a moment, he is back in the world where he actually knows who he is.
-Then he has to leave again.
+Adelheid appears out of the corridor like she was summoned by being mentioned, takes one look at Maren — exhausted, hair still damp from the last Earth shower, gripping her tote like a life raft — and simply redirects her toward the kitchens with the authority of someone who has decided this girl eats before she asks questions.
 
-Nobody comments that he is still in the robe — kingdom-side it is just clothing. That is how it stays on all the way to Bern.
+What actually happens in Maren's first hours in the kingdom is Arc 2's to tell. (Deferred: her arrival scene stays background in Arc 1.)
 
-## 5. The Swiss jump
+### The ready-up
 
-From the kingdom side, he performs the harder long-range search toward the Swiss storage unit anchor.
+The relay lock is spread across Rieke's work table: the artist's photographs, the floor dimensions, the GPS coordinates copied into her own hand. She walks Colin through the crossing one more time — she pushes, he rides, the canvas mat is the address and nothing else.
 
-He has:
-- address details
-- images of the room
-- confirmation the symbol is intact
-- enough mana to make the search-lock plausible
+Kaspar, without looking up from his maps: *"The unit. Since the artist left it — anyone opened that door?"*
 
-He arrives in Switzerland physically strained, but not wrecked.
+*"No one has the code but me and him, and he's paid,"* Colin says. *"Facility inspections are external. Nobody in there but a mat on a floor."*
 
-Important point:
+*"And if the mat moved?"*
 
-### he is not arriving there to start a fight.
+*"Then you kill the transit before I'm cargo."* Rieke, not looking up either: *"I would."*
 
-He is arriving there to change categories.
+Colin sets the schedule, because scheduling is his: *"I want to land around nine, their time. Daylight. Guards on shift, offices open. And people — the plaza needs people on it, for the way I want this to leak."*
+
+Marquard asks the way he does everything — straight across the table, no wind-up: *"The sword. You're sure?"*
+
+*"They have guns, and I've never properly tested the sword against anything on Earth,"* Colin says. *"And you know what I am without the kit — without the armor and the crystals I'm a man with a sharp stick and no mana to feed it. The sword doesn't change a single branch."*
+
+*"We could simply fight,"* Marquard says. *"At home. The coalition breaks on us eventually — they want different things, half of them hate each other more than they hate us."*
+
+*"We'd probably win,"* Colin agrees, and that's the worst part. *"I'm not buying recognition with a hundred thousand of your people, Marquard. And I didn't just carry my sister across a floor so she could watch the kingdom bleed for the privilege of being ignored."*
+
+He counts what's actually left: *"If Bern works, I walk in and talk. If they grab me, my job is to get un-grabbed, find floor space, and etch. And if the whole gambit dies—"* he stops, then finishes it honestly, *"—there's no second Switzerland. It's back to the States, and finding out what mercy looks like on paper. There's no branch where I'm fencing federal police in a plaza."*
+
+Marquard takes that in like he takes everything: at face value, with visible discomfort, and forever. *"I still don't like it."*
+
+*"I know. But you'd like the branches with the sword even less."*
+
+Then Rieke throws him out of the room and makes him sleep, and the absurd thing is — he does. Ninety real minutes in a real bed, in the one world where the air itself refills you, and when he wakes the duffel has been re-packed around him like a quartermaster did an inventory while he snored. The robe — off since the last Ohio photo — is folded on top, ready for Switzerland. Crystals topped off. Potions sealed. Rieke never mentions it.
+
+Maren stands at the circle's edge with the party, arms crossed against the early cold, refusing to look sentimental about it. *"Text me when you get there,"* she says. *"Or whatever it is you do."*
+
+*"It's a note through a mirror stone, but yeah."*
+
+*"Then note me. Go."*
+
+Rieke's hand lands on his shoulder, her voice already halfway into the working: *"You are cargo. Relax into it."*
+
+## 5. The Bern crossing
+
+The transit is not a journey. The lock was verified in advance — the photographs, the dimensions, the coordinates, all of it already shaped into a path during the gambit prep — so Rieke simply pushes him down it, and the crossing takes one breath of experienced time, no matter the distance. The floor resolves into cold concrete, and the first Earth thing that happens to him is a motion-sensor light snapping on overhead — automatic, electrical, insultingly normal.
+
+The air goes weightless. That's the part no briefing ever fixes: the mana field just *ends*, like walking out of a warm bathhouse into January. He kneels on cold concrete for a moment and lets the ringing drain out of his ears — arriving fast and arriving *cheap* are different things, and his core knows the difference.
 
 ## 6. The storage unit pause
 
-This pause matters.
+He counts everything the transit carried: crystals, all live; three bottles, one scuffed at the shoulder and nothing leaked; the gold bar; the coin; the passport; both phones. Nothing broke. That gets ten full seconds of relief before the work starts.
 
-He does not step into Bern already performing myth — and he no longer needs to change into anything. The robe has been on since Ohio.
+In the mat's far corner, small, in the artist's hand: a little painted flourish — the man couldn't stop himself from signing it. Colin looks at it for a moment, deciding whether to be annoyed, and settles for grateful. It's the only object on Earth that knows where he just came from.
 
-This is where he:
-- steadies himself after the long-range jump (the relay topped him off, but the Earth-side leg is self-funded; he arrives heavily drained)
-- puts on the focus glove
-- checks crystals and proof items against the manifest in his head
-- wipes the artist thread and verification photos off the Swiss burner — the address has already done its job, and no live paper trail should point from his pocket back to this unit
-- rehearses the first sentence
+The robe goes on over the hoodie — deliberately, in front of the concrete wall, before anyone on Earth can see him. This is the transition from brother who just got his sister out to representative attempting recognition, and it is a choice, not a habit: the chancellor's mantle, the sneakers underneath.
 
-This is the transition from:
+The Swiss burner gets wiped to factory glass: the artist's photographs, the GPS, the thread — the address has already done its job, and no live paper trail should point from his pocket back to this unit.
 
-### brother who just got his sister out
+Last, the ask, out loud, into the empty box, because a sentence you haven't heard in your own voice is a sentence you'll fumble in front of a man with a gun:
 
-to:
+*"Good morning. My name is Colin Whitmore. I need to speak with someone from the Federal Department of Foreign Affairs — the Directorate of International Law, if possible. It concerns the recognition of a state."*
 
-### representative attempting recognition.
+It is not a performance. It is a routing request — the exact desk, the exact subject — delivered to the first guard who will listen, and it cannot be argued with, only escalated. Everything after it — the guard's nickname, the supervisor's rank, the small non-public fact — is improvisation on top of a sentence he rehearsed in a concrete box.
 
-The emotional register for that transition: not despair, and not confidence. Day 9 buried his Earth life — the apartment, the degree, the ordinary-Colin track — and he knows it. What is left is a real plan the party built together, plus something new and heavier: Maren is kingdom-side now, on his promise, and if the gambit collapses she is stranded in another world forever. He did not lose hope; he lost the luxury of having nothing to protect. The fear stays — it just points forward now, at the Bundeshaus, instead of back at himself.
+The register he walks out with is not despair and not confidence: Day 9 buried the ordinary-Colin track, and the fear is still there — it just points forward now, at the Bundeshaus, instead of back at himself. He does not know if or when the Ohio warrant comes; his six-hour arithmetic is an estimate, not a fact, and his safety net is older than any warrant: if anything goes wrong anywhere on Earth, he is never more than an etching away from out.
 
-## 7. The taxi
+He leaves the mat lying exactly as it is, steps out, and keys his code onto the door he's only ever seen in photographs. The lock takes it on the first press. *The last door on this world I get to lock for a while.*
 
-He has just done something impossible.
-Then he has to do something embarrassingly normal.
+## 7. The walk and the taxi
 
-That tonal drop is not a flaw.
-It is one of the story's strengths.
+Outside is a Swiss November morning: cold, bright, industrial-edge quiet. Storage row, shuttered showroom, a strip of chain-link, the long nowhere between autobahn exits. He walks the route he researched through a screen — and there's a small private relief he'll never admit to when the station square is exactly where the map said it was. His planning works. On Earth, at least, his planning works.
 
-The taxi driver is not a plot witness or a secret helper.
-He is an ordinary Bern cabbie, and he half-deflates the myth.
+Sometime this morning, federal agents will put their shoulders into his apartment door — or maybe they'll knock first. He doesn't know, and it doesn't matter: either way, he isn't there, and today that's the whole plan.
 
-Rough beat:
+The robe gets him exactly the attention a small Swiss town gives anything before 10 a.m.: a dog walker who looks twice and once more; a jogger who slows for three strides and then finds her rhythm again; two kids at a bus stop who don't even pretend not to stare. Nobody says a word. Swiss politeness is a wall, and this morning he loves the wall.
 
-- the driver jokes about the robe: is this a costume party, are you a tourist, what is in the bag
-- Colin realizes, halfway to an answer, that he genuinely forgot to take it off — it has been on since the last photo with his sister, and nobody kingdom-side ever flagged it
-- he says so, awkwardly, and it is the truth
-- on arrival at the drop point the driver asks for a photo because the robe is cool
-- Colin lets him (the driver's own phone)
-- he pays with a generous tip
-- the driver says something like don't do anything stupid
-- Colin says he won't
-- he will
+The radio-taxi is a five-minute wait he spends deciding whether to put the hood up. The car arrives; the driver clocks him in one long look — robe, duffel, sneakers — and decides, visibly, that it's too early.
 
-Keep the driver grounded.
-He exists to make the whole thing feel real and slightly ridiculous.
+*"Where to?"*
+
+*"Bern, please. The old town side — near the Bundeshaus."*
+
+The driver's face does the arithmetic every Bern driver can do blind: robe plus Bern equals the medieval old town. *"Ah — for the Zytglogge! Very nice."* Colin lets the assumption sit there like a paid fare. After two years of kingdom translation, the first Earth conversation he has is in his own language, and it's this. (No translation spell on Earth: everyone speaks their own language; the spell is kingdom-side work, or a magician's self-funded trick — never mana spent on small talk.)
+
+The ride is twenty minutes of a man building theories out of nothing and being politely wrong. *"Where are you from?"* — *"Far away."* — *"How long are you in Switzerland?"* — *"Got in last night."* — *"What is in the bag?"* — *"Office things."* Not one of these is a lie, and he clings to that distinction like a handrail.
+
+Then, at the Aare: *"So — the robe. What is the robe about, if I may ask?"*
+
+Colin, who rehearsed exactly one sentence for Bern and nothing at all for taxis: *"I have a meeting."*
+
+True, absurd, complete. The driver decides that's no answer at all and builds his own — costume tourist, medieval dinner theater, a bet — and offers the theory so Colin doesn't have to. Colin thanks him for it sincerely.
+
+At the drop point, the driver asks for a photo — *the robe is fantastic, my son will not believe this* — and Colin lets him take it on the driver's own phone, because a cabbie's photo of a costume tourist is camouflage, not evidence. He pays with a tip that's too generous, which buys him the driver's parting blessing:
+
+*"Don't do anything stupid."*
+
+*"I won't."*
+
+He will.
 
 ## 8. Approaching the Bundeshaus
 
@@ -367,7 +391,7 @@ He should flee invisibly, travel magically, arrive awkwardly, and prove himself 
 
 If I were summarizing the sequence very simply:
 
-### Colin and Maren leave a watched Ohio apartment through a rug-hidden emergency circle while the surveillance log records nothing at all, relay through the kingdom so Maren is dropped safe with the party and Colin tops off reserves, then Colin jumps alone to a Swiss storage unit — still in the robe he forgot to take off — and takes a taxi into Bern to approach the Federal Palace as a serious but deniable stranger. The guard escorts him in as a probable crank, tests him with a joke, and watches his loaded sidearm rise a few centimeters on its own. The scene never begins as a public stunt, but it leaks into public visibility because a man in a hero robe approached a federal officer on camera and was not immediately arrested.
+### Colin and Maren leave a watched Ohio apartment through a rug-hidden emergency circle while the surveillance log records nothing at all, relay through the kingdom so Maren is dropped safe with the party and Colin tops off reserves, then Colin jumps alone to a Swiss storage unit — suiting up in the robe he carried from Ohio — and takes a taxi into Bern to approach the Federal Palace as a serious but deniable stranger. The guard escorts him in as a probable crank, tests him with a joke, and watches his loaded sidearm rise a few centimeters on its own. The scene never begins as a public stunt, but it leaks into public visibility because a man in a hero robe approached a federal officer on camera and was not immediately arrested.
 
 ## Continues In
 

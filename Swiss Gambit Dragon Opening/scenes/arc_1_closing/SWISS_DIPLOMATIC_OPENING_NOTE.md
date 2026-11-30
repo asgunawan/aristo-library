@@ -186,7 +186,7 @@ The camera keeps rolling on nothing.
 
 Someone checks the other door.
 
-There is no flash like Ohio. Just the awful ordinary fact of a man having stood there and now not.
+There is no sound, no light, nothing to film. Just the awful ordinary fact of a man having stood there and now not.
 
 Minutes pass.
 
