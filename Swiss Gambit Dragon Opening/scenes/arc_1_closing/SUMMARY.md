@@ -59,8 +59,8 @@ Quick reminder of what is established, what still needs a name, and what is deli
 
 ## Field Kit (what he carries on Earth)
 
-- on him: hero robe (short mantle), civilian clothes + sneakers, focus glove (left hand), warded phone (+ a separate ordinary phone)
-- in bag: rough gold bar, single minted coin, padded belt-case of finite crystals, 3 bottles (water / mana-regen / health, all modern containers), REAL passport (un-forged, near-flat travel history: a Japan holiday once, nothing since, no entry into Switzerland)
+- on him: hero robe (short mantle), civilian clothes + sneakers, focus glove (left hand), warded phone
+- in bag: rough gold bar, single minted coin, padded belt-case of finite crystals, 3 bottles (water / mana-regen / health, all modern containers), REAL passport (un-forged, near-flat travel history: a Japan holiday once, nothing since, no entry into Switzerland), the Swiss burner (his ordinary Bern phone; artist thread wiped)
 - NO sword, NO armor, NO dimensional space/bag-of-holding
 
 ## Names & Status — Still To Establish

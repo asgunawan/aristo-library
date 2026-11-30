@@ -34,7 +34,7 @@ The sword is a later escalation (decked-out mode), not something he smuggles int
 - **the hero robe** (worn, with the short mantle)
 - **civilian/modern clothes and sneakers underneath** (basically what he was already wearing on Earth)
 - **the focus item: a glove** — one glove, worn on his casting hand; scuffed, functional, reads as equipment not jewelry; it is the physical tell through which spells route
-- **two phones** — the warded phone (in his pocket, the "always on him" emergency object, see below), and a separate ordinary Earth phone; two phones is mundane compartmentalization, not criminality
+- **the warded phone** — in his pocket, the "always on him" emergency object (see below); the second phone, his ordinary Swiss burner, rides in the bag (see below); two phones is mundane compartmentalization, not criminality
 
 ### In the bag (dumped at screening, on the table afterward)
 
@@ -42,6 +42,7 @@ The sword is a later escalation (decked-out mode), not something he smuggles int
 - **a single minted coin** — medieval-looking, plausibly-fake, proves he is from a specific kingdom; the bar and the coin do two different jobs and should not be collapsed into one
 - **a padded belt-case of crystals** — a finite, countable set; enough for several shallow-reads, one deep-read, a handful of cheap spells, and one emergency; the count matters because a spent crystal is left behind as evidence
 - **three bottles, all in modern containers** — one water, one mana-regen, one health; the alchemy forced through everyday plastic/elastic packaging is intentional: it is funny, and it visually reinforces the "fantasy world smuggled through Earth objects" premise
+- **the Swiss burner** — a cash-bought prepaid phone from gambit prep; his ordinary phone for Bern (taxi, maps, looking normal). The artist's verification photos and GPS thread are wiped at the storage unit before he approaches the Bundeshaus — the address has already done its job
 - **real passport, cash, papers** — his actual identity, un-forged, because he has not committed a crime and has no cover identity; his problem was never hiding who he is, only hiding what he did
 
 Nothing else.
@@ -118,7 +119,7 @@ The moment the bag is dumped for screening in Bern, the officers should see exac
 They dump it and find:
 - a rough gold bar and a single coin
 - crystals they cannot identify (the glove, robe, and warded phone are already on him, not in the bag)
-- a wallet, phones, papers
+- a wallet, a phone, papers
 - three sports bottles
 
 Nothing explodes.

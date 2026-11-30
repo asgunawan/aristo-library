@@ -24,7 +24,10 @@ It is surrendered and inspected at the entrance, because that is bomb procedure.
 
 The dump is the first confusion beat:
 
-- out comes a rough gold bar, a single medieval coin, a padded case of crystals, three scuffed sports bottles, a phone, papers — and a pat-down finds the second phone in his jacket: no SIM, no brand, no explanation
+- out comes a rough gold bar, a single medieval coin, a padded case of crystals, three scuffed sports bottles, a prepaid Swiss phone with a local SIM, papers — and a pat-down finds the second phone in his jacket: no SIM, no carrier, no explanation
+
+The bag phone is his ordinary Swiss burner, clean — the artist thread and verification photos were wiped at the storage unit before he ever approached the building. The jacket phone is the warded one (`SWISS_FIELD_KIT_CONTENTS_NOTE.md`).
+
 - no obvious weapon, nothing that scans as a threat, and nothing they can file under any heading
 
 The officer doing the check holds a crystal up to the light, shrugs, sets it back.

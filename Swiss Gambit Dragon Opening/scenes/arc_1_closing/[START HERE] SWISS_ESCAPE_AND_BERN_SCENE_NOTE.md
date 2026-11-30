@@ -133,6 +133,7 @@ This is where he:
 - steadies himself after the long-range jump (the relay topped him off, but the Earth-side leg is self-funded; he arrives heavily drained)
 - puts on the focus glove
 - checks crystals and proof items against the manifest in his head
+- wipes the artist thread and verification photos off the Swiss burner — the address has already done its job, and no live paper trail should point from his pocket back to this unit
 - rehearses the first sentence
 
 This is the transition from:
