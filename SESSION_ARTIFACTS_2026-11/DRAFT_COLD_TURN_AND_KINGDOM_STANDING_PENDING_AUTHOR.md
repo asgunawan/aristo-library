@@ -235,3 +235,29 @@ A project, not a revelation. And that word — *project* — is where the night 
 Colin, having produced a nation, pulled a man through reality, and opened a research question, finds the nearest chair, sits, and does not participate in his own moment.
 
 (The mage-arrival material from the note — beats 10 through 14 — is folded into this scene per the author, 2026-12-01: one crossing, three figures, no second transit. Rieke's eagerness is the point: the push was hers, so the ride along was nearly free, and she was never going to miss Earth a second time.)
+
+### The Encampment (five hours later) — opening
+
+Cold open, mid-conversation, and the reader arrives the way everyone else did — already behind.
+
+The subject is not magic. The subject is administration.
+
+The paladin, politely, on a point of order: *"But the [name] Church is a separate branch from the kingdom. Its own organization, its own hierarchy. I would say it stands apart."*
+
+The words are carried — his script renders them flat and clean, and it has been doing so all night. Colin's part starts where the words stop. Hoarse, one beat behind, from a folding chair someone dragged next to the table: *"Yes — but we can't count them as the same jurisdiction as the kingdom—"* and he coughs, once, and it costs him the sentence.
+
+Adelheid is already leaning in, the way she has been all night: *"Colin, are you alright? Should I cast stamina enhancement?"*
+
+*"No. That's fine. Just —"* he gestures at the paladin without lifting his head, *"—can you help me explain how the Church works?"*
+
+He is not sick. He is tired, and the difference is the whole scene. There are now several scripts in the room carrying words — his, the envoy's, cheap and quick and ambient as heating — and the thing no spell does is sit between two bureaucracies and decide what a sentence *means*, which is a job that turns out to run on sleep.
+
+The wide pan: the holding room, transformed. An improvised table — two or three pushed together, none matching, a power strip taped down the middle feeding a strip that is now full. A laptop near the wall, its cable taped to the floor. Takeaway coffee gone cold on the Earth side of the table, untouched.
+
+Rieke has been running the shuttle hops since the demo — back through, push, return — and that is how the six mages, the herald, and the whole party are here now. Every hop is charged against her budget, and she has stopped pretending it isn't arithmetic: *"You want more coffee? Cross it yourself."* The two-way anchor sits under everyone's feet, and nobody thinks about stepping on it anymore.
+
+Six mages argue with Earth engineers about the crossing problem, in a mixture of scripts and diagrams that requires no diplomacy at all. Somewhere, a wyvern-hide map is being propped against a modern projector screen, and it will not stay flat, and three people are losing an argument with it. More diplomats than Colin has ever seen in one room — where the building found five more diplomats at midnight is a question nobody asks out loud.
+
+And in the middle of it, tireless in the way of professionals, the envoy — still going, still immaculate, presumably exactly this useful at home.
+
+(Encampment opening, workshopped 2026-12-01, author no-comment pass. The room-vibe catalog, party assembly, and teleport argument follow as the next sub-stretches.)
