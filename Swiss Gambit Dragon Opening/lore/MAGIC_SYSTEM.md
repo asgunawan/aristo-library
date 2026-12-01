@@ -106,6 +106,8 @@ The network stays deliberately small: etching a durable Earth anchor is effortfu
 
 That is why a hop across town between two anchors he laid himself is possible, while solo-teleporting to Switzerland is impossible — too far, path too complex, cost unpayable without the kingdom relay.
 
+**The Bern day's crystal budget (locked 2026-12-01):** five crystals at landing, every one accounted for on the page — one spent on the office deep-read (dies as evidence), one burned visibly on the curiosity-demo flight, one spent on the demo etching (etching an Earth-side address costs crystal; the transit itself is never his to fund — mage-work from the mana-rich side), one grey spare surviving into the encampment as the slow sink, and the emergency, untouched all day. Shallow reads and cheap spells (floats, the sidearm drift) come off Colin's core, not crystals.
+
 ## Retained source material
 
 ### SWISS_MANA_AND_GAMBIT_RULES_NOTE.md

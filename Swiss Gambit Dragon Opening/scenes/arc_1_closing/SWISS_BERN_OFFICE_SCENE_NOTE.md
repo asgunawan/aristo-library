@@ -50,7 +50,7 @@ The door closes, and the senior officer doesn't sit.
 
 *"Let's say we ignore everything so far,"* he says — cautious and scolding at once, a man reading an inventory of the un-fileable. *"Your illegal entry into the country. A gold bar with no paperwork. A bag of trinkets we can't identify. And apparently, this morning, some magic tricks."* He lets the last two words carry all the sarcasm available to them. *"What do you want?"*
 
-Two officers now: this one — senior, who missed the plaza and has only heard the radio traffic — owns the room. Aebi stands by the wall: the man who watched a service weapon rise in still air an hour ago and has already stopped being entertained.
+Two officers now: this one — senior, who watched the plaza footage back before ever opening the door — owns the room. He enters holding a folder: the footage, the dead crystal bagged, three written statements. Aebi stands by the wall: the man who watched a service weapon rise in still air an hour ago and has already stopped being entertained.
 
 Colin has to stop performing and start being.
 
@@ -68,7 +68,7 @@ And that slip is the real event of the scene, because of what it shows: the gun 
 
 ## 5. The pushback, and the Google question
 
-*"How did you do the gun? Fishing line on a hook — some app? And his name. Aebischer, the transfer, the shift lead. Is any of that on the internet? Did you Google us in a taxi?"*
+*"How did you do the gun? Fishing line on a hook — some app? Or a friend with better tech and worse judgment we haven't found?"* He lets that sit for exactly one second — the accomplice theory, voiced, checked, and shelved for now. *"And his name. Aebischer, the transfer, the shift lead. Is any of that on the internet? Did you Google us in a taxi?"*
 
 *"No,"* Colin says. *"I read it off him. Out on the plaza, while I was standing there. It's a spell — reading a person. I use magic."* Flat, no performance — the same register as *"it's an office."*
 
@@ -140,6 +140,8 @@ He should not be fluent in a system he has never actually worked inside.
 ## Short Version
 
 ### The office scene is where Colin stops being a magician and becomes a fact. The proof is already done; what remains is the moment the people in the room stop disbelieving the impossible thing and start being responsible for it.
+
+*(2026-12-01 escalation-audit pins: the senior officer enters on the fedpol plaza footage, not radio traffic — the Bundesplatz cameras are fedpol's own. The accomplice theory is voiced once at the office and stays live in the analyst's head; it pays off at the encampment when the security man keeps counting hands.)*
 
 ## Continues In
 

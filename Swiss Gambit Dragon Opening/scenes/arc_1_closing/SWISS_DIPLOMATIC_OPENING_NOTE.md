@@ -53,7 +53,21 @@ The next person through the door is not a diplomat in a suit who believes him.
 
 It is a senior FDFA international-law officer, likely trailed by an intelligence or political analyst.
 
-The tone refuses Colin's vocabulary: no wizard, no magic, only "what you did" and "your claim."
+The tone refuses Colin's vocabulary: no wizard, no magic, only "what you did" and "your claim." And before the doctrine questions begin, one human breath — the curiosity demo:
+
+Before we begin. This has been — professionally speaking — the most convoluted file I have seen in my career. So. Before it becomes paperwork."* A pause, and something almost human surfaces for one breath. *"For personal curiosity only. What else can you do? Can you fly? Levitate multiple objects — manipulate them?"*
+
+*"Yes, I can fly. Not for long without a crystal."* He doesn't reach for the bag — the crystal slides out of the duffel on its own and settles into his palm. Then he rises off the chair, a slow, level hover, robe settling around him, and the other items in the bag lift with it — the coin, a crystal case, a water bottle — hanging in a loose constellation that rearranges itself when he twitches two fingers, the bottle drifting a slow half-circle around the coin like a moon taking attendance.
+
+The officer watches all of it. Then he raises one hand — no word — and Colin stops, mid-air, and lowers himself back into the chair.
+
+And the officer's face is not awe. It is more troubled than before he asked. The demonstration answered no institutional question; it only enlarged the unaccountable power. The raised hand said it before the officer ever does: stop giving me more of the thing that isn't the problem.
+
+*"All right. Let us say that what occurred this morning, with multiple witnesses, is true. Let us say the reading trick was real. And let us say that what I am seeing now is real."* He closes the folder he has not needed until now, and the curiosity leaves his voice with it. *"Then tell me what I am actually looking at. What is this kingdom — and who answers for it?"*
+
+Then the three-element trap runs: territory, people, authority — each question emptying a box while sounding reasonable. The cold-turn opener below is the formal, on-the-record version of that pivot.
+
+(The curiosity was real, but it was also the machine taking inventory — the capability checklist his analysts asked for, performed in person, off the record. The crystal burns visibly during the hover; it is one of five accounted for on the page: deep-read, flight, etching, one grey spare surviving into the encampment, and the emergency untouched all day.)
 
 The opening move is the most deflating thing he has heard all night:
 
@@ -112,7 +126,7 @@ They move him again: a bare, concrete-floored space, no windows worth the name.
 
 Cold. Not for jokes, not for triage. For a thing that might leave a mark.
 
-Five of them: Colin, the DV officer, a security/intelligence officer, the recording specialist, one FSS witness. The FSS senior has already handed off and gone.
+Six of them: Colin, the DV officer, a security/intelligence officer, the recording specialist, one FSS witness — and the senior Fedpol officer from the interview room, who insisted on being present while his subject was moved to do more of what put him in a folder, and no one had a reason to refuse him. He is there because he set the test and lost it; the institution's trust carried forward by the one man with a personal basis for it. He says nothing all night. The FSS senior has already handed off and gone.
 
 Each has standing: law, security, documentation, corroboration.
 
@@ -132,7 +146,7 @@ The officers are now past "good magician." One of them stops breathing normally.
 
 ### 4. The etching, for real
 
-He etches deliberately into the concrete floor.
+He etches deliberately into the concrete floor — and the etching itself burns crystal: one pressed flat against the concrete, splintering dark as the symbol-dense geometry takes, spent on writing the address. The transit, when it comes, is not his to fund; the crossing is mage-work from the mana-rich side, and Rieke pays that cost an ocean away.
 
 This is not the circle under his bed in Ohio — that one he etched once, at home, in a room he knew.
 
@@ -234,7 +248,7 @@ Colin was never the one who teleports people; a kingdom mage is.
 
 She came through with the envoy — same push, same circle — and has been standing quietly at the edge of the room while the diplomat performed, because the one whose actual job the night's travel has been impersonating is Colin, who only etched the address.
 
-Colin is down to one spare crystal besides the emergency one: grey, slow, but still here, still grounding the scene.
+Colin is down to one spare crystal besides the emergency one — the arithmetic of the day, all on the page: one for the deep-read that died as evidence, one for the flight that answered a curiosity, one for the etching that wrote the address, and this one, grey, slow, but still here, still grounding the scene.
 
 ### 11. The something that is missing
 

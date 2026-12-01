@@ -42,7 +42,7 @@ The next stretch of the diplomatic-opening scene (referral -> cold turn -> the o
 
 ### The lifeline (officer offers it, not silence)
 
-> The officer folds his hands — and, because he is a professional dealing with an impossible file rather than an interrogator, he offers the one professional thing available:
+> The officer folds his hands — and, because he is a professional dealing with an impossible file rather than an interrogator, he offers the one professional thing available. First, though, one human breath off the record (see the curiosity demo in the diplomatic note, added 2026-12-01 — the capability inventory: flight, multi-object levitation, manipulation, the raised hand, the troubled face). Then, back on the record:
 >
 > *"Then let me ask the only useful question left. You walked in here with a claim, a bar of gold, and a trick. Tell me — what is it you can actually put in front of this department, today, that we could act on?"*
 >
