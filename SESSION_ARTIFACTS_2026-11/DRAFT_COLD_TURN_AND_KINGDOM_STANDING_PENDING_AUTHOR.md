@@ -183,3 +183,55 @@ The same nothing, on two continents.
 The scaffolding officer looks at the empty circle the longest. He doesn't say anything either. He was the first one in Switzerland to know, and this is only the second time.
 
 Minutes pass.
+
+### The Return
+
+The circle lights, sudden and total.
+
+Everyone takes five steps back without deciding to — the body's own arithmetic, faster than doctrine. The scaffolding officer doesn't. He is the only one who stays planted: a man who had already spent his flinch an hour ago.
+
+The light has structure, like it did going out — and then it resolves, and there are three people standing in the geometry, and the room's count was one.
+
+Colin, first — and visibly wrong. Sweat-soaked, grey, breathing like a fever, robe dark at the collar. He didn't run the transit; being a passenger dragged through dead air is just like that. One step out of the circle, hands on knees, riding it out.
+
+Beside him, an impossible person in medieval court dress — mid-fifties, immaculate, a cut no museum has — looking yanked out of his own world mid-sentence. Because he was; that was the plan. Rieke interrupted a dignitary in his own study and pulled him across before the dignity could put up an argument.
+
+The envoy's face does something remarkable: arriving in another world — concrete, strangers, one sweating boy — and visibly, professionally, deciding not to be disturbed. He straightens. Smooths the front of his robe with both hands, the gesture of a man stepping off a slightly bumpy carriage. He clocks the tripod with its one red eye — a thing pointed at him with a person operating it, which is approximately what Colin had told him a camera was — and gives it the courtesy of a slight inclination, filing it under *arranged.*
+
+Then he does the most absurd thing anyone in that room has ever seen: he recovers, centers himself, and offers a formal diplomatic greeting — as if being teleported to another world were an unusual commute. Layered, formal, the cadence of prepared remarks in a language nobody present knows.
+
+Colin, bent over, hoarse: *"This is [name], [title]. He can speak on behalf of [kingdom]."*
+
+Then, remembering, straightening as far as the fever allows:
+
+*"Oh — right. Give me a second. Please give me a second — I need to understand the words."*
+
+The script comes up, and he translates one beat behind the envoy, sentence by sentence, the way a man walks a plank bridge he is also nailing down as he crosses it. Formal diplomacy begins across an etched concrete floor, at eleven-something at night, between a Swiss officer whose doctrine has no column for any of this and a five-hundred-year-old civil servant — mediated entirely by a twenty-year-old running the last of his funds through one grey crystal.
+
+### The Second Passenger
+
+The third figure has not been idle. A young woman in road leathers — the mage who just ran the crossing from the far side — is already down on one knee at the circle's edge, scanning the grooves with professional irritation. The push was hers; riding along was the cheapest ticket in two worlds, and nothing on Earth was going to make her miss it.
+
+And it is wrong, being here. Not pain, not tired — *missing.* A body that passively generates and passively drinks mana, standing in a world that gives nothing back. She keeps almost-flexing her hands, and nothing answers: air with no weight behind it. Her second visit — the depot incident, the one that broke the golem, was the first — and it has not gotten easier to name.
+
+The Swiss watch her, and this lands harder than the etching did: a being who can do everything Colin does, visibly suffering just from standing in their world. Their home is a starved place to her. It is on tape.
+
+She stands, brushes off her knees, and introduces herself to the serious people with a flicker of professional smugness — the singularity, arrived.
+
+Colin, from the chair: *"Please be serious."*
+
+She is. Mostly.
+
+Then she looks at his rough circle again and corrects it — not as a master over a schoolkid, but as someone hitting the same wall he did: *"You were supposed to double the anchor array. This ground doesn't answer back."* The correction is earth-side, specific, the kind of thing you only know once you try. She, too, underestimated Earth.
+
+The DV officer, who has spent the night listening to translators and doctrines, finally asks the only forward-pointing question anyone has asked since morning: *"Can you bring us there?"*
+
+The answer is possible in principle. Not tonight. Not safely. Not in the numbers they would want. Moving dead-mana living bodies across that jump is the unexplored dangerous edge of the whole system, and no one in the room — not even the mage — wants to be first to test it on Swiss officials.
+
+*"Yes,"* Colin says, translating it as flatly as it is meant, *"but."*
+
+A project, not a revelation. And that word — *project* — is where the night quietly turns from an incident into an institution, and nobody in the room notices it happening.
+
+Colin, having produced a nation, pulled a man through reality, and opened a research question, finds the nearest chair, sits, and does not participate in his own moment.
+
+(The mage-arrival material from the note — beats 10 through 14 — is folded into this scene per the author, 2026-12-01: one crossing, three figures, no second transit. Rieke's eagerness is the point: the push was hers, so the ride along was nearly free, and she was never going to miss Earth a second time.)
