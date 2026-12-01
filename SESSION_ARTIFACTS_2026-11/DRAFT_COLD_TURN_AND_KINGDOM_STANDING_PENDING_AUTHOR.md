@@ -78,56 +78,108 @@ Kept verbatim from the existing note (unchanged, do not re-draft): the cold-turn
 
 ---
 
-## C. Demo stretch — FIRST PASS, author asked to slow down before reviewing
+## C. Demo stretch — WORKED SCENE (record to gone), revised with the author over 2026-12-01
 
-The author asked for slower pacing after this was posted; the demo portion below was NOT reviewed. Treat as raw first-draft material for the eventual next stretch (room -> almost-start -> etching -> circle examined -> pose -> absence).
+Workshopped through two amendment rounds in session chat; staged verbatim. Final author read still pending before this goes into `SWISS_DIPLOMATIC_OPENING_NOTE.md` as worked prose. (Mechanics pins already committed elsewhere: the demo room holds six — the scaffolding-test officer insisted his way in and says nothing all night; the etching visibly burns one crystal, spent on writing the address — the transit itself is never Colin's to fund; the outbound leg is the double-knock keying with Rieke pulling from the kingdom side, one breath of experienced time.)
+
+### The Record (evening)
+
+*"We should probably record this."*
+
+Nobody argues. That is its own event: the state has decided the impossible is going to happen again, on a schedule, and its first response is paperwork. It takes most of an hour — a room requisitioned, a recording specialist called in from wherever recording specialists live at dinnertime, a security officer attached, an FSS witness produced.
+
+Colin waits in a corridor chair while the machinery assembles around his offer. Partway through the hour, the scaffolding officer reappears — gone and back without saying he was going — and sets a vending-machine sandwich and a coffee on the chair arm without ceremony.
+
+*"You okay?"*
+
+The question catches Colin off guard — from him of all people, the man who set the scaffolding test and lost it. He'd braced for everything today except someone checking. *"Tired."*
+
+*"Eat."* And the officer goes back to the wall, and that is the entire conversation, and somehow it's the first one all day that wasn't a contest.
+
+Colin eats the sandwich. It's terrible. He finishes it anyway, because the kingdom would have just fed him, and this is not the kingdom.
 
 ### The Room
 
-> They move him again: a bare, concrete-floored space, no windows worth the name. Cold — not for triage, not for comfort. For a thing that might leave a mark.
->
-> Five of them: Colin, the DV officer, a security officer, a recording specialist, an FSS witness. Each has a standing: law, security, documentation, corroboration. The senior FSS man who triaged the morning has already handed off and gone.
+Bare concrete floor, no windows worth the name, the building's basement stillness. Not chosen for comfort, not for triage — for a thing that might leave a mark.
 
-### The Almost-Start
+Six of them: Colin, the DV officer, the security man, the recording specialist on his tripod, the FSS witness with the stillness of someone whose whole job is being a signature. And the scaffolding officer, by the wall, saying nothing again. Each of them has a standing: law, security, documentation, corroboration — and the man who lost a test an hour ago.
 
-> Colin crouches, begins the etch — and stops mid-gesture and deflates.
->
-> He pulls out his phone and scrolls, awkwardly, while the room watches. *"Forgot something,"* he mutters, mostly to himself.
->
-> The locking-glyph — the discrimination mark Rieke dictated at Callback 3 prep, the one her search-probe uses to pick his circle out of a city of nine hundred thousand. He is not bringing a person here on his own strength; he is writing an address her probe can find. He finds her sketch, locks the screen — and the phone floats up beside him, angled so he can see it while he works.
->
-> The officers are past *good magician* now. One of them stops breathing normally.
+The specialist starts recording. The little red light, the hum. Six people, one empty floor, and a camera pointed at nothing yet.
 
-### The Etching, For Real
+*"Whenever you're ready."*
 
-> He etches deliberately into the concrete. It is slower and more symbol-dense than anything he's done on Earth before — dead ground, hard direction — and the effort is visible. A fake would be effortless. This is not. Somewhere in the middle of it his hand starts shaking and he lets it, because stopping would be worse than shaking.
+### The Almost-Start, and the Etch
+
+Colin walks to roughly the middle of the room. Stands there. Looks around — up at the ceiling, down at the floor, a slow quarter-turn — and you can watch him doing math in his head, lips moving faintly, muttering numbers and half-words to nobody: the room's dimensions, the circle's diameter, clearance, *no, a bit more, the second ring needs room.* Mid-calculation, without looking, he lifts two fingers and the crystal slides out of the open duffel across the room and walks through the air to his palm — casually, the way a man reaches for a pencil — and keeps orbiting his fingers, unnaturally, while he finishes the math. Nobody in the room makes a sound. The crystal spinning in a lazy, impossible orbit is not the strange part anymore; the strange part is how un-strange he treats it.
+
+He nods, once, to himself. Tightens his fingers around the crystal. And kneels, and begins.
+
+The sound arrives before any understanding of it: a low, layered drone, like a drill and a soldering iron working the same square inch of floor. Symbols appear under the crystal's point — not scratched so much as *erupting*, bright-edged grooves opening in concrete as though the floor had been waiting with the pattern folded inside it. The camera light bends into the fresh lines and pools there, staying, wrong.
+
+This is where the skepticism stops. Not at an argument — at the fact of the floor being machined by a glowing stone held by a twenty-year-old in a robe, with the sound in their teeth. The security man's assessment stops finding words for it. The specialist zooms in and forgets to say anything.
+
+And then Colin stops.
+
+Mid-groove. The drone cuts out. He sits back on his heels and stares at the half-finished ring — and scratches his head, exactly like an engineer at a blueprint he's just found an error in. Not dramatic. Not ominous. A man with a problem.
+
+It's the recording specialist who breaks, because his lens has spent ten minutes at close friendship with the work: *"Is— sorry. Is there something wrong?"* The tone of a homeowner hovering behind a plumber. He hears it himself and half-apologizes for it.
+
+*"Forgot something,"* Colin mutters, mostly to himself, already reaching for the duffel. The Swiss burner comes up in his hand; he scrolls — they can all see it's a sketch, a glyph, someone's careful hand — locks the screen, and the phone floats up beside his shoulder and hangs there, angled, where he can see it while he works. Nobody reacts to that one at all. Ten minutes of watching him has re-calibrated the room.
+
+The locking-glyph: Rieke's sketch, the discrimination mark she dictated at Callback 3 prep, the thing her search-probe uses to pick his circle out of a city of nine hundred thousand. He is not bringing a person here on his own strength; he is writing an address her probe can find — and the formal version, the real portal with all its features, is mage-work, Rieke's work, built from reference images and keyed ceremony. What he's doing is the engineer's shortcut: the address-only version, the one thing here that is actually his job.
+
+While he re-checks the sketch, the security man asks the practical question, because someone has to: *"Why concrete? Why not, I don't know — wood, a board you could—"*
+
+*"Wood is weird,"* Colin says, not looking up. *"Every single wood I've worked with has its own problem — grain, knots, whether it's damp — including the one in my apartment, which argued with me the whole way. Concrete's nice. It's, you know — solid. Hard to work, but not soft. And we probably want a solid foundation for this anyway."*
+
+He resumes. The drone comes back. The second ring grows out of the first, and every mark costs — the crystal under his palm dulls as the geometry takes, goes dark, splinters quietly against the floor: spent on writing the address, one of five today, all accounted. The effort is visible. A fake would be effortless. This is not. Somewhere past the second ring his hand starts shaking, and he lets it shake, because stopping to steady it would cost more than the tremor does. By the wall, the scaffolding officer watches the shaking hand the way he watched the plaza footage: the same steadiness, funded differently.
 
 ### The Circle, Examined
 
-> They drift closer, despite themselves: geometry that should not be, light sitting wrong in the grooves. Colin catches them looking and — for the first time all day — sounds *homey*, almost childlike, a kid explaining a hobby: the outer ring stabilizes spatial reference, the second array holds the transit steady (one breath of experienced time, no matter the distance), the inner set carries mass. Then he sees their faces, remembers where he is, and centers himself.
->
-> *"Please move back. I'll begin."*
+By the time the last groove closes, they are all near it — drifted in one at a time over the long minutes, the way people drift toward a table where something is being built. Nobody decided to approach; nobody left either.
+
+The DV officer, close now, careful, asks the only question he has: *"What are we looking at?"*
+
+And Colin — for the first time all day, for the first time since the vault floor received him — sounds *homey*. Almost childlike. He taps the outer ring: spatial reference, where *here* is, nailed down. The second array: the transit itself — one breath of experienced time, no matter the distance. The inner set: mass, *how much of me and whatever I'm holding gets to come along.* A kid explaining a hobby. The recording specialist tilts his lens to catch the taps.
+
+Then he catches their faces — and remembers where he is, and what today has cost, and how many people in this room have folders or both. He brushes concrete dust off his knees.
+
+*"But — that's beside the point."* A breath. *"Now I'll go ahead and cast a transportation — or, teleportation — spell. Please move back. I'll begin."*
+
+They move back.
 
 ### The Pose, Interrupted
 
-> He steps to the circle's edge — and the robe begins to move on its own, a slow lift in still air, like fabric remembering something. The glove-hand flexes.
->
-> The recording specialist: *"Wait — sorry. Face this way?"*
->
-> Colin blinks out of the working. *"Oh. Right. Sorry."* He re-poses, tucks the mantle straight with both hands, waits. Thumbs up.
->
-> He keys the address — low syllables from no language in the room, the same double-knock pattern his mirror stone knows — and Rieke, an ocean and a world away, takes the call and pulls.
->
-> He is simply gone.
->
-> The circle goes dark. A pressure-pop in everyone's ears, like the room exhaled.
+He steps to the circle's edge. Closes his eyes for one breath — and the robe begins to move on its own, a slow lift in still air, like fabric remembering something. The mantle rises. The glove-hand flexes. The grooves answer with light that has structure to it, and the room's air pulls tight, the pressure of a door swinging inward from somewhere very far away.
+
+The recording specialist: *"Wait — sorry. Face this way?"*
+
+Colin blinks out of the working. The robe settles. *"Oh. Right. Sorry."* He re-poses — turns to the lens, tucks the mantle straight with both hands, waits. Thumbs up.
+
+Then he keys the address. From inside, it feels like this: pressing his voice down into the grooves against dead air, like shouting down a well with no bottom visible — the double-knock, *pulse, pause, pulse*, the pattern his mirror stone has known since Callback 1, sent again and again into mana that gives nothing back. And then, somewhere in the dark between worlds, something *answers* — a grip closing gently around the far end of the line. A phone picked up. He has never felt that particular feeling while standing on Earth before: being found from the other side.
+
+Rieke takes the call. And pulls.
+
+One breath of experienced time.
+
+He is gone.
+
+The circle goes dark. A pressure-pop in everyone's ears, like the room exhaled the breath nobody knew they were holding.
 
 ### The Absence
 
-> Nobody moves. They are afraid to step into the circle, so they don't. The camera keeps rolling on nothing. Someone checks the other door.
->
-> There is no sound, no light, nothing to film. Just the awful ordinary fact of a man having stood there and now not.
->
-> Minutes pass.
+Nobody moves.
 
-Mechanics note for the eventual scribe pass: the original note's "he chants and is gone" reads like self-transit; locked canon says crossings are mage-work. The rework: the chant is the keying/signal (the double-knock analog his mirror stone already uses), Rieke takes the call and pulls. The etching/keying cost is canonically "real, quietly absorbed" — shown as the shaking hand; no crystal spent (the office deep-read already took one; canon has him at one spare plus the emergency heading into the return leg).
+The camera keeps rolling on nothing — red light steady, tripod faithful, recording an empty circle for a man who is no longer on the continent of the camera.
+
+The room does what rooms do when the impossible finishes happening: nothing, together. The DV officer looks at the security man. The security man looks at the circle. The recording specialist looks at everyone, one after another, like the lens is owed an explanation. The FSS witness does not move at all, which is its own reaction. Nobody speaks.
+
+There is no sound, no light, nothing to film. Just the awful ordinary fact of a man having stood there and now not.
+
+In Ohio, it is mid-afternoon, and the manhunt is six hours old and has nothing. Two silent phones in evidence bags, side by side. A rug that was already pulled back. An etched circle under courthouse lights, photographed and measured by people who keep comparing it to the storage unit's floor and not saying anything. Agents re-canvassing a girl's dorm and getting the same eerie competence, the same tied-off goodbyes. The theory fight — *recruited, or abducted* — has been running in the task-force room since noon without a single new fact to feed it. The cameras keep their perfect record of a night when nothing happened.
+
+The same nothing, on two continents.
+
+The scaffolding officer looks at the empty circle the longest. He doesn't say anything either. He was the first one in Switzerland to know, and this is only the second time.
+
+Minutes pass.
