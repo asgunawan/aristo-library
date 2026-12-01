@@ -83,7 +83,7 @@ The distinction that matters is how a person engages with the script:
 
 This is why Colin is the GLUE, not the GENIUS: he does not write stronger spells, he writes better combinations. Native mages still out-cast him; he makes their spells interlock. His edge is systems-thinking, not raw power — which is also why the kingdom needs him back despite having plenty of mages, and why the "singularity" mage is still a big deal.
 
-The anchor for all of this is already locked: translation is "a script/spell running through Colin, solving words not meaning." On the kingdom's ambient mana it runs free; on mana-dead Earth only a magician can keep it running — self-funded, a low idle hum under everything — and dialects and meaning still get mangled (the Bernese-German mutter in the Bern office renders slightly too literally).
+The anchor for all of this is already locked: translation is "a script/spell running through Colin, solving words not meaning." On the kingdom's ambient mana it runs free; on mana-dead Earth only a magician can keep it running — self-funded, a low idle hum under everything — and dialects and meaning still get mangled (the Bernese-German mutter in the Bern office renders slightly too literally). The script is not Colin's monopoly: translation is the most refined spell in either world — cheap, fast, algorithmic word-matching — and professionals carry their own (the envoy arrives in Bern with his, provisioned for a dead-mana crossing; words are never the reason anyone needs Colin — meaning is, and those without a script still route through a carrier).
 
 ### Earth-to-Earth short-range teleportation (locked)
 

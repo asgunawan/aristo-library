@@ -202,11 +202,11 @@ Then he does the most absurd thing anyone in that room has ever seen: he recover
 
 Colin, bent over, hoarse: *"This is [name], [title]. He can speak on behalf of [kingdom]."*
 
-Then, remembering, straightening as far as the fever allows:
+Then the envoy speaks — and the room, which has been bracing for a language problem since the offer, gets none. The words simply arrive, understood, the way a phone call arrives: the envoy's own translation script, the most refined spell in two worlds — word-matching, quick, provisioned for exactly this crossing. An envoy never travels anywhere without one.
 
-*"Oh — right. Give me a second. Please give me a second — I need to understand the words."*
+The corollary files itself somewhere in the room without anyone saying it: the words never needed the boy.
 
-The script comes up, and he translates one beat behind the envoy, sentence by sentence, the way a man walks a plank bridge he is also nailing down as he crosses it. Formal diplomacy begins across an etched concrete floor, at eleven-something at night, between a Swiss officer whose doctrine has no column for any of this and a five-hundred-year-old civil servant — mediated entirely by a twenty-year-old running the last of his funds through one grey crystal.
+Formal diplomacy begins across an etched concrete floor, at eleven-something at night, between a Swiss officer whose doctrine has no column for any of this and a civil servant from a kingdom five hundred years deep in protocol — and no one in between. The boy who produced the occasion finds the nearest chair, sits, and does not participate in his own moment.
 
 ### The Second Passenger
 
