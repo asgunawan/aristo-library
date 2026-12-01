@@ -50,6 +50,22 @@ No sword, no armor, no dimension pouch.
 
 The restriction is the character.
 
+## The Merchant's Pitch
+
+### What he planned for the bar and the coin — and why it never fires.
+
+He packed them as an opening bid, not as evidence. The bar was the bargaining chip: liquid, non-rhetorical wealth, the merchant's version of *this is what dealing with my kingdom looks like.* The coin was legal tender: minted by someone, an economy's fingerprint — *this is a place, not a story.* Together they were the first line of a pitch he expected to give somewhere in that building: a formal trade conversation — gold as incentive, coin as proof of a functioning economy.
+
+The day never asks for it.
+
+The plaza answers to capability, the screening to procedure, and the Directorate of International Law answers to doctrine — territory, people, authority. The officer's questions have no slot where gold fits: *who do we hold* is not a price inquiry. Colin's Ohio experience taught him that people who value gold will deal with you; the doctrine does not deal, it files. The pitch he rehearsed never leaves the evidence bag.
+
+So the objects do their real work inert, on a steel table: they make the file unfileable — wealth with no source, a coin minted by nobody, impossible purity the refiner contacts quietly confirm — and that unfileability is what escalates him, not any offer.
+
+### The chip is deferred, not dead.
+
+The bargaining pitch finally materializes in Arc 2 Phase 1 — as an assay, a bullion account, a customs schedule (`SWISS_ARC_2_BRAINSTORM_DRAFT.md`). The merchant's plan, accepted on the institution's terms: filed, priced, compliance-reviewed. The gold gets its bank only after it has been evidence.
+
 ## Potion Rules
 
 ### Health potion: self-contained.

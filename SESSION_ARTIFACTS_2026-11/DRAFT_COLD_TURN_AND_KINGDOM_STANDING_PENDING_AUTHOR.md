@@ -40,6 +40,16 @@ The next stretch of the diplomatic-opening scene (referral -> cold turn -> the o
 >
 > Nobody signs things there. The officer writes nothing down, which is worse than writing.
 
+### The pitch that never gets played (added 2026-12-01)
+
+> He walked into the Directorate expecting to trade. The rehearsed sentence said recognition, but the plan under it was a merchant's plan: the gold as the opening bid, the coin as legal tender, a formal trade conversation with a counterpart who valued bullion. He has given this pitch before — in Ohio shops, in the kingdom's markets. People who value gold deal with you; he knows that world, and he is good in it.
+>
+> The vocabulary refusal is the first sign the pitch has no slot here. The three questions are the second: *territory, people, authority* — none of them a price. When the authority answer lands and the officer asks *who do we hold*, Colin's eyes flick once to the corner where the evidence bag sits — the bar and the coin, inert, sealed, waiting for a conversation that is not happening and will not happen. The doctrine does not deal. It files.
+>
+> (At the lifeline below, the instinct fires one last time: *what can you put in front of this department that we could act on* — a merchant hears name your offer — and his hand starts toward where the bag would be before he catches it. The question was never about wealth. It was about accountability. He answers with the envoy instead.)
+
+Pairs with the new "## The Merchant's Pitch" section in `SWISS_FIELD_KIT_CONTENTS_NOTE.md`.
+
 ### The lifeline (officer offers it, not silence)
 
 > The officer folds his hands — and, because he is a professional dealing with an impossible file rather than an interrogator, he offers the one professional thing available. First, though, one human breath off the record (see the curiosity demo in the diplomatic note, added 2026-12-01 — the capability inventory: flight, multi-object levitation, manipulation, the raised hand, the troubled face). Then, back on the record:
