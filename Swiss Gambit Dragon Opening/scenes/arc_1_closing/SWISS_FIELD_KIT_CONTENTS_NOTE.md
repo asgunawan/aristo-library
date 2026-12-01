@@ -56,9 +56,9 @@ The restriction is the character.
 
 He packed them as an opening bid, not as evidence. The bar was the bargaining chip: liquid, non-rhetorical wealth, the merchant's version of *this is what dealing with my kingdom looks like.* The coin was legal tender: minted by someone, an economy's fingerprint — *this is a place, not a story.* Together they were the first line of a pitch he expected to give somewhere in that building: a formal trade conversation — gold as incentive, coin as proof of a functioning economy.
 
-The day never asks for it.
+The day asks for it exactly once — at the lifeline, where *"what can you put in front of this department that we could act on"* sounds, to a merchant, like an invitation to name an offer. He plays it: gold, goods, a minted coin, a formal trade conversation. The officer lets him finish, then files the entire pitch as two more questions — wealth with no source, a coin stamped by an authority no one can find.
 
-The plaza answers to capability, the screening to procedure, and the Directorate of International Law answers to doctrine — territory, people, authority. The officer's questions have no slot where gold fits: *who do we hold* is not a price inquiry. Colin's Ohio experience taught him that people who value gold will deal with you; the doctrine does not deal, it files. The pitch he rehearsed never leaves the evidence bag.
+The plaza answers to capability, the screening to procedure, and the Directorate of International Law answers to doctrine — territory, people, authority. The officer's questions have no slot where gold fits: *who do we hold* is not a price inquiry. Colin's Ohio experience taught him that people who value gold will deal with you; the doctrine does not deal, it files. In this building, metal with no provenance is not an offer — it is a question. The pitch gets played once, at the wrong window, and dies inside a minute.
 
 So the objects do their real work inert, on a steel table: they make the file unfileable — wealth with no source, a coin minted by nobody, impossible purity the refiner contacts quietly confirm — and that unfileability is what escalates him, not any offer.
 
