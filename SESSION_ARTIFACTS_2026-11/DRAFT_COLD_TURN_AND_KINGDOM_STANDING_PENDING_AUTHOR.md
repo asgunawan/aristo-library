@@ -261,3 +261,33 @@ Six mages argue with Earth engineers about the crossing problem, in a mixture of
 And in the middle of it, tireless in the way of professionals, the envoy — still going, still immaculate, presumably exactly this useful at home.
 
 (Encampment opening, workshopped 2026-12-01, author no-comment pass. The room-vibe catalog, party assembly, and teleport argument follow as the next sub-stretches.)
+
+### The room that swelled (workshopped with amendments, 2026-12-01)
+
+The room was never meant for this. It was chosen for one interview, and now it holds an incident, so everything in it is being asked to do a job it was not built for.
+
+It does not fill with a snap. It *swells* — each new arrival comes through the circle baffled, gets a thirty-second sotto-voce briefing from whoever is nearest, goes pale in their own language, and makes a phone call that brings someone else. By midnight there are twenty-five, thirty people in a space made for five, and the door has developed traffic the way a kitchen does.
+
+The two sides do not read each other's rank — because rank means different things in each, and each side is fluent only in its own.
+
+The kingdom reads by danger and access, and at the top of that reading is not the envoy — it is the boy in the folding chair: hero, Earth diplomat, their representative, engineer, planner, the last guy anyone from the kingdom asks before they say *I don't know.* The Swiss read by form, and the form says: accredited diplomat = authority, translator = staff. So the Swiss defer to the envoy, the envoy defers to Colin, and neither half of the room can correct the misreading without revealing how precarious the arrangement actually is — so nobody does, and it compounds all night like interest.
+
+The paladin and the healer are the latent bomb, and nobody has explained it yet: they answer to a different sovereign than the one the Swiss think they are negotiating with. The phrase *the Church stands apart* is in the air every hour, polite and load-bearing, and no one on the Earth side has yet thought to ask the second question.
+
+Furniture: not enough chairs, so people stand. The paladin does not sit — but not for dignity's sake. He stands, orbiting slowly near the better chair the healer produced for Colin from somewhere nobody asks about, positioned the way he has positioned himself around Colin for two years: between his charge and the widest sightline. A guard's economy of movement, applied to a table of diplomats.
+
+The map problem: two cartographies side by side on the same board, no bridge between them — a rough map of the kingdom drawn in marker, taped next to a printed satellite image of Bern. The kingdom's cartographers keep being drawn to the satellite image like it is scripture; the Swiss analysts keep being drawn to the marker map like it is a child's drawing that is somehow accurate.
+
+Climate: the kingdom party finds the air flat and processed — airplane air, adequate and dead, oxygen all present and nothing answering — and keeps almost-flexing their hands at nothing. The Swiss notice this more than they notice anything the mages actually do.
+
+The food gradient: the Earth side does not eat. Too tense. The sandwiches and coffee on their half of the table go cold, untouched, squared to the table's edge by somebody's professionalism. The kingdom side raids the table on sight — they have had Colin's smuggled Earth food before, and to them it is a treat, not a threat. The paladin tries to be dignified about it and fails. The healer is methodical. A mage demolishes a shrink-wrapped sandwich while arguing a diagram, crumbs landing on the crossing problem. The mundane is the exotic to them, and it shows, and it is the single most disarming thing in the room.
+
+And the empty center: the etched circle is still there, and it is the only empty space left. Nobody steps on it. The chairs around it have been angled, subtly, away — the way chairs angle away from a body.
+
+What the Swiss are actually discovering — the payoff the whole night has been building toward: their new counterpart is not one coherent state. It never was. It is a "Holy" "Roman" "Empire" of a kingdom — one name worn by a bundle of jurisdictions: the crown, the Church standing apart, the lords and marches with their own claims, none of them fully fuseable into the single delimited sovereign the doctrine was built to recognize. The Swiss are not being asked to recognize a foreign country. They are being asked to recognize a *medieval composite* with a modern form — and the last time anyone on Earth tried, it took three hundred years and ended in paperwork.
+
+Colin is the only one who can translate the meaning, not just the words. That is why — running on one grey crystal and sinking — he is still the load-bearing piece of the room.
+
+The king's name is in the air now, too. Not an arrival; a whisper, somewhere along the table, that this goes higher than mages and engineers and even envoys — that recognition is a sovereign matter, and sovereigns may have to actually speak. Nobody says it directly. It just hangs there, over the busy calm, like weather.
+
+*(King canon, parked 2026-12-01, author-dictated, for a later lore registration alongside the Section A standing-block: the king is not hiding — he is holding. Active, passive, and aggressive diplomacy all running at once, a genuinely busy sovereign in a kingdom about to be encircled; the crown's entire bandwidth is spent on the fronts that exist at home, which is why the working group gets the envoy and the herald instead. His absence from the Bern night is triage, not evasion.)*
